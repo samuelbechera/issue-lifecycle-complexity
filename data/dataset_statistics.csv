@@ -1,0 +1,109 @@
+section,statistic,value,value_in_paper,matches_paper,definition
+dataset,issues,681,681,True,Rows in data/issues.csv (closed issues without pull requests).
+dataset,repositories,7,7,True,Distinct repositories in data/issues.csv.
+dataset,retrieved_events,4257,"4,257",True,Rows in data/events.csv.
+dataset,min_issues_per_repository,75,75,True,Smallest number of issues in one repository.
+dataset,max_issues_per_repository,145,145,True,Largest number of issues in one repository.
+time_span,min_creation_span_days,97,97,True,Per repository: whole days between the oldest and newest issue creation; the smallest value across repositories.
+time_span,max_creation_span_days,2555,"2,555",True,As above; the largest value across repositories.
+time_span,earliest_issue_creation,2019-10-10,,,Oldest created_at in data/issues.csv.
+time_span,latest_issue_creation,2026-10-15,,,Newest created_at in data/issues.csv.
+time_span,latest_issue_closure,2026-10-15,,,Newest closed_at in data/issues.csv; the paper states 15 October 2026.
+time_span,issues_stored_newest_first,True,,,"True if, in every repository, the rows of data/issues.csv run from the newest to the oldest created_at."
+event_decomposition,after_final_closure,973,973,True,"Events with a timestamp later than the final closure of the issue. Final closure is the last recorded closing event or, if none exists, closed_at. Excluded from patterns and metrics."
+event_decomposition,closing,648,648,True,Closing events up to the final closure. Not counted in the complexity metrics.
+event_decomposition,auxiliary,832,832,True,Events up to the final closure whose normalized type is in AUXILIARY_EVENTS of build_patterns.py. They remain in patterns but are not counted in the metrics.
+event_decomposition,counted_lifecycle,1804,"1,804",True,Events up to the final closure whose normalized type is in LIFECYCLE_EVENTS of build_patterns.py. Basis of both metrics.
+event_decomposition,uncategorized,0,,,Events up to the final closure in no category. Expected to be 0.
+event_decomposition,retained_up_to_final_closure,3284,"3,284",True,All events minus those after the final closure.
+event_decomposition,decomposition_sums_to_total,True,,,True if the categories add up to the retrieved events.
+event_decomposition,counted_equals_issue_patterns,True,,,True if the reconstruction equals the sum of event_count in data/issue_patterns.csv.
+event_decomposition,project_v2_events_before_closure,0,,,"project_v2 events up to the final closure. These types are not in LIFECYCLE_EVENTS, so a non-zero value would affect the metrics."
+complexity,mean_events_per_issue,2.6490455212922175,2.65,True,Mean of event_count.
+complexity,median_events_per_issue,2.0,2,True,Median of event_count.
+complexity,issues_without_counted_events,124,124,True,Issues with event_count = 0.
+complexity,issues_without_counted_events_percent,18.208516886930983,18.2,True,"As above, percentage of all issues."
+closure,issues_without_closing_event,47,47,True,Issues with no closed event in data/events.csv. Lifetime is then calculated from closed_at.
+closure,of_which_converted_to_discussion,47,47,True,Issues without a closing event that have a conversion event.
+closure,of_which_lock_conversion_closure_within_1s,47,47,True,"Issues without a closing event whose last lock, last conversion and closed_at lie within one second of each other."
+closure,max_lifetime_difference_from_closed_at_hours,0.0,,,Largest difference between lifetime_hours and closed_at - created_at among issues without a closing event. Expected to be 0.
+closure,issues_without_closing_event[encode/httpx],40,,,Issues without a closing event in this repository.
+closure,issues_without_closing_event[pallets/flask],7,,,Issues without a closing event in this repository.
+collection,longest_stored_timeline,80,80,True,Largest number of rows in data/events.csv for one issue.
+collection,timelines_at_page_limit,0,0,True,"Issues with at least 100 stored rows. collect_events.py requests only the first page of 100 entries, so these could be truncated."
+classification,unknown_issues,566,566,True,Issues with issue_type = Unknown.
+classification,unknown_issues_percent,83.11306901615272,83.1,True,"As above, percentage of all issues."
+classification,unknown_no_labels,502,502,True,Issues with an empty labels field.
+classification,unknown_no_recognized_label,63,63,True,"Issues with labels, none of which is in LABEL_MAPPING."
+classification,unknown_conflicting_labels,1,1,True,Issues whose labels map to more than one type.
+classification,classified_issues,115,115,True,Issues with a type other than Unknown.
+classification,issues_of_type[Unknown],566,,,Issues of this type.
+classification,issues_of_type[Bug],78,,,Issues of this type.
+classification,issues_of_type[Feature],13,,,Issues of this type.
+classification,issues_of_type[Documentation],11,,,Issues of this type.
+classification,issues_of_type[Question],8,,,Issues of this type.
+classification,issues_of_type[Enhancement],5,,,Issues of this type.
+classification,classified_issues_with_label_event,111,111,True,Classified issues whose lifecycle pattern contains a LABEL event.
+classification,bug_issues_in_largest_repository,48,48,True,Bug issues in the repository with the most Bug issues (pydantic/pydantic).
+patterns,distinct_patterns,269,269,True,Distinct values of pattern.
+patterns,patterns_occurring_once,221,221,True,Patterns observed for exactly one issue.
+patterns,patterns_occurring_once_percent_of_issues,32.452276064610864,32.5,True,Those issues as a percentage of all issues.
+patterns,rank_1_issues,126,,,Issues with: CREATE -> COMMENT -> CLOSE
+patterns,rank_1_percent,18.502202643171806,18.5,True,Share of all issues with: CREATE -> COMMENT -> CLOSE
+patterns,rank_2_issues,102,,,Issues with: CREATE -> CLOSE
+patterns,rank_2_percent,14.977973568281937,15.0,True,Share of all issues with: CREATE -> CLOSE
+patterns,rank_3_issues,28,,,Issues with: CREATE -> COMMENT -> COMMENT -> CLOSE
+patterns,rank_3_percent,4.1116005873715125,4.1,True,Share of all issues with: CREATE -> COMMENT -> COMMENT -> CLOSE
+patterns,rank_4_issues,25,,,Issues with: CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+patterns,rank_4_percent,3.671071953010279,3.7,True,Share of all issues with: CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+patterns,rank_5_issues,24,,,Issues with: CREATE -> LABEL -> CLOSE
+patterns,rank_5_percent,3.5242290748898677,3.5,True,Share of all issues with: CREATE -> LABEL -> CLOSE
+patterns,top_2_coverage_percent,33.480176211453745,33.5,True,Share of all issues covered by the 2 most frequent patterns.
+patterns,top_5_coverage_percent,44.7870778267254,44.8,True,Share of all issues covered by the 5 most frequent patterns.
+patterns,top_10_coverage_percent,52.5697503671072,52.6,True,Share of all issues covered by the 10 most frequent patterns.
+patterns,reopened_issues,11,11,True,Issues with reopen_count > 0.
+patterns,reopened_issues_percent,1.6152716593245229,1.6,True,"As above, percentage of all issues."
+lifetime,mean_lifetime_hours,886.4701651982381,886.5,True,Mean of lifetime_hours.
+lifetime,median_lifetime_hours,12.231111111111112,12.2,True,Median of lifetime_hours.
+lifetime,min_repository_median_hours,1.4972222222222222,1.5,True,Smallest median lifetime of a repository (pallets/flask).
+lifetime,max_repository_median_hours,284.2894444444444,284.3,True,Largest median lifetime of a repository (pytest-dev/pluggy).
+lifetime_by_event_count,median_days[events=0],0.12495949074074074,,,Median lifetime in days of the 124 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=1],0.08371527777777778,,,Median lifetime in days of the 191 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=2],0.9420138888888889,,,Median lifetime in days of the 114 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=3],0.352337962962963,,,Median lifetime in days of the 75 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=4],11.856134259259258,,,Median lifetime in days of the 51 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=5],11.199814814814815,,,Median lifetime in days of the 41 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=6],8.319577546296296,,,Median lifetime in days of the 22 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=7],12.263975694444445,,,Median lifetime in days of the 20 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=8],4.634837962962963,4.6,True,Median lifetime in days of the 7 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=9],30.84810185185185,,,Median lifetime in days of the 7 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=10],29.26122685185185,,,Median lifetime in days of the 13 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,median_days[events=13],61.352465277777775,61.4,True,Median lifetime in days of the 6 issues with this event_count. Only counts with at least 5 issues are listed.
+lifetime_by_event_count,min_median_days[events=4..7],8.319577546296296,8.3,True,Smallest of the medians for 4 to 7 events.
+lifetime_by_event_count,max_median_days[events=4..7],12.263975694444445,12.3,True,Largest of the medians for 4 to 7 events.
+lifetime_by_event_count,max_median_days[events=0..3],0.9420138888888889,,,Largest of the medians for 0 to 3 events; the paper states that these remain below one day.
+correlation,pearson_r[events],0.22228261247756068,0.222,True,Pearson's r between event_count and lifetime_hours (n=681).
+correlation,pearson_p[events],4.531138255422862e-09,,,Two-sided p-value of Pearson's r.
+correlation,spearman_rho[events],0.49535969183969225,0.495,True,"Spearman's rho between event_count and lifetime_hours, with average ranks for ties."
+correlation,spearman_p[events],1.8945560774990417e-43,,,Two-sided p-value of Spearman's rho.
+correlation,pearson_r[distinct_types],0.055669545313925345,0.056,True,Pearson's r between distinct_event_types and lifetime_hours (n=681).
+correlation,pearson_p[distinct_types],0.14672199425839827,,,Two-sided p-value of Pearson's r.
+correlation,spearman_rho[distinct_types],0.310975834308964,0.311,True,"Spearman's rho between distinct_event_types and lifetime_hours, with average ranks for ties."
+correlation,spearman_p[distinct_types],9.802705510617912e-17,,,Two-sided p-value of Spearman's rho.
+bots,bot_events,279,279,True,"Retrieved events whose actor login contains ""[bot]"" or ends with ""bot"" (case-insensitive)."
+bots,bot_events_percent,6.553911205073996,6.6,True,"As above, percentage of all retrieved events."
+bots,bot_counted_events,36,36,True,Counted lifecycle events that were created by matched accounts.
+bots,bot_counted_events_percent,1.9955654101995566,2.0,True,"As above, percentage of the counted lifecycle events."
+bots,issues_with_bot_event,180,,,Issues with at least one event created by a matched account.
+bots,matched_accounts,9,,,Distinct matched accounts; listed in data/dataset_statistics_bot_actors.csv.
+timestamp_ties,events_sharing_timestamp,1228,"1,228",True,Retrieved events with exactly the same created_at as at least one other event of the same issue.
+timestamp_ties,events_sharing_timestamp_percent,28.846605590791636,28.8,True,"As above, percentage of all retrieved events."
+timestamp_ties,issues_with_order_dependent_pattern,161,,,"Issues in which at least two different event types within the pattern share a timestamp, so their relative order rests on the stored order. Ties among events of one type and ties with the final closure cannot change a pattern and are not included."
+timestamp_ties,issues_with_order_dependent_pattern_percent,23.641703377386197,,,"As above, percentage of all issues."
+timestamp_ties,order_dependent_issues_in_rank_1_pattern,0,,,Issues with an order-dependent pattern among the 126 issues with: CREATE -> COMMENT -> CLOSE
+timestamp_ties,order_dependent_issues_in_rank_2_pattern,0,,,Issues with an order-dependent pattern among the 102 issues with: CREATE -> CLOSE
+timestamp_ties,order_dependent_issues_in_rank_3_pattern,0,,,Issues with an order-dependent pattern among the 28 issues with: CREATE -> COMMENT -> COMMENT -> CLOSE
+timestamp_ties,order_dependent_issues_in_rank_4_pattern,16,,,Issues with an order-dependent pattern among the 25 issues with: CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+timestamp_ties,order_dependent_issues_in_rank_5_pattern,0,,,Issues with an order-dependent pattern among the 24 issues with: CREATE -> LABEL -> CLOSE
+duplicates,identical_event_rows,19,19,True,"Rows identical to an earlier row in all stored columns (the first occurrence is not counted). Identical rows are not necessarily collection errors, because the stored columns omit event identifiers."
+duplicates,identical_rows_that_are_auxiliary,19,19,True,Identical rows with an auxiliary event type; the paper states that all of them are auxiliary.

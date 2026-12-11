@@ -1,0 +1,4 @@
+state_reason,n,repositories,median_lifetime_h,median_event_count,median_distinct_types,median_comment_count,share_CREATE_CLOSE,share_discussion
+completed,3467,31,71.245,5.0,2.0,2.0,0.015575425439861552,0.018171329679838477
+duplicate,21,12,11327.761111,7.0,3.0,2.0,0.0,0.0
+not_planned,1339,29,14.269167,4.0,2.0,2.0,0.019417475728155338,0.0014936519790888724

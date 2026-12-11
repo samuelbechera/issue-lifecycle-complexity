@@ -1,0 +1,46 @@
+{
+ "dataset": "pilot",
+ "applied": true,
+ "time": "2026-11-12T21:50:51.168512Z",
+ "rule": {
+  "known_bot_logins": 19,
+  "bot_login_patterns": [
+   "\\[bot\\]$"
+  ]
+ },
+ "files": [
+  {
+   "file": "issues/fmtlib__fmt.jsonl",
+   "records": 200,
+   "records_changed": 1,
+   "fields_redacted": 1,
+   "sha256_before": "25e5f0f250886945b29054590774e3911bb0d5c06e8befaf8a96e5900ae59ece",
+   "sha256_after": "55ddfac189e2de02d66baba6f91c0dc864380d46023e4d60ce2ebcdef2f538e9"
+  },
+  {
+   "file": "issues/rust-lang__rust.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "sha256_before": "6de06b5d3c8cbffe2e65a8a00bc08a63f249ed35acd7aea3b8141f2872430110",
+   "sha256_after": "6de06b5d3c8cbffe2e65a8a00bc08a63f249ed35acd7aea3b8141f2872430110"
+  },
+  {
+   "file": "timelines/fmtlib__fmt.jsonl",
+   "records": 200,
+   "records_changed": 2,
+   "fields_redacted": 3,
+   "sha256_before": "496e63812f933265da194f6f237dae0f75a8b81b71368e51cb7b389f95f96d3a",
+   "sha256_after": "aae2307c96a3610860f4c0a16d2a00ee62be6d8532de5642a942fc6b693b9072"
+  },
+  {
+   "file": "timelines/rust-lang__rust.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "sha256_before": "87d315b429e1b68a448a39eeb5dbc3baf2e19cf749fdbbe131af0e18560ca8f2",
+   "sha256_after": "87d315b429e1b68a448a39eeb5dbc3baf2e19cf749fdbbe131af0e18560ca8f2"
+  }
+ ],
+ "total_fields_redacted": 4
+}

@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\caption{Sensitivity of the pattern distribution to the event representation}
+\label{tab:rq1sens}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{|l|r|r|r|l|}
+\hline
+\textbf{Representation} & \textbf{Patt.} & \textbf{Uniq.\,\%} & \textbf{Top-5\,\%} & \textbf{Top pattern} \\
+\hline
+Primary & 2\,907 & 55.5 & 19.4 & \textsc{comment} \\
+End at last \textit{closed} event & 2\,936 & 56.1 & 19.4 & \textsc{comment} \\
+No mention/subscribe & 2\,674 & 50.2 & 20.6 & \textsc{comment} \\
+No auxiliary events & 1\,929 & 34.0 & 25.2 & \textsc{comment} \\
+Repeats collapsed & 2\,333 & 43.0 & 28.4 & \textsc{label}$\rightarrow$\textsc{comment} \\
+No ment./subscr., collapsed & 1\,928 & 34.2 & 32.6 & \textsc{label}$\rightarrow$\textsc{comment} \\
+Random tie order (200 runs) & 2\,962 & 56.7 & 19.4 & \textsc{comment} \\
+No cross-references & 2\,657 & 50.0 & 21.2 & \textsc{comment} \\
+\hline
+\multicolumn{5}{p{0.92\columnwidth}}{\scriptsize Patt.: distinct patterns. Uniq.: closed issues whose pattern occurs only once. Top pattern: most frequent pattern without the leading \textsc{create} and the trailing \textsc{close}. Collapsing replaces runs of the same event (e.g., \textsc{label}$\rightarrow$\textsc{label}) by one token.}
+\end{tabular}
+\end{table}

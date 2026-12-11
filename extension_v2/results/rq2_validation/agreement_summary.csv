@@ -1,0 +1,6 @@
+comparison,n,percent_agreement,cohen_kappa,kappa_ci95_repo_bootstrap
+"A (extended) vs B (all issues, incl. Unknown)",5682,0.9063709961281239,0.8679577132561226,0.813–0.910
+"A vs B, both assigned",3101,0.9732344405030635,0.957565867514658,0.922–0.985
+A without native step vs B,5682,0.9202745512143612,0.8872522849193658,0.834–0.924
+A (extended) vs B (label/prefix evidence only),5682,0.91939457937346,0.8856592962005063,0.829–0.929
+A: label type vs title-prefix type (maintainer vs reporter),655,0.9312977099236641,0.8833255484391948,0.730–0.933

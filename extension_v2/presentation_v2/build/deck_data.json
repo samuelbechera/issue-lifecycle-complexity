@@ -1,0 +1,442 @@
+{
+ "dataset": {
+  "repositories": 31,
+  "issues": 5682,
+  "closed": 4827,
+  "open": 855,
+  "events": 79717,
+  "strata": {
+   "C++": 800,
+   "Go": 800,
+   "Java": 800,
+   "JavaScript/TypeScript": 800,
+   "Python": 794,
+   "Rust": 800
+  },
+  "additional": 888,
+  "median_life_closed_h": 51.5,
+  "km_median_h": 127.4
+ },
+ "rq1": {
+  "top5": [
+   {
+    "pattern": "CREATE -> COMMENT -> CLOSE",
+    "n": 382,
+    "share_pct": 7.9,
+    "ci": [
+     4.3,
+     12.1
+    ]
+   },
+   {
+    "pattern": "CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE",
+    "n": 200,
+    "share_pct": 4.1,
+    "ci": [
+     1.5,
+     7.6
+    ]
+   },
+   {
+    "pattern": "CREATE -> LABEL -> COMMENT -> CLOSE",
+    "n": 174,
+    "share_pct": 3.6,
+    "ci": [
+     1.7,
+     5.6
+    ]
+   },
+   {
+    "pattern": "CREATE -> COMMENT -> COMMENT -> CLOSE",
+    "n": 100,
+    "share_pct": 2.1,
+    "ci": [
+     1.0,
+     3.1
+    ]
+   },
+   {
+    "pattern": "CREATE -> CLOSE",
+    "n": 80,
+    "share_pct": 1.7,
+    "ci": [
+     1.0,
+     2.4
+    ]
+   }
+  ],
+  "distinct": 2907,
+  "once": 2679,
+  "unique_share_pct": 55.5,
+  "top5_pct": 19.4,
+  "cramers_v": 0.31,
+  "perm_p": 0.0005,
+  "collapsed_top1_pct": 12.6,
+  "collapsed_top2_pct": 11.6,
+  "collapsed_top1": "CREATE -> LABEL -> COMMENT -> CLOSE",
+  "unique_range_pct": [
+   34.0,
+   56.7
+  ],
+  "flip": {
+   "COMMENT": [
+    7.9,
+    11.6
+   ],
+   "LABEL->COMMENT": [
+    3.6,
+    12.6
+   ]
+  }
+ },
+ "rq2": {
+  "A_typed_all_pct": 57.2,
+  "agreement_pct": 90.6,
+  "kappa": 0.87,
+  "kappa_ci": "0.813–0.910",
+  "consensus_typed": 2542,
+  "consensus_typed_pct": 52.7,
+  "unknown_pct": 47.3,
+  "medians": {
+   "Bug": [
+    5.0,
+    2.0
+   ],
+   "Feature/Enhancement": [
+    5.0,
+    2.0
+   ],
+   "Documentation": [
+    5.0,
+    3.0
+   ],
+   "Question": [
+    3.0,
+    1.0
+   ],
+   "Other": [
+    5.0,
+    2.0
+   ]
+  },
+  "n": {
+   "Bug": 1492,
+   "Feature/Enhancement": 372,
+   "Documentation": 172,
+   "Question": 221,
+   "Other": 285
+  },
+  "eta2H": 0.057,
+  "eta2H_nolabel": 0.013,
+  "partial_eta2": 0.01,
+  "strat_p_nolabel": 0.066,
+  "rr_question": [
+   0.85,
+   0.75,
+   0.95
+  ],
+  "rr_question_range": [
+   0.81,
+   0.88
+  ],
+  "rr_fe_consensus": [
+   0.83,
+   0.71,
+   0.97
+  ],
+  "rr_fe_B": [
+   0.9,
+   0.76,
+   1.06
+  ]
+ },
+ "rq3": {
+  "rho": 0.53,
+  "rho_ci": "0.470–0.584",
+  "within": 0.49,
+  "meta": 0.51,
+  "meta_ci": [
+   0.43,
+   0.57
+  ],
+  "I2": 0.9,
+  "pi": [
+   0.07,
+   0.78
+  ],
+  "per_repo": [
+   {
+    "repo": "requests",
+    "rho": 0.06
+   },
+   {
+    "repo": "spring-boot",
+    "rho": 0.15
+   },
+   {
+    "repo": "netty",
+    "rho": 0.17
+   },
+   {
+    "repo": "keycloak",
+    "rho": 0.2
+   },
+   {
+    "repo": "mypy",
+    "rho": 0.29
+   },
+   {
+    "repo": "numpy",
+    "rho": 0.34
+   },
+   {
+    "repo": "uv",
+    "rho": 0.41
+   },
+   {
+    "repo": "godot",
+    "rho": 0.42
+   },
+   {
+    "repo": "vue core",
+    "rho": 0.42
+   },
+   {
+    "repo": "elasticsearch",
+    "rho": 0.45
+   },
+   {
+    "repo": "rust",
+    "rho": 0.45
+   },
+   {
+    "repo": "vite",
+    "rho": 0.46
+   },
+   {
+    "repo": "syncthing",
+    "rho": 0.47
+   },
+   {
+    "repo": "tokio",
+    "rho": 0.49
+   },
+   {
+    "repo": "tauri",
+    "rho": 0.5
+   },
+   {
+    "repo": "pytest",
+    "rho": 0.51
+   },
+   {
+    "repo": "prettier",
+    "rho": 0.53
+   },
+   {
+    "repo": "pydantic",
+    "rho": 0.54
+   },
+   {
+    "repo": "black",
+    "rho": 0.55
+   },
+   {
+    "repo": "imgui",
+    "rho": 0.56
+   },
+   {
+    "repo": "httpx",
+    "rho": 0.57
+   },
+   {
+    "repo": "flask",
+    "rho": 0.57
+   },
+   {
+    "repo": "pandas",
+    "rho": 0.58
+   },
+   {
+    "repo": "go",
+    "rho": 0.59
+   },
+   {
+    "repo": "caddy",
+    "rho": 0.61
+   },
+   {
+    "repo": "fmt",
+    "rho": 0.61
+   },
+   {
+    "repo": "angular",
+    "rho": 0.74
+   },
+   {
+    "repo": "protobuf",
+    "rho": 0.76
+   },
+   {
+    "repo": "hugo",
+    "rho": 0.77
+   },
+   {
+    "repo": "react",
+    "rho": 0.78
+   }
+  ],
+  "life_by_events": [
+   {
+    "events": "0",
+    "n": 120,
+    "median_h": 4.3
+   },
+   {
+    "events": "1",
+    "n": 567,
+    "median_h": 2.6
+   },
+   {
+    "events": "2",
+    "n": 656,
+    "median_h": 9.4
+   },
+   {
+    "events": "3",
+    "n": 702,
+    "median_h": 8.3
+   },
+   {
+    "events": "4",
+    "n": 487,
+    "median_h": 44.9
+   },
+   {
+    "events": "5",
+    "n": 397,
+    "median_h": 85.9
+   },
+   {
+    "events": "6",
+    "n": 338,
+    "median_h": 144.8
+   },
+   {
+    "events": "7",
+    "n": 288,
+    "median_h": 180.6
+   },
+   {
+    "events": "8",
+    "n": 193,
+    "median_h": 199.2
+   },
+   {
+    "events": "9",
+    "n": 190,
+    "median_h": 468.9
+   },
+   {
+    "events": "10",
+    "n": 143,
+    "median_h": 670.8
+   },
+   {
+    "events": "11",
+    "n": 119,
+    "median_h": 484.8
+   },
+   {
+    "events": "12",
+    "n": 94,
+    "median_h": 573.4
+   },
+   {
+    "events": "13",
+    "n": 85,
+    "median_h": 1343.0
+   },
+   {
+    "events": "14",
+    "n": 79,
+    "median_h": 1931.8
+   },
+   {
+    "events": "15+",
+    "n": 369,
+    "median_h": 2384.6
+   }
+  ],
+  "km_median_h": 127.4,
+  "S24": 64.4,
+  "S30d": 37.0,
+  "S1y": 21.5,
+  "hr": 2.07,
+  "hr_ci": [
+   1.91,
+   2.29
+  ],
+  "hr_lag1": 1.4,
+  "hr_lag24": 1.33,
+  "hr_lag24_ci": [
+   1.21,
+   1.44
+  ],
+  "beta1": -0.08,
+  "hr_w": [
+   {
+    "age": "< 1 h",
+    "no_lag": 4.48,
+    "lag1": null,
+    "lag24": null
+   },
+   {
+    "age": "1–24 h",
+    "no_lag": 2.23,
+    "lag1": 1.16,
+    "lag24": null
+   },
+   {
+    "age": "1–7 dní",
+    "no_lag": 1.92,
+    "lag1": 1.48,
+    "lag24": 1.18
+   },
+   {
+    "age": "7–30 dní",
+    "no_lag": 1.77,
+    "lag1": 1.55,
+    "lag24": 1.43
+   },
+   {
+    "age": "30 dní–1 rok",
+    "no_lag": 1.84,
+    "lag1": 1.58,
+    "lag24": 1.47
+   },
+   {
+    "age": "> 1 rok",
+    "no_lag": 1.44,
+    "lag1": 1.29,
+    "lag24": 1.25
+   }
+  ],
+  "split": {
+   "HR_recent": 2.7,
+   "HR_recent_low": 2.43,
+   "HR_recent_high": 2.98,
+   "HR_old": 0.98,
+   "HR_old_low": 0.86,
+   "HR_old_high": 1.12
+  },
+  "split_lag24": {
+   "HR_recent": 1.7,
+   "HR_recent_low": 1.52,
+   "HR_recent_high": 1.93,
+   "HR_old": 1.05,
+   "HR_old_low": 0.88,
+   "HR_old_high": 1.2
+  }
+ }
+}

@@ -1,0 +1,387 @@
+id,section,claim,article_value,analysis_value,difference,source,status
+1,Dataset,issues,5682,5682.0,0.0,issue_metrics.csv,PASS
+2,Dataset,repositories,31,31.0,0.0,issue_metrics.csv,PASS
+3,Dataset,timeline events,79717,79717.0,0.0,events_v2.csv + crossrefs_v2.csv,PASS
+4,Dataset,first pass contains no cross-references,0,0,,events_v2.csv,PASS
+5,Dataset,"second pass on November 26, 2026, all 5682 issues fetched, 0 failed",26,"2026-11-26 / {'crossrefs': 7309, 'failed': 0, 'fetched': 5682, 'issues_with_crossrefs': 2938}",,data/raw/full/runs/20261126T171151Z_004d89.json,PASS
+6,Dataset,cross-references kept (second pass),7245,7245.0,0.0,crossrefs_v2.csv,PASS
+7,Dataset,share of cross-references from pull requests (%),62,61.725328,0.274672,crossrefs_v2.csv,PASS
+8,Dataset,"second pass: one stored timeline per issue (5682, all HTTP 200)",5682,5682,,data/raw/full/crossrefs/*.jsonl,PASS
+9,Dataset,cross-references created after the first pass (dropped),64,64.0,0.0,data/raw/full/crossrefs/*.jsonl - crossrefs_v2.csv,PASS
+10,Dataset,all kept cross-references precede the first-pass collection of their issue,all,,,crossrefs_v2.csv,PASS
+11,Dataset,second pass = live check in all 120 issues,120 / 120,120 / 120 of 120,,second_pass_agreement.json,PASS
+12,Dataset,cross-references in the 120 checked issues,252,252.0,0.0,second_pass_agreement.json,PASS
+13,Dataset,closed issues,4827,4827.0,0.0,issue_metrics.csv,PASS
+14,Dataset,open issues,855,855.0,0.0,issue_metrics.csv,PASS
+15,Dataset,closed + open = issues,4827+855=5682,5682,,issue_metrics.csv,PASS
+16,Dataset,closed as completed,3467,3467.0,0.0,issue_metrics.csv,PASS
+17,Dataset,closed as not_planned,1339,1339.0,0.0,issue_metrics.csv,PASS
+18,Dataset,closed as duplicate,21,21.0,0.0,issue_metrics.csv,PASS
+19,Dataset,closure reasons sum to closed,3467+1339+21=4827,4827,,issue_metrics.csv,PASS
+20,Dataset,issues in the 2024 frames,49268,49268.0,0.0,issue_frame_v2.csv,PASS
+21,Dataset,group B repositories,24,24.0,0.0,issue_metrics.csv,PASS
+22,Dataset,additional repositories,7,7.0,0.0,issue_metrics.csv,PASS
+23,Dataset,additional repos with <150 cohort issues,4,4.0,0.0,issue_frame_v2.csv,PASS
+24,Dataset,open follow-up minimum (days),681,681.0,0.0,issue_metrics.csv observed_hours,PASS
+25,Dataset,open follow-up maximum (days),1047,1046.826792,0.173208,issue_metrics.csv observed_hours,PASS
+26,Dataset,open follow-up median (days),862,861.506292,0.493708,issue_metrics.csv observed_hours,PASS
+27,Dataset,share of bot events (%),10.5,10.541039,-0.041039,events_v2.csv + crossrefs_v2.csv (actor_type/actor_bot_login),PASS
+28,Dataset,open issues never have a lifetime,0,0,,issue_metrics.csv,PASS
+29,Dataset,open issues are censored in survival data (closed_event = 0),0,0,,issue_metrics.csv,PASS
+30,Dataset,closed issues: time_hours = lifetime_hours,all,,,issue_metrics.csv,PASS
+31,Methodology: events,lifecycle events,43524,43524.0,0.0,audit_event_types.csv,PASS
+32,Methodology: events,auxiliary events,30968,30968.0,0.0,audit_event_types.csv,PASS
+33,Methodology: events,cross-references among auxiliary events,7245,7245.0,0.0,audit_event_types.csv,PASS
+34,Methodology: events,closure events,5225,5225.0,0.0,audit_event_types.csv,PASS
+35,Methodology: events,closure class contains only `closed`,closed,closed,,audit_event_types.csv,PASS
+36,Methodology: events,reopenings (in lifecycle class),194,194.0,0.0,audit_event_types.csv,PASS
+37,Methodology: events,REOPEN classified as lifecycle,lifecycle,lifecycle,,audit_event_types.csv,PASS
+38,Methodology: events,classes sum to all events,43524+30968+5225=79717,79717,,audit_event_types.csv,PASS
+39,Methodology: events,no unclassified event types,0,0,,audit_event_types.csv,PASS
+40,Methodology: events,cross-references are auxiliary,auxiliary,auxiliary,,audit_event_types.csv,PASS
+41,Methodology: events,issues converted to discussions,65,65.0,0.0,issue_metrics.csv is_discussion,PASS
+42,Methodology: events,discussion conversions with the conversion before closed_at,63,63.0,0.0,issue_metrics.csv pattern,PASS
+43,Methodology: events,"event_count = lifecycle tokens (incl. REOPEN, excl. CLOSE/aux)",definition,recomputed from tokens_json,,issue_metrics.csv tokens_json,PASS
+44,Methodology: events,distinct_event_types = distinct lifecycle tokens,definition,recomputed from tokens_json,,issue_metrics.csv tokens_json,PASS
+45,Methodology: events,pattern_length = all tokens between CREATE and final CLOSE,definition,recomputed,,issue_metrics.csv tokens_json,PASS
+46,Methodology: events,earlier CLOSE tokens not in event_count,definition,,,issue_metrics.csv tokens_json,PASS
+47,Methodology: events,reopen_count = REOPEN tokens,definition,,,issue_metrics.csv,PASS
+48,Methodology: events,event_count_nolabel = event_count - LABEL/UNLABEL,definition,,,issue_metrics.csv,PASS
+49,Methodology: metrics,median event_count (closed),4,4.0,0.0,issue_metrics.csv,PASS
+50,Methodology: metrics,event_count Q1,2,2.0,0.0,issue_metrics.csv,PASS
+51,Methodology: metrics,event_count Q3,8,8.0,0.0,issue_metrics.csv,PASS
+52,Methodology: metrics,event_count max,138,138.0,0.0,issue_metrics.csv,PASS
+53,Methodology: metrics,median distinct types,2,2.0,0.0,issue_metrics.csv,PASS
+54,Methodology: metrics,distinct Q3,3,3.0,0.0,issue_metrics.csv,PASS
+55,Methodology: metrics,median lifetime closed (h),51.5,51.450278,0.049722,issue_metrics.csv,PASS
+56,Methodology: metrics,mean lifetime closed (h),1804,1804.182656,-0.182656,issue_metrics.csv,PASS
+57,Methodology: metrics,native issue types,143,143.0,0.0,issue_metrics.csv type_name,PASS
+58,Methodology: metrics,events before creation dropped,2,2.0,0.0,audit_flags.csv T07,PASS
+59,RQ1,distinct patterns,2907,2907.0,0.0,issue_metrics.csv / rq1_summary.json,PASS
+60,RQ1,top-1 issues,382,382.0,0.0,rq1_top20_patterns.csv,PASS
+61,RQ1,top-1 share %,7.9,7.913818,-0.013818,rq1_top20_patterns.csv,PASS
+62,RQ1,top-1 CI low %,4.3,4.337013,-0.037013,rq1_top20_patterns.csv,PASS
+63,RQ1,top-1 CI high %,12.1,12.057042,0.042958,rq1_top20_patterns.csv,PASS
+64,RQ1,top-1 repositories,22,22.0,0.0,issue_metrics.csv,PASS
+65,RQ1,rank 2 share % (CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE),4.1,4.14336,-0.04336,rq1_top20_patterns.csv,PASS
+66,RQ1,rank 3 share % (CREATE -> LABEL -> COMMENT -> CLOSE),3.6,3.604723,-0.004723,rq1_top20_patterns.csv,PASS
+67,RQ1,rank 4 share % (CREATE -> COMMENT -> COMMENT -> CLOSE),2.1,2.07168,0.02832,rq1_top20_patterns.csv,PASS
+68,RQ1,rank 5 share % (CREATE -> CLOSE),1.7,1.657344,0.042656,rq1_top20_patterns.csv,PASS
+69,RQ1,rank 5 pattern is CREATE -> CLOSE,CREATE -> CLOSE,CREATE -> CLOSE,,rq1_top20_patterns.csv,PASS
+70,RQ1,top-5 coverage %,19.4,19.390926,0.009074,rq1_summary.json,PASS
+71,RQ1,top-10 coverage %,24.1,24.052206,0.047794,rq1_summary.json,PASS
+72,RQ1,top-20 coverage %,28.5,28.547752,-0.047752,rq1_summary.json,PASS
+73,RQ1,patterns occurring once,2679,2679.0,0.0,rq1_summary.json,PASS
+74,RQ1,share of patterns occurring once %,92,92.156863,-0.156863,rq1_summary.json,PASS
+75,RQ1,"issues with unique pattern % (abstract, rounded)",56,55.500311,0.499689,rq1_summary.json,PASS
+76,RQ1,issues with unique pattern %,55.5,55.500311,-0.000311,rq1_summary.json,PASS
+77,RQ1,unique-pattern issues = patterns occurring once,2679 issues,2679,,issue_metrics.csv,PASS
+78,RQ1,patterns with >= 5 issues,72,72.0,0.0,rq1_summary.json,PASS
+79,RQ1,issues with REOPEN,133,133.0,0.0,issue_metrics.csv,PASS
+80,RQ1,issues with REOPEN %,2.8,2.755335,0.044665,issue_metrics.csv,PASS
+81,RQ1,every REOPEN pattern is unique,all unique,1,,issue_metrics.csv,PASS
+82,RQ1,discussion patterns %,1.3,1.305158,-0.005158,issue_metrics.csv,PASS
+83,RQ1,most discussion patterns end LOCK->CONVERT->CLOSE,mostly,0.98,,issue_metrics.csv,PASS
+84,RQ1,open issues with unique sequence %,82,82.105263,-0.105263,rq1_summary.json,PASS
+85,RQ1,chi2,2339,2339.299252,-0.299252,rq1_summary.json,PASS
+86,RQ1,chi2 df,150,150.0,0.0,rq1_summary.json,PASS
+87,RQ1,permutation p,0.0005,0.0005,0.0,rq1_summary.json,PASS
+88,RQ1,Cramer's V,0.31,0.311329,-0.001329,rq1_summary.json,PASS
+89,RQ1,min unique share % (fmt),34,33.5,0.5,rq1_per_repository.csv,PASS
+90,RQ1,min unique share repo is fmt,fmt,fmtlib/fmt,,rq1_per_repository.csv,PASS
+91,RQ1,unique share rust %,94,94.285714,-0.285714,rq1_per_repository.csv,PASS
+92,RQ1,unique share elasticsearch %,96,95.783133,0.216867,rq1_per_repository.csv,PASS
+93,RQ1,elasticsearch is the max unique share,96%,0.958,,rq1_per_repository.csv,PASS
+94,RQ1,most frequent pattern in fmtlib/fmt,CREATE -> COMMENT -> CLOSE,CREATE -> COMMENT -> CLOSE,,rq1_per_repository.csv,PASS
+95,RQ1,its share in fmtlib/fmt %,37,37.0,0.0,rq1_per_repository.csv,PASS
+96,RQ1,most frequent pattern in pallets/flask,CREATE -> COMMENT -> CLOSE,CREATE -> COMMENT -> CLOSE,,rq1_per_repository.csv,PASS
+97,RQ1,its share in pallets/flask %,34,34.210526,-0.210526,rq1_per_repository.csv,PASS
+98,RQ1,most frequent pattern in syncthing/syncthing,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE,,rq1_per_repository.csv,PASS
+99,RQ1,its share in syncthing/syncthing %,36,36.416185,-0.416185,rq1_per_repository.csv,PASS
+100,RQ1,most frequent pattern in spring-projects/spring-boot,CREATE -> LABEL -> MILESTONE -> CLOSE,CREATE -> LABEL -> MILESTONE -> CLOSE,,rq1_per_repository.csv,PASS
+101,RQ1,its share in spring-projects/spring-boot %,15,14.795918,0.204082,rq1_per_repository.csv,PASS
+102,RQ1,most frequent pattern in encode/httpx,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE,,rq1_per_repository.csv,PASS
+103,RQ1,its share in encode/httpx %,19,18.518519,0.481481,rq1_per_repository.csv,PASS
+104,RQ1,nine of the top-10 patterns consist only of comments/labels; the tenth is LABEL -> MILESTONE,9 + LABEL -> MILESTONE,COMMENT;LABEL -> LABEL -> COMMENT;LABEL -> COMMENT;COMMENT -> COMMENT;CLOSE;LABEL -> COMMENT -> COMMENT;LABEL -> LABEL -> COMMENT -> COMMENT;LABEL;COMMENT -> COMMENT -> COMMENT;LABEL -> MILESTONE,,rq1_top20_patterns.csv,PASS
+105,RQ1,first patterns with a cross-reference rank 19 and 20,"19, 20","[19, 20]",,rq1_top20_patterns.csv,PASS
+106,RQ1,rank 19 is CREATE -> CROSS_REFERENCE -> CLOSE,single reference,CREATE -> CROSS_REFERENCE -> CLOSE,,rq1_top20_patterns.csv,PASS
+107,RQ1,collapsed: top-1 share %,12.6,12.575098,0.024902,rq1_sensitivity_summary.csv,PASS
+108,RQ1,collapsed: top-2 share %,11.6,11.580692,0.019308,rq1_sensitivity_summary.csv (top2 - top1),PASS
+109,RQ1,collapsed: top-1 pattern,CREATE -> LABEL -> COMMENT -> CLOSE,CREATE -> LABEL -> COMMENT -> CLOSE,,rq1_sensitivity_summary.csv,PASS
+110,RQ1,collapsed: unique share %,43.0,43.049513,-0.049513,rq1_sensitivity_summary.csv,PASS
+111,RQ1,collapsed: top-5 coverage %,28.4,28.444168,-0.044168,rq1_sensitivity_summary.csv,PASS
+112,RQ1,unique share range low %,34,33.975554,0.024446,rq1_sensitivity_summary.csv,PASS
+113,RQ1,unique share range high %,57,56.722602,0.277398,rq1_sensitivity_summary.csv,PASS
+114,RQ1,most compressed representation: a third unique,a third,0.340,,rq1_sensitivity_summary.csv,PASS
+115,RQ1,closed issues with a cross-reference before closure,2003,2003.0,0.0,issue_metrics.csv crossref_count,PASS
+116,RQ1,closed issues with a cross-reference (%),41.5,41.495753,0.004247,issue_metrics.csv crossref_count,PASS
+117,RQ1,cross-references before closure (closed issues),3705,3705.0,0.0,issue_metrics.csv crossref_count,PASS
+118,RQ1,issues with a cross-reference = issues whose pattern changed,2003,2003,,issue_metrics.csv,PASS
+119,RQ1,without cross-references: distinct patterns,2657,2657.0,0.0,rq1_sensitivity_summary.csv,PASS
+120,RQ1,without cross-references: unique share %,50.0,50.031075,-0.031075,rq1_sensitivity_summary.csv,PASS
+121,RQ1,without cross-references: same top-5 patterns in the same order,same order,,,issue_metrics.csv pattern_first_pass / rq1_top20_patterns.csv,PASS
+122,RQ1,CREATE->COMMENT->CLOSE first in all non-collapsed variants,all,CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;CREATE -> COMMENT -> CLOSE;same in 200/200,,rq1_sensitivity_summary.csv,PASS
+123,RQ1,same top-1 in 200/200 random tie orders,200,200,,rq1_summary.json,PASS
+124,RQ2: classifier agreement,A vs B agreement %,90.6,90.6371,-0.0371,agreement_summary.csv,PASS
+125,RQ2: classifier agreement,A vs B kappa,0.87,0.867958,0.002042,agreement_summary.csv,PASS
+126,RQ2: classifier agreement,kappa CI low,0.81,0.813,-0.003,agreement_summary.csv,PASS
+127,RQ2: classifier agreement,kappa CI high,0.91,0.91,0.0,agreement_summary.csv,PASS
+128,RQ2: classifier agreement,both-assigned n,3101,3101.0,0.0,agreement_summary.csv,PASS
+129,RQ2: classifier agreement,both-assigned agreement %,97.3,97.323444,-0.023444,agreement_summary.csv,PASS
+130,RQ2: classifier agreement,both-assigned kappa,0.96,0.957566,0.002434,agreement_summary.csv,PASS
+131,RQ2: classifier agreement,label vs prefix n,655,655.0,0.0,agreement_summary.csv,PASS
+132,RQ2: classifier agreement,label vs prefix agreement %,93.1,93.129771,-0.029771,agreement_summary.csv,PASS
+133,RQ2: classifier agreement,label vs prefix kappa,0.88,0.883326,-0.003326,agreement_summary.csv,PASS
+134,RQ2: classifier agreement,positive agreement Bug,0.96,0.959804,0.000196,category_uncertainty.csv,PASS
+135,RQ2: classifier agreement,positive agreement Documentation,0.92,0.921615,-0.001615,category_uncertainty.csv,PASS
+136,RQ2: classifier agreement,positive agreement Question,0.89,0.891519,-0.001519,category_uncertainty.csv,PASS
+137,RQ2: classifier agreement,positive agreement Feature,0.72,0.721254,-0.001254,category_uncertainty.csv,PASS
+138,RQ2: classifier agreement,Feature has the lowest positive agreement,Feature,Feature,,category_uncertainty.csv,PASS
+139,RQ2: classifier agreement,native reference issues,143,143.0,0.0,reference_native_types.csv,PASS
+140,RQ2: classifier agreement,A assigns a type to native-reference issues,72,72.0,0.0,reference_native_types.csv,PASS
+141,RQ2: classifier agreement,A exact agreement with native %,66.7,66.666667,0.033333,reference_native_types.csv,PASS
+142,RQ2: classifier agreement,A merged agreement with native %,100,100.0,0.0,reference_native_types.csv,PASS
+143,RQ2: classifier agreement,B exact agreement with native %,64.4,64.367816,0.032184,reference_native_types.csv,PASS
+144,RQ2: classifier agreement,B merged agreement with native %,92.0,91.954023,0.045977,reference_native_types.csv,PASS
+145,RQ2: classifier agreement,native reference repositories,8,8.0,0.0,reference_native_types.csv,PASS
+146,RQ2: classifier agreement,native types contain no documentation/question,none,bug;enhancement;feature;suggestion;task;tracking issue,,issue_metrics.csv type_name,PASS
+147,RQ2: primary classification,typed closed issues (consensus),2542,2542.0,0.0,classifications_A_B.csv consensus_merged,PASS
+148,RQ2: primary classification,typed share %,52.7,52.662109,0.037891,classifications_A_B.csv,PASS
+149,RQ2: primary classification,Unknown closed issues,2285,2285.0,0.0,classifications_A_B.csv,PASS
+150,RQ2: primary classification,Unknown share %,47.3,47.337891,-0.037891,classifications_A_B.csv,PASS
+151,RQ2: primary classification,categories sum to closed issues,4827,4827,,classifications_A_B.csv,PASS
+152,RQ2: primary classification,category counts equal stored type counts,"Bug 1492, F/E 372, Doc 172, Q 221, Other 285, Unknown 2285",Unknown 2285; Bug 1492; Feature/Enhancement 372; Other 285; Question 221; Documentation 172,,type_counts_closed_by_classification.csv,PASS
+153,RQ2: primary classification,n Bug,1492,1492.0,0.0,classifications_A_B.csv,PASS
+154,RQ2: primary classification,n Feature/Enhancement,372,372.0,0.0,classifications_A_B.csv,PASS
+155,RQ2: primary classification,n Documentation,172,172.0,0.0,classifications_A_B.csv,PASS
+156,RQ2: primary classification,n Question,221,221.0,0.0,classifications_A_B.csv,PASS
+157,RQ2: primary classification,n Other,285,285.0,0.0,classifications_A_B.csv,PASS
+158,RQ2: primary classification,min coverage by classifier A %,3,2.631579,0.368421,rq2_coverage_by_repository.csv,PASS
+159,RQ2: primary classification,max coverage by classifier A %,97,96.5,0.5,rq2_coverage_by_repository.csv,PASS
+160,RQ2: primary classification,typed median event_count,5,5.0,0.0,issue_metrics.csv,PASS
+161,RQ2: primary classification,Unknown median event_count,3,3.0,0.0,issue_metrics.csv,PASS
+162,RQ2: primary classification,typed median without labels,2,2.0,0.0,issue_metrics.csv,PASS
+163,RQ2: primary classification,Unknown median without labels,2,2.0,0.0,issue_metrics.csv,PASS
+164,RQ2: primary classification,Question median events,3,3.0,0.0,issue_metrics.csv,PASS
+165,RQ2: primary classification,Question Q1,1,1.0,0.0,issue_metrics.csv,PASS
+166,RQ2: primary classification,Question Q3,4,4.0,0.0,issue_metrics.csv,PASS
+167,RQ2: primary classification,Question median label events,0,0.0,0.0,issue_metrics.csv,PASS
+168,RQ2: primary classification,Bug median events,5,5.0,0.0,issue_metrics.csv,PASS
+169,RQ2: primary classification,Feature/Enhancement median events,5,5.0,0.0,issue_metrics.csv,PASS
+170,RQ2: primary classification,Documentation median events,5,5.0,0.0,issue_metrics.csv,PASS
+171,RQ2: primary classification,Other median events,5,5.0,0.0,issue_metrics.csv,PASS
+172,RQ2: primary classification,largest repository share among Questions %,34,34.38914,-0.38914,issue_metrics.csv,PASS
+173,RQ2: primary classification,KW H event_count,148.4,148.404622,-0.004622,rq2_sensitivity_by_classification.csv,PASS
+174,RQ2: primary classification,KW df,4,4.0,0.0,rq2_sensitivity_by_classification.csv,PASS
+175,RQ2: primary classification,Holm p < 1e-29,<1e-29,1.34e-30,,rq2_sensitivity_by_classification.csv,PASS
+176,RQ2: primary classification,eta2_H event_count,0.057,0.056919,8.1e-05,rq2_sensitivity_by_classification.csv (column epsilon_squared = (H-k+1)/(n-k)),PASS
+177,RQ2: primary classification,eta2_H distinct,0.087,0.086885,0.000115,rq2_sensitivity_by_classification.csv,PASS
+178,RQ2: primary classification,stored 'epsilon_squared' equals (H-k+1)/(n-k) = eta2_H,0.0569,0.0569,,common.epsilon_squared,PASS
+179,RQ2: primary classification,partial eta2 event_count,0.010,0.009569,0.000431,rq2_sensitivity_by_classification.csv,PASS
+180,RQ2: primary classification,partial eta2 distinct,0.018,0.018435,-0.000435,rq2_sensitivity_by_classification.csv,PASS
+181,RQ2: primary classification,stratified Holm p event_count,0.002,0.001999,1e-06,rq2_sensitivity_by_classification.csv,PASS
+182,RQ2: primary classification,eta2_H without labels,0.013,0.01318,-0.00018,rq2_sensitivity_by_classification.csv,PASS
+183,RQ2: primary classification,stratified Holm p without labels,0.066,0.065967,3.3e-05,rq2_sensitivity_by_classification.csv,PASS
+184,RQ2: robustness,eta2_H range low (9 variants),0.055,0.0553,-0.0003,rq2_sensitivity_by_classification.csv,PASS
+185,RQ2: robustness,eta2_H range high,0.068,0.067632,0.000368,rq2_sensitivity_by_classification.csv,PASS
+186,RQ2: robustness,eta2_H no-label range low,0.011,0.010981,1.9e-05,rq2_sensitivity_by_classification.csv,PASS
+187,RQ2: robustness,eta2_H no-label range high,0.016,0.015805,0.000195,rq2_sensitivity_by_classification.csv,PASS
+188,RQ2: robustness,partial eta2 approx 0.01 in all variants,~0.01,0.0091-0.0120,,rq2_sensitivity_by_classification.csv,PASS
+189,RQ2: robustness,RR Question range low (event_count),0.81,0.809555,0.000445,rq2_gee_by_classification.csv,PASS
+190,RQ2: robustness,RR Question range high (event_count),0.86,0.863458,-0.003458,rq2_gee_by_classification.csv,PASS
+191,RQ2: robustness,RR Question range low (no labels),0.84,0.8356,0.0044,rq2_gee_by_classification.csv,PASS
+192,RQ2: robustness,RR Question range high (no labels),0.88,0.875205,0.004795,rq2_gee_by_classification.csv,PASS
+193,RQ2: robustness,"Question CI excludes 1 except one case (B fine, no labels)",1 exception,1: B_alternative/event_count_nolabel,,rq2_gee_by_classification.csv,PASS
+194,RQ2: robustness,exception RR,0.88,0.875205,0.004795,rq2_gee_by_classification.csv,PASS
+195,RQ2: robustness,exception CI low,0.77,0.765167,0.004833,rq2_gee_by_classification.csv,PASS
+196,RQ2: robustness,exception CI high,1.00,1.001068,-0.001068,rq2_gee_by_classification.csv,PASS
+197,RQ2: robustness,primary RR Question,0.85,0.848328,0.001672,rq2_gee_by_classification.csv,PASS
+198,RQ2: robustness,primary RR Question CI low,0.75,0.754836,-0.004836,rq2_gee_by_classification.csv,PASS
+199,RQ2: robustness,primary RR Question CI high,0.95,0.953399,-0.003399,rq2_gee_by_classification.csv,PASS
+200,RQ2: robustness,about 15% fewer events,15,15.167212,-0.167212,rq2_gee_by_classification.csv,PASS
+201,RQ2: robustness,12-19% fewer (low),12,12.479472,-0.479472,rq2_gee_by_classification.csv,PASS
+202,RQ2: robustness,12-19% fewer (high),19,19.044456,-0.044456,rq2_gee_by_classification.csv,PASS
+203,RQ2: robustness,primary RR F/E,0.83,0.828059,0.001941,rq2_gee_by_classification.csv,PASS
+204,RQ2: robustness,primary RR F/E CI low,0.71,0.705145,0.004855,rq2_gee_by_classification.csv,PASS
+205,RQ2: robustness,primary RR F/E CI high,0.97,0.972399,-0.002399,rq2_gee_by_classification.csv,PASS
+206,RQ2: robustness,B merged RR F/E,0.90,0.899931,6.9e-05,rq2_gee_by_classification.csv,PASS
+207,RQ2: robustness,B merged RR F/E CI low,0.76,0.761097,-0.001097,rq2_gee_by_classification.csv,PASS
+208,RQ2: robustness,B merged RR F/E CI high,1.06,1.06409,-0.00409,rq2_gee_by_classification.csv,PASS
+209,RQ2: robustness,B merged F/E CI includes 1,includes 1,0.761-1.064,,rq2_gee_by_classification.csv,PASS
+210,RQ2: robustness,B merged RR F/E no labels,0.96,0.955142,0.004858,rq2_gee_by_classification.csv,PASS
+211,RQ2: robustness,B merged RR F/E no labels CI low,0.79,0.788931,0.001069,rq2_gee_by_classification.csv,PASS
+212,RQ2: robustness,B merged RR F/E no labels CI high,1.16,1.156369,0.003631,rq2_gee_by_classification.csv,PASS
+213,RQ2: robustness,Documentation and Other never differ from Bug (CI includes 1),all CIs include 1,36/36,,rq2_gee_by_classification.csv,PASS
+214,RQ3: correlation,Spearman event_count,0.53,0.531125,-0.001125,rq3_correlations.csv,PASS
+215,RQ3: correlation,repo bootstrap CI low,0.47,0.47,0.0,rq3_correlations.csv,PASS
+216,RQ3: correlation,repo bootstrap CI high,0.58,0.584,-0.004,rq3_correlations.csv,PASS
+217,RQ3: correlation,Spearman distinct,0.38,0.384107,-0.004107,rq3_correlations.csv,PASS
+218,RQ3: correlation,Pearson raw,0.29,0.287981,0.002019,rq3_correlations.csv,PASS
+219,RQ3: correlation,Pearson log1p,0.52,0.518594,0.001406,rq3_correlations.csv,PASS
+220,RQ3: correlation,rho without label events,0.48,0.479481,0.000519,rq3_correlations.csv,PASS
+221,RQ3: correlation,rho without bot events,0.49,0.488308,0.001692,rq3_correlations.csv,PASS
+222,RQ3: correlation,rho without discussion conversions,0.53,0.529576,0.000424,rq3_sensitivity_correlations.csv,PASS
+223,RQ3: correlation,rho with alternative end rule (last closure event),0.53,0.530209,-0.000209,rq3_sensitivity_correlations.csv,PASS
+224,RQ3: correlation,leave-one-out rho low,0.52,0.519906,9.4e-05,rq3_leave_one_repository_out.csv,PASS
+225,RQ3: correlation,leave-one-out rho high,0.55,0.546459,0.003541,rq3_leave_one_repository_out.csv,PASS
+226,RQ3: correlation,median lifetime <= 10 h for 0-3 events,few hours,4.3;2.6;9.4;8.3,,issue_metrics.csv,PASS
+227,RQ3: correlation,median lifetime hundreds of hours at 10 events,hundreds,671,,issue_metrics.csv,PASS
+228,RQ3: correlation,pooled within-repository rho,0.49,0.491504,-0.001504,rq3_within_repository_v1method.csv,PASS
+229,RQ3: correlation,stratified permutation p <= 0.0001,<=0.0001,0.000100,,rq3_within_repository_v1method.csv,PASS
+230,RQ3: correlation,meta k,30,30.0,0.0,rq3_summary.json,PASS
+231,RQ3: correlation,meta pooled rho,0.51,0.505686,0.004314,rq3_summary.json,PASS
+232,RQ3: correlation,meta CI low,0.43,0.434595,-0.004595,rq3_summary.json,PASS
+233,RQ3: correlation,meta CI high,0.57,0.570515,-0.000515,rq3_summary.json,PASS
+234,RQ3: correlation,I2,0.90,0.901883,-0.001883,rq3_summary.json,PASS
+235,RQ3: correlation,prediction interval low,0.07,0.074347,-0.004347,rq3_summary.json,PASS
+236,RQ3: correlation,prediction interval high,0.78,0.777631,0.002369,rq3_summary.json,PASS
+237,RQ3: correlation,min per-repo rho (requests),0.06,0.05937,0.00063,rq3_per_repository_spearman.csv,PASS
+238,RQ3: correlation,min is requests and not significant,"requests, n.s.",psf/requests p_holm=0.51,,rq3_per_repository_spearman.csv,PASS
+239,RQ3: correlation,max per-repo rho (react),0.78,0.78491,-0.00491,rq3_per_repository_spearman.csv,PASS
+240,RQ3: correlation,max is react,react,react/react,,rq3_per_repository_spearman.csv,PASS
+241,RQ3: correlation,rho positive in every repository,all > 0,min 0.059,,rq3_per_repository_spearman.csv,PASS
+242,RQ3: correlation,repositories significant after Holm,27,27.0,0.0,rq3_per_repository_spearman.csv,PASS
+243,RQ3: correlation,repositories in per-repo analysis,30,30.0,0.0,rq3_per_repository_spearman.csv,PASS
+244,RQ3: correlation,mixed model slope,2.62,2.623486,-0.003486,rq3_mixed_model.csv,PASS
+245,RQ3: correlation,mixed model CI low,2.50,2.495116,0.004884,rq3_mixed_model.csv,PASS
+246,RQ3: correlation,mixed model CI high,2.75,2.751855,-0.001855,rq3_mixed_model.csv,PASS
+247,RQ3: patterns,frequent-pattern median lifetime low (h),1.4,1.448055,-0.048056,rq3_pattern_groups_primary.csv,PASS
+248,RQ3: patterns,frequent-pattern median lifetime high (h),4.5,4.455417,0.044583,rq3_pattern_groups_primary.csv,PASS
+249,RQ3: patterns,other patterns median lifetime (h),119.0,119.048611,-0.048611,rq3_pattern_groups_primary.csv,PASS
+250,RQ3: patterns,eta2_H pattern groups,0.174,0.174455,-0.000455,rq3_summary.json,PASS
+251,RQ3: patterns,partial eta2 pattern groups,0.159,0.158522,0.000478,rq3_summary.json,PASS
+252,RQ3: patterns,frequent patterns do not differ among themselves (Holm p >= 0.05),>= 0.05,min 0.328 (10 pairs),,rq3_pattern_dunn_primary.csv,PASS
+253,RQ3: survival,KM median all issues (h),127.4,127.3825,0.0175,rq3_km_summary.csv,PASS
+254,RQ3: survival,KM median (days),5.3,5.307604,-0.007604,rq3_km_summary.csv,PASS
+255,RQ3: survival,KM median / closed median,2.5,2.475837,0.024163,rq3_km_summary.csv / issue_metrics.csv,PASS
+256,RQ3: survival,S(24 h) %,64.4,64.36114,0.03886,rq3_km_summary.csv,PASS
+257,RQ3: survival,S(30 d) %,37.0,36.994016,0.005984,rq3_km_summary.csv,PASS
+258,RQ3: survival,S(1 yr) %,21.5,21.524111,-0.024111,rq3_km_summary.csv,PASS
+259,RQ3: survival,Cox HR stratified,2.07,2.072785,-0.002785,rq3_summary.json,PASS
+260,RQ3: survival,Cox HR CI low,1.91,1.907371,0.002629,rq3_summary.json,PASS
+261,RQ3: survival,Cox HR CI high,2.29,2.293794,-0.003794,rq3_summary.json,PASS
+262,RQ3: survival,Cox model uses all issues and all closures,5682 / 4827,5682 / 4827,,rq3_summary.json,PASS
+263,RQ3: survival,primary Cox bootstrap reps,300,300,,rq3_summary.json,PASS
+264,RQ3: survival,lifelines cross-check HR,2.08,2.075483,0.004517,rq3_summary.json,PASS
+265,RQ3: survival,unstratified HR,1.67,1.665223,0.004777,rq3_summary.json,PASS
+266,RQ3: survival,lag 1h HR,1.40,1.403103,-0.003103,rq3_summary.json,PASS
+267,RQ3: survival,lag 1h CI low,1.28,1.275283,0.004717,rq3_summary.json,PASS
+268,RQ3: survival,lag 1h CI high,1.52,1.520629,-0.000629,rq3_summary.json,PASS
+269,RQ3: survival,lag 1h bootstrap reps,200,200,,rq3_summary.json,PASS
+270,RQ3: survival,lag 24h HR,1.33,1.332218,-0.002218,rq3_summary.json,PASS
+271,RQ3: survival,lag 24h CI low,1.21,1.208594,0.001406,rq3_summary.json,PASS
+272,RQ3: survival,lag 24h CI high,1.44,1.443555,-0.003555,rq3_summary.json,PASS
+273,RQ3: survival,lag 24h bootstrap reps,200,200,,rq3_summary.json,PASS
+274,RQ3: survival,per-repository Cox models,30,30.0,0.0,rq3_cox_tv_by_repository.csv,PASS
+275,RQ3: survival,per-repository HR min,1.57,1.570103,-0.000103,rq3_cox_tv_by_repository.csv,PASS
+276,RQ3: survival,per-repository HR max,5.32,5.315579,0.004421,rq3_cox_tv_by_repository.csv,PASS
+277,RQ3: survival,interaction beta1,-0.08,-0.080739,0.000739,rq3_summary.json,PASS
+278,RQ3: survival,interaction beta1 CI low,-0.12,-0.124327,0.004327,rq3_summary.json,PASS
+279,RQ3: survival,interaction beta1 CI high,-0.04,-0.036998,-0.003002,rq3_summary.json,PASS
+280,RQ3: survival,"interaction beta1, lag 1h",0.03,0.03335,-0.00335,rq3_summary.json,PASS
+281,RQ3: survival,"interaction beta1, lag 24h",0.03,0.031248,-0.001248,rq3_summary.json,PASS
+282,RQ3: survival,age windows partition the closures (no lag),4827,4827,,rq3_cox_age_windows.csv,PASS
+283,RQ3: survival,"HR window 0-1h, lag 0 h",4.48,4.481221,-0.001221,rq3_cox_age_windows.csv,PASS
+284,RQ3: survival,"HR window 1-24h, lag 0 h",2.23,2.233142,-0.003142,rq3_cox_age_windows.csv,PASS
+285,RQ3: survival,"HR window 1-7d, lag 0 h",1.92,1.920493,-0.000493,rq3_cox_age_windows.csv,PASS
+286,RQ3: survival,"HR window 7-30d, lag 0 h",1.77,1.768258,0.001742,rq3_cox_age_windows.csv,PASS
+287,RQ3: survival,"HR window 30-365d, lag 0 h",1.84,1.844767,-0.004767,rq3_cox_age_windows.csv,PASS
+288,RQ3: survival,"HR window >365d, lag 0 h",1.44,1.44325,-0.00325,rq3_cox_age_windows.csv,PASS
+289,RQ3: survival,"HR window 1-24h, lag 1 h",1.16,1.163951,-0.003951,rq3_cox_age_windows.csv,PASS
+290,RQ3: survival,"HR window 1-7d, lag 1 h",1.48,1.478498,0.001502,rq3_cox_age_windows.csv,PASS
+291,RQ3: survival,"HR window 7-30d, lag 1 h",1.55,1.545977,0.004023,rq3_cox_age_windows.csv,PASS
+292,RQ3: survival,"HR window 30-365d, lag 1 h",1.58,1.580756,-0.000756,rq3_cox_age_windows.csv,PASS
+293,RQ3: survival,"HR window >365d, lag 1 h",1.29,1.28863,0.00137,rq3_cox_age_windows.csv,PASS
+294,RQ3: survival,"HR window 1-7d, lag 24 h",1.18,1.180678,-0.000678,rq3_cox_age_windows.csv,PASS
+295,RQ3: survival,"HR window 7-30d, lag 24 h",1.43,1.433913,-0.003913,rq3_cox_age_windows.csv,PASS
+296,RQ3: survival,"HR window 30-365d, lag 24 h",1.47,1.466619,0.003381,rq3_cox_age_windows.csv,PASS
+297,RQ3: survival,"HR window >365d, lag 24 h",1.25,1.254035,-0.004035,rq3_cox_age_windows.csv,PASS
+298,RQ3: survival,HR >365 d CI low,1.18,1.178846,0.001154,rq3_cox_age_windows.csv,PASS
+299,RQ3: survival,HR >365 d CI high,1.77,1.769834,0.000166,rq3_cox_age_windows.csv,PASS
+300,RQ3: survival,"HR 1-24 h, 1 h lag, CI low",0.96,0.956697,0.003303,rq3_cox_age_windows.csv,PASS
+301,RQ3: survival,"HR 1-24 h, 1 h lag, CI high",1.34,1.343504,-0.003504,rq3_cox_age_windows.csv,PASS
+302,RQ3: survival,all window estimates are above 1,> 1,min 1.16,,rq3_cox_age_windows.csv,PASS
+303,RQ3: survival,"30-day split, lag 0 h, HR_recent",2.70,2.701055,-0.001055,rq3_cox_recent_vs_old.csv,PASS
+304,RQ3: survival,"30-day split, lag 0 h, HR_recent_low",2.43,2.433132,-0.003132,rq3_cox_recent_vs_old.csv,PASS
+305,RQ3: survival,"30-day split, lag 0 h, HR_recent_high",2.98,2.97508,0.00492,rq3_cox_recent_vs_old.csv,PASS
+306,RQ3: survival,"30-day split, lag 0 h, HR_old",0.98,0.984497,-0.004497,rq3_cox_recent_vs_old.csv,PASS
+307,RQ3: survival,"30-day split, lag 0 h, HR_old_low",0.86,0.855012,0.004988,rq3_cox_recent_vs_old.csv,PASS
+308,RQ3: survival,"30-day split, lag 0 h, HR_old_high",1.12,1.122458,-0.002458,rq3_cox_recent_vs_old.csv,PASS
+309,RQ3: survival,"30-day split, lag 1 h, HR_recent",1.74,1.738207,0.001793,rq3_cox_recent_vs_old.csv,PASS
+310,RQ3: survival,"30-day split, lag 1 h, HR_recent_low",1.56,1.558687,0.001313,rq3_cox_recent_vs_old.csv,PASS
+311,RQ3: survival,"30-day split, lag 1 h, HR_recent_high",1.92,1.923975,-0.003975,rq3_cox_recent_vs_old.csv,PASS
+312,RQ3: survival,"30-day split, lag 1 h, HR_old",1.05,1.045394,0.004606,rq3_cox_recent_vs_old.csv,PASS
+313,RQ3: survival,"30-day split, lag 1 h, HR_old_low",0.87,0.873294,-0.003294,rq3_cox_recent_vs_old.csv,PASS
+314,RQ3: survival,"30-day split, lag 1 h, HR_old_high",1.20,1.203653,-0.003653,rq3_cox_recent_vs_old.csv,PASS
+315,RQ3: survival,"30-day split, lag 24 h, HR_recent",1.70,1.696303,0.003697,rq3_cox_recent_vs_old.csv,PASS
+316,RQ3: survival,"30-day split, lag 24 h, HR_recent_low",1.52,1.519642,0.000358,rq3_cox_recent_vs_old.csv,PASS
+317,RQ3: survival,"30-day split, lag 24 h, HR_recent_high",1.93,1.929741,0.000259,rq3_cox_recent_vs_old.csv,PASS
+318,RQ3: survival,"30-day split, lag 24 h, HR_old",1.05,1.0476,0.0024,rq3_cox_recent_vs_old.csv,PASS
+319,RQ3: survival,"30-day split, lag 24 h, HR_old_low",0.88,0.87987,0.00013,rq3_cox_recent_vs_old.csv,PASS
+320,RQ3: survival,"30-day split, lag 24 h, HR_old_high",1.20,1.202937,-0.002937,rq3_cox_recent_vs_old.csv,PASS
+321,RQ3: survival,"7-day split, no lag, HR_recent",2.90,2.902703,-0.002703,rq3_cox_recent_vs_old.csv,PASS
+322,RQ3: survival,"7-day split, no lag, HR_old",1.20,1.199248,0.000752,rq3_cox_recent_vs_old.csv,PASS
+323,RQ3: survival,"7-day split, no lag, HR_old_low",1.07,1.069612,0.000388,rq3_cox_recent_vs_old.csv,PASS
+324,RQ3: survival,"7-day split, no lag, HR_old_high",1.32,1.315612,0.004388,rq3_cox_recent_vs_old.csv,PASS
+325,RQ3: survival,landmark HR at 24 h,1.10,1.09695,0.00305,rq3_cox_landmarks.csv,PASS
+326,RQ3: survival,landmark HR at 168 h,1.10,1.101863,-0.001863,rq3_cox_landmarks.csv,PASS
+327,RQ3: survival,landmark HR at 720 h,1.05,1.054796,-0.004796,rq3_cox_landmarks.csv,PASS
+328,RQ3: survival,landmark HR at 8760 h,1.05,1.048627,0.001373,rq3_cox_landmarks.csv,PASS
+329,RQ3: survival,all landmark CIs include 1,include 1,max low 0.9998,,rq3_cox_landmarks.csv,PASS
+330,RQ1: live check,live sample sizes,80 / 40,80 / 40,,crossref_summary.json,PASS
+331,RQ1: live check,all other events match in all 120 issues,120,120,,crossref_summary.json,PASS
+332,RQ1: live check,random issues with a cross-reference before closure,39,39.0,0.0,crossref_summary.json,PASS
+333,RQ1: live check,share random,49,48.75,0.25,crossref_summary.json,PASS
+334,RQ1: live check,share random CI low,38,38.107879,-0.107879,crossref_summary.json,PASS
+335,RQ1: live check,share random CI high,60,59.506666,0.493334,crossref_summary.json,PASS
+336,RQ1: live check,top-5 issues with a cross-reference,2,2.0,0.0,crossref_summary.json,PASS
+337,RQ1: live check,share top-5 CI high,17,16.503877,0.496123,crossref_summary.json,PASS
+338,RQ1: live check,live-check upper bound (62%) >= unique share after the second pass,>= 55.5%,0.619,,crossref_summary.json + rq1_summary.json,PASS
+339,Supplementary,closed within 24 h %,36.0,35.955649,0.044351,supplementary_summary.json,PASS
+340,Supplementary,closed within 48 h %,42.1,42.133052,-0.033052,supplementary_summary.json,PASS
+341,Supplementary,median time to first non-author comment (h),19.8,19.758333,0.041667,time_to_first_activity.csv,PASS
+342,Supplementary,landmark 24 h HR,1.09,1.093583,-0.003583,supplementary_summary.json,PASS
+343,Supplementary,landmark 24 h concordance,0.52,0.519457,0.000543,supplementary_summary.json,PASS
+344,Supplementary,bot activity HR,1.37,1.37383,-0.00383,supplementary_summary.json,PASS
+345,Supplementary,bot activity CI low,1.17,1.170092,-9.2e-05,supplementary_summary.json,PASS
+346,Supplementary,bot activity CI high,1.61,1.613043,-0.003043,supplementary_summary.json,PASS
+347,Supplementary,median lifetime not planned (h),14.3,14.269167,0.030833,closure_reasons_summary.csv,PASS
+348,Supplementary,median lifetime completed (h),71.2,71.245,-0.045,closure_reasons_summary.csv,PASS
+349,Supplementary,closure-reason effect sizes eta2_H <= 0.015 (upper bound),<= 0.015,max 0.0145,,closure_reasons_tests.csv,PASS
+350,Supplementary,not-planned share min %,0,0.0,0.0,closure_reasons_by_repository.csv (shares),PASS
+351,Supplementary,not-planned share max %,62,61.849711,0.150289,closure_reasons_by_repository.csv (shares),PASS
+352,Supplementary,languages: p median lifetime,0.62,0.618853,0.001147,language_strata_tests.csv,PASS
+353,Supplementary,languages: p median events,0.77,0.769697,0.000303,language_strata_tests.csv,PASS
+354,Supplementary,languages: repositories,24,24.0,0.0,language_strata_tests.csv,PASS
+355,Tables and figures: consistency,Table I: strata sum to total (repositories),31,31.0,,tables/tab_dataset.tex,PASS
+356,Tables and figures: consistency,Table I: strata sum to total (issues),"5\,682",5682.0,,tables/tab_dataset.tex,PASS
+357,Tables and figures: consistency,Table I: strata sum to total (closed),"4\,827",4827.0,,tables/tab_dataset.tex,PASS
+358,Tables and figures: consistency,Table I: strata sum to total (open),855,855.0,,tables/tab_dataset.tex,PASS
+359,Tables and figures: consistency,Table I: strata sum to total (events),"79\,717",79717.0,,tables/tab_dataset.tex,PASS
+360,Tables and figures: consistency,Table I: issues = closed + open (C++),800,800.0,,tables/tab_dataset.tex,PASS
+361,Tables and figures: consistency,Table I: issues = closed + open (Go),800,800.0,,tables/tab_dataset.tex,PASS
+362,Tables and figures: consistency,Table I: issues = closed + open (Java),800,800.0,,tables/tab_dataset.tex,PASS
+363,Tables and figures: consistency,Table I: issues = closed + open (JS/TS),800,800.0,,tables/tab_dataset.tex,PASS
+364,Tables and figures: consistency,Table I: issues = closed + open (Python),794,794.0,,tables/tab_dataset.tex,PASS
+365,Tables and figures: consistency,Table I: issues = closed + open (Rust),800,800.0,,tables/tab_dataset.tex,PASS
+366,Tables and figures: consistency,Table I: issues = closed + open (Additional$^{\mathrm{a}}$),888,888.0,,tables/tab_dataset.tex,PASS
+367,Tables and figures: consistency,Table I: issues = closed + open (\textbf{Total}),"5\,682",5682.0,,tables/tab_dataset.tex,PASS
+368,Tables and figures: consistency,Table IV: type counts + Unknown = 4827,4827,4827.0,,tables/tab_rq2_types.tex,PASS
+369,Tables and figures: consistency,Table II: shares = n / 4827,8 rows,,,tables/tab_rq1_top.tex,PASS
+370,Tables and figures: consistency,Table II: shares inside their CIs,8 rows,,,tables/tab_rq1_top.tex,PASS
+371,Tables and figures: consistency,Table VII: each HR inside its CI,4 + 6 estimates,,,tables/tab_rq3_cox.tex,PASS
+372,Tables and figures: consistency,Fig. 1: pattern counts and top-5 coverage equal RQ1 results,2907/19.4%; 2333/28.4%,2907/0.1939; 2333/0.2844,,numbers_used.json / rq1 results,PASS
+373,Tables and figures: consistency,patterns occurring more than once (Fig. 1 text),228,228.0,0.0,rq1_summary.json,PASS
+374,Tables and figures: consistency,repeated patterns cover 44.5% of closed issues (Fig. 1 text),44.5,44.499689,0.000311,numbers_used.json,PASS
+375,Tables and figures: consistency,repeated patterns cover 1 - unique share (Fig. 1),44.5%,0.4450,,numbers_used.json,PASS
+376,Tables and figures: consistency,Table II patterns equal rq1_top20_patterns.csv (ranks 1-8),top 8,,,numbers_used.json / rq1_top20_patterns.csv,PASS
+377,Tables and figures: consistency,Fig. 2: x-axis (0-22) contains all boxes and 10-90% whiskers,<= 22,max 90th pct 15,,issue_metrics.csv,PASS
+378,Tables and figures: consistency,Fig. 3: only event counts with n >= 20 plotted; 20+ pooled,>= 20,min n 20,,issue_metrics.csv,PASS
+379,Tables and figures: consistency,"Fig. 4: 30 repositories (pluggy, 9 issues, omitted)",30,30,,rq3_per_repository_spearman.csv,PASS
+380,Tables and figures: consistency,Fig. 5 left: KM curve crosses 0.5 at the stated median,0.5 at 127.4 h,S=0.500,,rq3_km_curves.csv,PASS
+381,Environment,Python version of the analysis,3.13,3.13.7,,analysis_manifest.json,PASS
+382,Related work (literature),Bissyande et al.: projects studied,"20,000",source text,,"Bissyande 2013, abstract: 'the study used about 20,000 projects'",PASS
+383,Related work (literature),Bissyande et al.: projects with issues,30%,source text,,"Bissyande 2013, Sec. IV-A: 'About 30% of the projects have issue trackers containing some issues'",PASS
+384,Related work (literature),Herzig et al.: issue reports inspected,"7,000",source text,,"Herzig 2013, abstract: 'more than 7,000 issue reports'",PASS
+385,Related work (literature),Herzig et al.: share of bug reports misclassified,33.8%,source text,,"Herzig 2013, Sec. I: '33.8% of all bug reports do not refer to corrective code maintenance'",PASS
+386,Related work (literature),Cabot et al.: projects analysed,three million,source text,,"Cabot 2015, abstract: 'more than three million of GitHub projects'",PASS

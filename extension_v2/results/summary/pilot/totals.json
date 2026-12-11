@@ -1,0 +1,58 @@
+{
+ "repositories": 2,
+ "issues": 400,
+ "closed": 340,
+ "open": 60,
+ "events": 5564,
+ "state_reason_closed": {
+  "completed": 304,
+  "not_planned": 33,
+  "duplicate": 3
+ },
+ "state_reason_open": {
+  "null": 58,
+  "reopened": 2
+ },
+ "open_at_24h": 239,
+ "open_at_48h": 200,
+ "landmark_undetermined_24h": 0,
+ "closed_by_derived": 340,
+ "requests_total": 876,
+ "requests_by_resource": {
+  "core": 806,
+  "search": 70
+ },
+ "requests_by_status": {
+  "200": 875,
+  "403": 1
+ },
+ "detail_requests": 400,
+ "runs": [
+  {
+   "run_id": "20261112T202126Z_37496c",
+   "script": "collect_issues_v2.py",
+   "started_at": "2026-11-12T20:21:26.756411Z",
+   "finished_at": "2026-11-12T20:30:10.165861Z",
+   "requests": 474,
+   "retries": 0,
+   "network_errors": 0,
+   "rate_limit_waits": 2,
+   "rate_limit_wait_seconds": 70.7,
+   "http_errors_json": "{}",
+   "duration_min": 8.7
+  },
+  {
+   "run_id": "20261112T203035Z_9f3440",
+   "script": "collect_events_v2.py",
+   "started_at": "2026-11-12T20:30:35.006548Z",
+   "finished_at": "2026-11-12T20:35:43.273047Z",
+   "requests": 402,
+   "retries": 0,
+   "network_errors": 0,
+   "rate_limit_waits": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "http_errors_json": "{}",
+   "duration_min": 5.1
+  }
+ ]
+}

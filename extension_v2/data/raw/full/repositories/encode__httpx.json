@@ -1,0 +1,35 @@
+{
+ "archived": false,
+ "collected_at": "2026-11-12T22:22:50.189964Z",
+ "created_at": "2019-04-04T12:27:00Z",
+ "default_branch": "master",
+ "disabled": false,
+ "fork": false,
+ "forks_count": 1867,
+ "full_name": "encode/httpx",
+ "has_discussions": true,
+ "has_issues": true,
+ "language": "Python",
+ "languages_bytes": {
+  "Python": 570031,
+  "Shell": 2821
+ },
+ "license_spdx": "BSD-3-Clause",
+ "open_issues_and_prs_count": 140,
+ "owner_name": "encode",
+ "owner_type": "Organization",
+ "pushed_at": "2026-10-02T12:53:43Z",
+ "redirected": false,
+ "repository_id": 179492861,
+ "requested_name": "encode/httpx",
+ "run_id": "20261112T215201Z_dc0023",
+ "stargazers_count": 15801,
+ "topics": [
+  "asyncio",
+  "http",
+  "python",
+  "trio"
+ ],
+ "updated_at": "2026-11-12T22:05:15Z",
+ "visibility": "public"
+}

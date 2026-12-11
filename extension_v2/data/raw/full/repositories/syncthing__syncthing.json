@@ -1,0 +1,42 @@
+{
+ "archived": false,
+ "collected_at": "2026-11-12T22:14:32.826749Z",
+ "created_at": "2013-11-26T09:48:21Z",
+ "default_branch": "main",
+ "disabled": false,
+ "fork": false,
+ "forks_count": 5592,
+ "full_name": "syncthing/syncthing",
+ "has_discussions": false,
+ "has_issues": true,
+ "language": "Go",
+ "languages_bytes": {
+  "Batchfile": 124,
+  "CSS": 26579,
+  "Dockerfile": 1746,
+  "Go": 2968437,
+  "HTML": 249439,
+  "JavaScript": 198052,
+  "PowerShell": 264,
+  "Ruby": 723,
+  "Shell": 61881
+ },
+ "license_spdx": "MPL-2.0",
+ "open_issues_and_prs_count": 400,
+ "owner_name": "syncthing",
+ "owner_type": "Organization",
+ "pushed_at": "2026-11-10T01:03:04Z",
+ "redirected": false,
+ "repository_id": 14712850,
+ "requested_name": "syncthing/syncthing",
+ "run_id": "20261112T215201Z_dc0023",
+ "stargazers_count": 90414,
+ "topics": [
+  "go",
+  "p2p",
+  "peer-to-peer",
+  "synchronization"
+ ],
+ "updated_at": "2026-11-12T22:13:30Z",
+ "visibility": "public"
+}

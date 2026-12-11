@@ -1,0 +1,683 @@
+repository,issue_number,title,issue_type,lifetime_hours,event_count,distinct_event_types,reopen_count,pattern
+facebook/react,37824,Test from the MCP demo,Unknown,0.02361111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+facebook/react,37813,Bug: Hiding a dehydrated Activity hides every sibling after it,Unknown,7.158611111111111,0,0,0,CREATE -> CROSS_REFERENCE -> REFERENCE -> CLOSE
+facebook/react,37811,Bug:,Unknown,15.125555555555556,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37795,Bug: use() crashes in DEV with `TypeError: Cannot add property _debugInfo` when the thenable is frozen/non-extensible,Unknown,89.22694444444444,0,0,0,CREATE -> CROSS_REFERENCE -> REFERENCE -> CLOSE
+facebook/react,37787,"[DevTools Bug] Cannot add child ""20185"" to parent ""19588"" because parent node was not found in the Store.",Bug,24.55361111111111,5,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,37728,Bug: [Flight] Client throws `object null is not iterable` reviving an AggregateError whose inner errors have no stack frames,Unknown,113.01694444444445,0,0,0,CREATE -> CROSS_REFERENCE -> SUBSCRIBE -> CLOSE
+facebook/react,37709,Bug: Resuming a prerender that was aborted while a retried task was rendering drops part of the boundary,Unknown,335.1561111111111,0,0,0,CREATE -> CROSS_REFERENCE -> CROSS_REFERENCE -> CLOSE
+facebook/react,37681,[DevTools Bug]: Extension reloads on client-side navigation,Bug,329.6838888888889,10,3,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> ASSIGN -> COMMENT -> COMMENT -> CROSS_REFERENCE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CROSS_REFERENCE -> COMMENT -> REFERENCE -> CLOSE
+facebook/react,37628,Bug: dev-mode Component Performance Track prop diff re-walks aliased references; cost scales linearly with alias count,Unknown,47.77333333333333,3,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,37584,"Bug: hydration cursor is not rewound when a host fiber is replayed, so hydration fails on an identical tree",Unknown,66.47,5,2,0,CREATE -> COMMENT -> COMMENT -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,37578,Bug: FragmentInstance.compareDocumentPosition(document) throws TypeError,Unknown,13.04,0,0,0,CREATE -> CROSS_REFERENCE -> REFERENCE -> CLOSE
+facebook/react,37577,[DevTools] inspectHooks throws on use(browser()) and blanks the Components tab,Unknown,0.07722222222222222,0,0,0,CREATE -> CLOSE
+facebook/react,37553,[eslint-plugin-react-hooks] purity rule misses new Date() during render,Unknown,138.0525,1,1,0,CREATE -> CROSS_REFERENCE -> COMMENT -> REFERENCE -> CLOSE
+facebook/react,37548,Bug:,Unknown,58.03888888888889,1,1,0,CREATE -> LABEL -> CROSS_REFERENCE -> CLOSE
+facebook/react,37544,Bug:,Unknown,66.86472222222223,1,1,0,CREATE -> LABEL -> CROSS_REFERENCE -> CLOSE
+facebook/react,37521,Bug: ESLint flags just refering (not calling) functions that use refs as accessing refs (react-hooks/refs),Unknown,910.6713888888889,1,1,0,CREATE -> LABEL -> CROSS_REFERENCE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> CROSS_REFERENCE -> CROSS_REFERENCE -> CLOSE
+facebook/react,37517,Bug:,Unknown,0.014444444444444444,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37508,"[DevTools Bug] Cannot remove node ""1708"" because no matching node was found in the Store.",Bug,205.50694444444446,7,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> UNSUBSCRIBE -> COMMENT -> UNSUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,37490,"depois que eu fiz o login, a pagina carrega e depois aparece dizendo que ocorreu um erroBug:",Unknown,0.3466666666666667,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37460,Bug:,Unknown,11.424444444444445,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37459,Bug:,Unknown,13.438333333333333,2,2,0,CREATE -> LABEL -> COMMENT -> CLOSE
+facebook/react,37458,Bug:,Unknown,18.04611111111111,6,2,0,CREATE -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37451,Fragment observers retain removed child elements,Unknown,33.82694444444444,0,0,0,CREATE -> CROSS_REFERENCE -> CROSS_REFERENCE -> CLOSE
+facebook/react,37449,Fragment event listeners cannot be re-added after signal abort,Unknown,56.426944444444445,0,0,0,CREATE -> CROSS_REFERENCE -> CROSS_REFERENCE -> CLOSE
+facebook/react,37404,Bug:,Unknown,67.81,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37402,Bug:,Unknown,70.6925,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37396,Bug:,Unknown,117.65472222222222,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37391,Bug:,Unknown,8.274444444444445,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37390,Bug:,Unknown,8.65,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37387,Bug: ToggleEvent is missing source property,Unknown,8.106111111111112,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37377,"[DevTools Bug] Cannot remove node ""2450"" because no matching node was found in the Store.",Bug,395.59472222222223,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,37361,"Bug: Flight client (DEV) freezes element props before late-resolving references are written into them → ""Cannot assign to read only property""",Unknown,351.8963888888889,4,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+facebook/react,37343,Bug: [Flight] Unbounded _debugInfo growth in transferReferencedDebugInfo throws RangeError: Invalid array length,Unknown,277.33194444444445,2,2,0,CREATE -> LABEL -> COMMENT -> REFERENCE -> CLOSE
+facebook/react,37320,"[DevTools Bug] Cannot add child ""271"" to parent ""259"" because parent node was not found in the Store.",Bug,555.7708333333334,7,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37319,"[DevTools Bug] Cannot reorder children for node ""2994"" because no matching node was found in the Store.",Bug,560.8691666666666,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,37250,Add more interactive hooks examples in documentation,Unknown,4.191666666666666,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37243,"[DevTools Bug] Cannot remove node ""5060"" because no matching node was found in the Store.",Bug,829.2169444444445,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> REFERENCE -> COMMENT -> CLOSE
+facebook/react,37240,Bug: False-positive missing key warning when Flight outlines a static child,Unknown,71.59777777777778,1,1,0,CREATE -> LABEL -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> CLOSE
+facebook/react,37209,[Compiler Bug]: stale computed value,Bug,1004.1136111111111,2,1,0,CREATE -> LABEL -> LABEL -> REFERENCE -> CLOSE
+facebook/react,37205,"[DevTools Bug] Cannot add child ""10146"" to parent ""5056"" because parent node was not found in the Store.",Bug,902.8283333333334,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,37182,Bug:,Unknown,0.0038888888888888888,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37136,[DevTools Bug]: React DevTools crash Chrome DevTools,Bug,0.050833333333333335,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,37124,Bug: Fragment ref blur() does not blur nested focused elements,Unknown,92.41055555555556,0,0,0,CREATE -> CLOSE
+facebook/react,37116,[Flight] Performance track debug info is not recovered for plain object roots,Unknown,6.700555555555556,3,2,0,CREATE -> LABEL -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37103,Bug: Importing `react-dom/server` under Deno prevents the process from ever exiting.,Unknown,0.21472222222222223,3,2,0,CREATE -> LABEL -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37074,[DevTools Bug]: Profiler tab position not remembered,Bug,1270.3325,6,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37073,Bug:,Unknown,45.38027777777778,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37071,Bug:,Unknown,0.0011111111111111111,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,37007,"[DevTools Bug] Cannot reorder children for node ""2547"" because no matching node was found in the Store.",Bug,1422.298888888889,5,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> CLOSE
+facebook/react,37003,[DevTools Bug]: confused on prerender pages and resulting in high-cpu usage loop,Bug,19.555555555555557,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,36999,Bug:,Unknown,0.0030555555555555557,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36998,Test: Composio GitHub->Notion issue sync,Unknown,46.363055555555555,0,0,0,CREATE -> CLOSE
+facebook/react,36997,Bug:,Unknown,66.21055555555556,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36989,"[DevTools Bug] Cannot remove node ""243"" because no matching node was found in the Store.",Bug,1510.316111111111,6,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36985,"Bug: [Fizz] Suspense completion instruction ($RC) emitted twice when a suspended fallback outlives completed content (19.2.x; fixed on main, needs backport)",Unknown,2331.3616666666667,4,2,0,CREATE -> COMMENT -> COMMENT -> LABEL -> COMMENT -> CLOSE
+facebook/react,36954,Bug:,Unknown,8.2325,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36953,Bug:,Unknown,10.58388888888889,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36934,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,2388.7466666666664,11,2,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> LABEL -> COMMENT -> CLOSE
+facebook/react,36933,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,0.1322222222222222,0,0,0,CREATE -> CLOSE
+facebook/react,36932,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,0.06777777777777778,0,0,0,CREATE -> CLOSE
+facebook/react,36931,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,0.10027777777777777,0,0,0,CREATE -> CLOSE
+facebook/react,36922,"Page hangs forever at 100% CPU inside the Fizz batched-reveal runtime (`$RV`) — `insertBefore` loop never terminates (React 19.2, reproduces in both Chrome and Safari)",Unknown,127.26055555555556,4,1,0,CREATE -> COMMENT -> UNSUBSCRIBE -> UNSUBSCRIBE -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,36919,Bug: SSR-streamed Suspense boundaries are never revealed while the document is hidden (first $RB flush waits on requestAnimationFrame; $~ opts the boundary out of client rendering),Unknown,1.2644444444444445,2,2,0,CREATE -> COMMENT -> MARK_DUPLICATE -> CLOSE
+facebook/react,36895,Bug: ViewTransition fails to animate shared elements inside RTL layouts,Unknown,2408.063611111111,5,2,0,CREATE -> LABEL -> COMMENT -> COMMENT -> LABEL -> COMMENT -> CLOSE
+facebook/react,36890,Bug: onAllReady called after onShellError,Bug,111.23611111111111,8,4,0,CREATE -> LABEL -> COMMENT -> LABEL -> COMMENT -> COMMENT -> COMMENT -> UNLABEL -> ASSIGN -> REFERENCE -> REFERENCE -> CLOSE
+facebook/react,36880,"[DevTools Bug] Cannot add child ""1179"" to parent ""1102"" because parent node was not found in the Store.",Bug,845.6841666666667,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,36869,Bug:,Unknown,0.01,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36858,Vulnerability Report,Unknown,16.773888888888887,7,2,0,CREATE -> LABEL -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> UNSUBSCRIBE -> UNSUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+facebook/react,36845,Bug:,Unknown,1.0177777777777777,1,1,0,CREATE -> LABEL -> CLOSE
+facebook/react,36842,Dummy test issue,Unknown,0.008055555555555555,0,0,0,CREATE -> CLOSE
+facebook/react,36836,Bug: [DevMode] React Flight RSC dev async-debug tracking retains unbounded ancestry in pendingOperations under   long-lived async workloads,Unknown,2328.277777777778,4,2,0,CREATE -> LABEL -> REFERENCE -> COMMENT -> LABEL -> COMMENT -> CLOSE
+facebook/react,36834,Bug: `fetchPriority` is not available in `ReactDOM.preloadModule()`,Unknown,82.03333333333333,2,2,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+facebook/react,36798,Bug:,Unknown,0.11777777777777777,1,1,0,CREATE -> LABEL -> UNSUBSCRIBE -> CLOSE
+facebook/react,36789,"Uncaught Error: Cannot add node ""24"" because a node with that id is already in the Store.[DevTools Bug] Cannot add node ""24"" because a node with that id is already in the Store.",Bug,2113.972777777778,4,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,36765,[spam],Unknown,1.5227777777777778,1,1,0,CREATE -> RENAME -> CLOSE
+facebook/react,36763,Bug: (react-dom): Memory leak in Fizz Server due to unremoved AbortSignal listeners in Web Streams,Bug,1755.8641666666667,5,4,0,CREATE -> LABEL -> RENAME -> SUBSCRIBE -> UNSUBSCRIBE -> UNLABEL -> LABEL -> COMMENT -> CLOSE
+facebook/react,36749,[DevTools Bug] Cannot read properties of null (reading 'ownerDocument'),Bug,702.2694444444444,10,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36722,Implement memory profiling system with automatic leak detection and optimization suggestions,Unknown,719.8086111111111,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36721,Add comprehensive accessibility audit system with automated WCAG 2.1 AA compliance checking,Unknown,719.8041666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+facebook/react,36720,Implement concurrent rendering with automatic priority scheduling for user interactions,Unknown,662.1955555555555,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36719,Enhance error boundary with recovery suggestions and source map debugging,Unknown,719.8216666666667,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36718,Implement lazy loading optimization for large component trees with automatic code splitting,Unknown,719.8294444444444,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36717,Bug: Submission to https://bugbounty.meta.com/report/ is not possible due to a strict-origin-when-cross-origin error.,Unknown,673.7841666666667,5,2,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+facebook/react,36714,[DevTools Bug]: Brat Generator Text Rendering Problem on GitHub Deploymention,Bug,731.5944444444444,5,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6170,[rejected AI] Document the Flask 3.2 app.query route shortcut,Unknown,1.1458333333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6165,update docs for `MAX_CONTENT_LENGTH`,Documentation,0.24583333333333332,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6163,spam,Unknown,0.3263888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6161,spam,Unknown,0.03611111111111111,1,1,0,CREATE -> RENAME -> CLOSE
+pallets/flask,6160,spam,Unknown,0.08,0,0,0,CREATE -> USER_BLOCKED -> CLOSE
+pallets/flask,6143,`add_url_rule` leaves a route registered even after an endpoint conflict,Unknown,1.8141666666666667,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6139,AI junk,Unknown,0.06777777777777778,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6126,AI junk,Unknown,0.0225,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6123,`stream_with_context`: abandoned generator leaves the app context current on the worker thread; later requests skip `teardown_appcontext`,Unknown,72.48722222222223,13,2,0,CREATE -> COMMENT_DELETE -> COMMENT_DELETE -> USER_BLOCKED -> COMMENT_DELETE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6122,Add async view pattern guide with Quart migration,Unknown,0.8436111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6120,Update tests for Werkzeug deprecated header parsing helpers,Unknown,0.024166666666666666,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6119,AI junk,Unknown,3.9194444444444443,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6114,"jsonify emits NaN and Infinity, which are not valid JSON",Unknown,8.038055555555555,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6107,Confusing docstring in Flask.get_send_file_max_age and Flask.send_static_file,Unknown,1.0680555555555555,0,0,0,CREATE -> CLOSE
+pallets/flask,6093,"IPv6 addresses parsed incorrectly because of `.partition("":"")`?",Unknown,693.6844444444445,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pallets/flask,6092,test_bad_environ_raises_bad_request fails with Werkzeug>=3.1.7,Unknown,0.2975,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6071,Tests fail with pytest 9.1: _pytest.monkeypatch.notset removed,Unknown,681.4572222222222,7,1,0,CREATE -> REFERENCE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+pallets/flask,6068,Flask logging not working as expected,Unknown,0.9433333333333334,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6065,Add a query() route shortcut and MethodView support for HTTP QUERY (RFC 10008),Unknown,1174.1338888888888,1,1,0,CREATE -> REFERENCE -> COMMENT_DELETE -> SUBSCRIBE -> UNSUBSCRIBE -> REFERENCE -> CLOSE
+pallets/flask,6059,AI spam,Unknown,0.029444444444444443,0,0,0,CREATE -> CLOSE
+pallets/flask,6057,Dead Code Audit — 65 potentially unused functions,Unknown,0.02277777777777778,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6056,Dependency Audit — check for outdated packages,Unknown,0.027777777777777776,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6055,Dependency Health Check,Unknown,0.024444444444444446,0,0,0,CREATE -> CLOSE
+pallets/flask,6054,register_blueprint name override bypasses dot validation,Unknown,0.4097222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6051,AI Junk,Unknown,1.8672222222222221,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pallets/flask,6050,AI Junk,Unknown,1.8708333333333333,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pallets/flask,6049,AI Junk,Unknown,1.8744444444444444,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pallets/flask,6048,AI Junk,Unknown,1.878611111111111,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pallets/flask,6047,AI Junk,Unknown,1.8844444444444444,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pallets/flask,6044,multiple teardown errors are discarded on Python < 3.11,Unknown,0.17916666666666667,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,6042,AI spam,Unknown,0.38305555555555554,1,1,0,CREATE -> RENAME -> CLOSE
+pallets/flask,6031,API doc references are not sorted,Unknown,2.911388888888889,0,0,0,CREATE -> CLOSE
+pallets/flask,6025,FLASK_DEBUG env variable no longer works as of click 8.4.0,Unknown,53.71111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6023,Config.from_file() silently ignores fewer OSError codes than from_pyfile(),Unknown,0.4197222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6002,Missing tests: 9 source files have no test coverage,Unknown,0.12861111111111112,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6001,Missing tests: 9 source files have no test coverage,Unknown,0.28555555555555556,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,6000,Missing tests: 9 source files have no test coverage,Unknown,0.3047222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5999,Missing tests: 9 source files have no test coverage,Unknown,0.315,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5993,<spam>,Unknown,0.2477777777777778,1,1,0,CREATE -> RENAME -> CLOSE
+pallets/flask,5991,<spam>,Unknown,0.03944444444444444,0,0,0,CREATE -> CLOSE
+pallets/flask,5988,"Docs: doubled word ""the the"" in TESTING config description",Unknown,0.021111111111111112,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5986,<spam>,Unknown,0.0125,0,0,0,CREATE -> CLOSE
+pallets/flask,5972,<spam>,Unknown,0.016944444444444446,0,0,0,CREATE -> CLOSE
+pallets/flask,5965,fix: celery task result endpoint crashes on task failure,Unknown,0.03611111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5961,Flask 3.1.3 test (`test_environ_for_valid_idna_completes`) breaks after Werkzeug update from 3.1.6 to 3.1.7,Unknown,5.285277777777778,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5948,docs: Missing Redis setup instructions in Celery example README,Unknown,48.47666666666667,0,0,0,CREATE -> USER_BLOCKED -> CLOSE
+pallets/flask,5942,flask run should support pep723,Unknown,2.651388888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5936,Clarify recommended debug workflow in Quickstart documentation,Unknown,0.0475,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5934,"[Security] Default session HMAC digest should be SHA-256, not SHA-1",Unknown,0.18944444444444444,0,0,0,CREATE -> CLOSE
+pallets/flask,5933,Add a built-in is_safe_redirect() helper to handle browser URL normalization (backslash → forward slash),Unknown,2.0483333333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5932,Add configurable JSON parsing limits and preprocessing hook,Unknown,3.936111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5929,.,Unknown,5.597777777777778,0,0,0,CREATE -> USER_BLOCKED -> CLOSE
+pallets/flask,5919,llm junk,Unknown,0.09916666666666667,1,1,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pallets/flask,5916,`provide_automatic_options` is weird,Unknown,0.5919444444444445,3,3,0,CREATE -> MILESTONE -> ASSIGN -> COMMENT -> CLOSE
+pallets/flask,5915,Support for all methods in @app.route,Unknown,0.37972222222222224,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5912,Config.from_file() missing ENOTDIR in silent error handling,Unknown,4.9525,0,0,0,CREATE -> USER_BLOCKED -> CLOSE
+pallets/flask,5907,Internal refactor: simplify response tuple unpacking in make_response in app.py,Unknown,0.46194444444444444,0,0,0,CREATE -> CLOSE
+pallets/flask,5902,Improve alt text for Debug Mode interactive debugger image (accessibility),Unknown,0.8905555555555555,0,0,0,CREATE -> CLOSE
+pallets/flask,5901,Flask's blueprint's render templates rendering another blueprint's folder's html file !!!,Unknown,0.057777777777777775,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5897,package detection fails with namespace package in editable mode,Unknown,33.47361111111111,2,2,0,CREATE -> RENAME -> COMMENT -> CLOSE
+pallets/flask,5895,change default redirect code to 303,Unknown,49.115833333333335,0,0,0,CREATE -> CLOSE
+pallets/flask,5887,Add explicit support for async teardown_request handlers,Unknown,7.410833333333334,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5881,asgiref fails with gevent patching,Documentation,479.7463888888889,18,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> LABEL -> ASSIGN -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5870,Teardown handler chain exception handling,Unknown,0.5608333333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5863,Modern CSRF Protection Using `Sec-Fetch-Site` Header,Unknown,47.105,7,2,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> RENAME -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pallets/flask,5861,Proposal: CLI command to validate API endpoints by making test requests,Unknown,0.435,5,3,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5851,Add Copy-to-Clipboard button for code examples in documentation,Unknown,7.053055555555556,0,0,0,CREATE -> SUBSCRIBE -> CLOSE -> CLOSE
+pallets/flask,5848,Add copy-to-clipboard button for code blocks in Flask documentation.,Unknown,7.362777777777778,0,0,0,CREATE -> CLOSE
+pallets/flask,5839,"Really, I can't close connection???",Unknown,0.9302777777777778,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5836,Test failures with click 8.3.1,Unknown,383.1638888888889,7,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REFERENCE -> COMMENT -> CLOSE
+pallets/flask,5825,Document 415 on the receiving json section,Documentation,2627.3380555555555,5,2,0,CREATE -> LABEL -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5819,Enrich Flask’s public API type hints using typing.Annotated with Doc metadata,Unknown,0.4711111111111111,0,0,0,CREATE -> CLOSE
+pallets/flask,5817,asyncio is not compatible with gevent,Documentation,2670.4783333333335,11,4,1,CREATE -> RENAME -> COMMENT -> CLOSE -> REOPEN -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> RENAME -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> COMMENT -> CLOSE
+pallets/flask,5816,deprecate `should_ignore_error`,Unknown,3179.2494444444446,6,3,0,CREATE -> MILESTONE -> ASSIGN -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pallets/flask,5815,pass context internally instead of using contextvars,Unknown,1558.4994444444444,7,2,0,CREATE -> ASSIGN -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> SUBSCRIBE -> UNSUBSCRIBE -> SUBSCRIBE -> CLOSE
+pallets/flask,5804,3.1.2 regression: `stream_with_context` triggers `teardown_request()` calls before response generation,Unknown,3493.507777777778,10,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> USER_BLOCKED -> COMMENT_DELETE -> MILESTONE -> CLOSE
+pallets/flask,5803,`flask.testing` misleadingly appears to import `TestResponse`,Unknown,0.7244444444444444,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5792,Test,Unknown,0.005277777777777778,0,0,0,CREATE -> CLOSE
+pallets/flask,5786,Session is not updated on redirect target endpoint in tests,Unknown,463.6458333333333,4,4,0,CREATE -> COMMENT_DELETE -> COMMENT -> MILESTONE -> ASSIGN -> CLOSE
+pallets/flask,5784,"Add a ""Scroll to Top"" Button for Long Documentation Pages",Unknown,67.98,0,0,0,CREATE -> CLOSE
+pallets/flask,5776,Looser type annotations for send_file() path_or_file argument,Unknown,800.3325,1,1,0,CREATE -> MILESTONE -> CLOSE
+pallets/flask,5774,`stream_with_context` does not work with async routes,Unknown,834.2525,7,5,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> LABEL -> UNLABEL -> LABEL -> COMMENT -> MILESTONE -> ASSIGN -> CLOSE
+pallets/flask,5768,Flask documentation website does not support dark mode,Unknown,4.176944444444445,0,0,0,CREATE -> CLOSE
+pallets/flask,5766,Tt,Unknown,0.01611111111111111,0,0,0,CREATE -> CLOSE
+pallets/flask,5763,document that `request.full_path` leaves query string percent encoded,Documentation,14.369444444444444,3,3,0,CREATE -> RENAME -> LABEL -> COMMENT -> CLOSE
+pallets/flask,5756,404 Flask cannot find /security/login API,Unknown,0.2538888888888889,2,2,0,CREATE -> RENAME -> COMMENT -> CLOSE
+pallets/flask,5755,Flask cannot find /security/logic API,Unknown,0.042777777777777776,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5751,"Typing mismatch between Flask and Werkzeug ""Response"" objects",Unknown,5.183611111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5746,MAX_FORM_MEMORY_SIZE not being picked up correctly,Unknown,0.5233333333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5745,Model Context Protocol (MCP) Support for Flask,Unknown,0.6038888888888889,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5738,Allow multiple template folders for large projects,Unknown,1.4972222222222222,2,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pallets/flask,5729,The `template_filter` decorator doesn't work if you don't pass an argument,Unknown,2387.0505555555555,13,5,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> COMMENT_DELETE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> LOCK -> REFERENCE -> UNLOCK -> COMMENT -> MILESTONE -> CLOSE
+pallets/flask,5726,Adding Architecture Diagram Contribution,Unknown,0.38416666666666666,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5721,Ihmuukin_ai,Unknown,0.057777777777777775,0,0,0,CREATE -> CLOSE
+pallets/flask,5718,"Recommend Warning and Safer Defaults for url_for(..., _external=True)",Documentation,3038.8997222222224,8,4,1,CREATE -> SUBSCRIBE -> COMMENT_DELETE -> COMMENT -> CLOSE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REOPEN -> LABEL -> COMMENT -> REFERENCE -> COMMENT -> REFERENCE -> CLOSE
+pallets/flask,5711,close resources before reload (option --reload),Unknown,1.0047222222222223,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5709,Reference cycle caused by exception handling,Unknown,33.92027777777778,0,0,0,CREATE -> CLOSE
+pallets/flask,5707,Jija2 security vulnerability,Unknown,0.03166666666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5692,'pkgutil.get_loader' is removed from Python 3.14,Unknown,251.60805555555555,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5691,flask.__init__.__getattr__ can hide typing errors,Unknown,509.5286111111111,4,2,0,CREATE -> COMMENT -> COMMENT -> MILESTONE -> COMMENT -> CLOSE
+pallets/flask,5689,Is flask still being maintained?,Unknown,0.33305555555555555,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5688,Error using sample code in favicon documentation,Documentation,664.4625,2,2,0,CREATE -> COMMENT -> LABEL -> CLOSE
+pallets/flask,5686,Inaccurate documentation for adding a favicon redirect,Unknown,0.05583333333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5679,How to solve,Unknown,0.10305555555555555,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5676,Admin endpoint seems to be reserved,Unknown,0.34805555555555556,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5673,Custom commands not listed,Unknown,1455.3008333333332,10,4,1,CREATE -> COMMENT -> CLOSE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REOPEN -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> SUBSCRIBE -> MILESTONE -> LABEL -> CLOSE
+pallets/flask,5670,"int route converters are actually uint, but not documented as such",Unknown,2.421666666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5669,ok,Unknown,0.20805555555555555,0,0,0,CREATE -> CLOSE
+pallets/flask,5667,Consider supporting HOT reload with `hmr`?,Unknown,0.05722222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5666,intersphinx broken for flask.Flask.cli,Unknown,122.21305555555556,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5662,Containerization,Unknown,0.8375,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5661,Design Enhancement,Unknown,0.36916666666666664,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5655,app.run(debug=True)，会导致flask_sqlalchemy错误!,Unknown,8.426666666666666,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5654,Mypy error when accessing flask.request.json,Unknown,1.0013888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5653,Flash message with Markup fails,Unknown,0.5008333333333334,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5652,flask==2.2.4 incompatible with werkzeug==3.1.3,Unknown,2.8941666666666666,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5646,Remove unnecessary whitespace in slice notation to align with PEP 8 and Black standards,Unknown,2.422222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5645,Type hint for FlaskCliRunner.invoke is not specific,Unknown,109.64583333333333,3,3,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> MILESTONE -> CLOSE
+pallets/flask,5642,PROVIDE_AUTOMATIC_OPTIONS causes KeyError if not set,Unknown,3.3869444444444445,2,2,0,CREATE -> COMMENT -> MARK_DUPLICATE -> CLOSE
+pallets/flask,5639,merge app and request contexts into a single context,Unknown,7447.289722222222,10,4,0,CREATE -> ASSIGN -> COMMENT -> MILESTONE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT_DELETE -> COMMENT -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5636,configure and check `request.trusted_hosts`,Unknown,3.234166666666667,3,2,0,CREATE -> MILESTONE -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5628,dotenv file arg should take precedence over default dotenv files,Unknown,26.370277777777776,3,3,0,CREATE -> MILESTONE -> ASSIGN -> LABEL -> CLOSE
+pallets/flask,5625,extend config for Request form memory settings,Unknown,24.031111111111112,2,2,0,CREATE -> MILESTONE -> ASSIGN -> CLOSE
+pallets/flask,5621,Rotating secret keys,Unknown,338.4325,5,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> MILESTONE -> ASSIGN -> CLOSE
+pallets/flask,5605,Error: No such command 'db'.,Unknown,4.7283333333333335,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5598,Allow choice of reloader type,Unknown,36.75388888888889,2,2,0,CREATE -> COMMENT_DELETE -> COMMENT -> CLOSE
+pallets/flask,5557,`Config` `type: ignore` causing downstream error reports,Unknown,1.0325,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5556,Test failures in tutorial with python3.12,Documentation,1736.4677777777779,9,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> LABEL -> ASSIGN -> CLOSE
+pallets/flask,5554,test_helpers.py.test_open_resource_with_encoding function attribute error,Unknown,3.8441666666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5553,Revisit SERVER_NAME's impact on routing and external URL generation,Unknown,2147.7,14,3,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MILESTONE -> COMMENT -> ASSIGN -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pallets/flask,5549,Pyright Type Errors,Unknown,1892.976111111111,2,2,0,CREATE -> MENTION -> SUBSCRIBE -> MILESTONE -> COMMENT -> CLOSE
+pallets/flask,5547,Pyright type errors: `src/flask/helpers.py`,Unknown,0.45611111111111113,0,0,0,CREATE -> CLOSE
+pallets/flask,5545,Pyright type errors: `src/flask/blueprint.py`,Unknown,1.2066666666666668,0,0,0,CREATE -> CLOSE
+pallets/flask,5543,Pyright type errors: `src/flask/app.py`,Unknown,1.6105555555555555,3,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pallets/flask,5537,`pyright` type checking seems to be unused. `mypy` still being used.,Unknown,2057.4325,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5530,Encountering Jinja2 SyntaxError after adding another css file,Unknown,0.21333333333333335,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5527,"""catch-all"" endpoint doesn't work with `static_url_path=""/""`",Unknown,50.16388888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5523,Update Werkzeug to 3.0.3,Unknown,0.31777777777777777,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5521,false redirect from /name to /name/ causes 404,Unknown,0.3227777777777778,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5519,Flask incorrectly parses chained query parameters ,Unknown,0.8694444444444445,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5513,Handler `before_request` doesn't work as expected.,Unknown,3.1575,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5512,Document behaviour of __init__ in cli.prepare_import(),Unknown,0.99,1,1,0,CREATE -> COMMENT -> CLOSE
+pallets/flask,5508,get 请求，定义参数类型的问题,Unknown,3.292777777777778,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+pallets/flask,5504,allow setting encoding in open_resource(),Unknown,490.1838888888889,2,2,0,CREATE -> RENAME -> MILESTONE -> CLOSE
+pallets/flask,5502,IPP,Unknown,0.04472222222222222,0,0,0,CREATE -> CLOSE
+pytest-dev/pytest,15169,mode 0o000 directory causes following test suites with -W error to fail,Unknown,13.252777777777778,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15146,-c/--config-file: Validate missing configuration paths consistently,Unknown,9.822222222222223,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15141,Skipped raised by a conftest of a command-line path crashes pytest instead of skipping,Unknown,1.6425,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15139,`error_later` is silently dropped when a test wraps `warnings.showwarning`,Bug,19.2675,5,3,0,CREATE -> LABEL -> LABEL -> COMMENT -> USER_BLOCKED -> ASSIGN -> REFERENCE -> COMMENT -> CLOSE
+pytest-dev/pytest,15132,Native TOML numeric faulthandler_timeout is rejected,Unknown,104.72777777777777,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,15081,Test classes without abstract implementation are skipped silently during collection ,Unknown,1.8727777777777779,0,0,0,CREATE -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,15080,Test class without implemented abstract methods,Unknown,2.0091666666666668,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15071,"A terminal file argument re-collects its parent package and forks subpackage collectors, losing conftest fixtures (9.1.x)",Unknown,2.725277777777778,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15052,fixtures: `--fixtures-per-test` has an off-by-one on item's lineno,Bug,1.6247222222222222,5,3,0,CREATE -> ASSIGN -> LABEL -> LABEL -> LABEL -> ISSUE_TYPE_ADDED -> REFERENCE -> CLOSE
+pytest-dev/pytest,15043,cache.set() raises on write and close errors instead of warning,Unknown,31.420277777777777,0,0,0,CREATE -> CLOSE
+pytest-dev/pytest,15029,CSOAI — Pytest AI governance Python testing,Unknown,0.16305555555555556,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,15005,pytest.approx returns False for in-tolerance finite Decimal values above the float range,Bug,8.459722222222222,1,1,0,CREATE -> LABEL -> REFERENCE -> CLOSE
+pytest-dev/pytest,14997,9.1: interleaving a file arg with a sibling package's file args orphans that package's conftest fixtures (fixture '…' not found),Unknown,260.58722222222224,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14995,"`--log-cli` discards a `sys.stdout` swap made after capture started (`redirect_stdout`, `CliRunner.isolation`)",Unknown,274.7897222222222,0,0,0,CREATE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14992,9.1: a `usefixtures` fixture is no longer set up before an earlier autouse fixture's dependencies,Unknown,38.69777777777778,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14971,9.1.1: nested conftest fixtures are not found when file arguments interleave a nested directory with its parent,Unknown,159.0247222222222,3,1,0,CREATE -> SUBSCRIBE -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14964,"conftest.py fixtures silently missing for files collected after a file argument from an ancestor directory (pytest 9.1.0+, regression from #14004)",Unknown,204.20388888888888,2,1,0,CREATE -> REFERENCE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14953,`max_warnings` rejects the integer shown in the native TOML documentation,Unknown,158.14944444444444,0,0,0,CREATE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14942,Test collection is 10x slower on 9.1.1 compared to 9.0.3,Unknown,449.1669444444444,13,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14935,"Retention and cleanup are user-scoped, not project-scoped: cross-project eviction and lossy provenance under /tmp/pytest-of-<user>/",Unknown,357.27194444444444,2,1,0,CREATE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14926,Arbitrary code execution via exec() in LocalPath.pyimport() (_py/path.py:1153),Unknown,1.5433333333333332,1,1,0,CREATE -> LABEL -> USER_BLOCKED -> CLOSE
+pytest-dev/pytest,14925,Unsafe pickle deserialization in LocalPath.load() (_py/path.py:398),Unknown,1.5647222222222221,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14912,Shared `PytestWarning` instances in `deprecated.py` accumulate tracebacks under `-W error`,Unknown,1122.3130555555556,1,1,0,CREATE -> ASSIGN -> REFERENCE -> CLOSE
+pytest-dev/pytest,14909,MonkeyPatch records stale undo entries when delattr/setitem/delitem fails,Unknown,461.96472222222224,5,2,0,CREATE -> RENAME -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pytest,14882,Inherited test cases cannot be run separately,Unknown,68.23611111111111,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14864,"(Windows) passing a file path collects the whole suite, on a network drive where st_ino is 0",Unknown,144.355,2,1,0,CREATE -> COMMENT -> REFERENCE -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pytest,14852,Report session fixture durations separately from tests,Unknown,5.679722222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14840,Add async test fixture example with pytest-asyncio,Unknown,0.8738888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14834,endorse https://pypi.org/project/pytest-skip-slow/ for the slow marker,Unknown,193.7061111111111,6,3,0,CREATE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> RENAME -> LABEL -> LABEL -> COMMENT -> CLOSE
+pytest-dev/pytest,14828,Exception groups raised from another exception print their cause chain twice,Unknown,342.72333333333336,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,14818,"changelog: `:ref:`package_env`` cannot resolve (tox target, no local label)",Unknown,113.86861111111111,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14808,"_getini_ini: ""string"" type returns list silently instead of raising TypeError",Unknown,598.6844444444445,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14765,Extend `self` deprecation to module/package/session scoped fixtures inside classes,Unknown,690.4516666666667,4,2,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> ASSIGN -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14762,SEGFAULT in 3.15b4 during tests,Unknown,0.05611111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14743,Introduce a legend for - and + in diff outputs,Unknown,21.982222222222223,3,3,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> ASSIGN -> LABEL -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14724,"`--no-summary` disables the `pytest_terminal_summary` hook, silencing third-party plugins as well as pytest's own summary",Unknown,97.68111111111111,0,0,0,CREATE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14716,"`-c`/`--config-file` has two failure modes for invalid paths: silent no-op for unrecognized extensions, and raw `FileNotFoundError` for recognized ones",Unknown,484.3952777777778,2,1,0,CREATE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14710,"Introduce --receptor flag to optimize test output for LLMs and AI Agents (e.g., --receptor=llm)",Unknown,70.16694444444444,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14705,`--config-file` incorrectly expects `[tool.pytest]` instead of `[pytest]` in TOML config on pytest 9,Unknown,553.645,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14700,"`line is not None` assertion in reports.py failing in `jaraco.test`, since pytest 8.4, on Python 3.12",Unknown,200.6025,0,0,0,CREATE -> CLOSE
+pytest-dev/pytest,14691,Class scoped classmethod fixture fails for Python 3.13 and pytest>=3.4.0,Unknown,0.40305555555555556,0,0,0,CREATE -> CLOSE
+pytest-dev/pytest,14683,Variables injected in doctest_namespace no longer loaded in Pytest 9.1.x,Unknown,429.65944444444443,10,3,0,CREATE -> COMMENT -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> COMMENT -> LABEL -> COMMENT -> UNLABEL -> UNLABEL -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pytest,14675,`truncation_limit_lines` and `truncation_limit_chars` should accept integer values in .toml configs,Enhancement,644.4072222222222,3,2,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14660,Backport workflow-hardening fix (unpinned-uses) to 5 release branches,Unknown,0.5697222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14651,9.1.1: Argument(s) {'path'} are declared in the hookimpl but can not be found in the hookspec,Unknown,2.3830555555555555,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14650,strict_parametrize,Unknown,16.439166666666665,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14640,"Fixture ""not found"" on discontinuous CLI ordering of test module paths",Unknown,20.546944444444446,4,2,1,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE -> REOPEN -> CLOSE
+pytest-dev/pytest,14638,pytest.toml without section header leads to silently ignored options,Unknown,96.17388888888888,7,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,14637,assertion diff: trailing character skip fails when first characters differ (off-by-one in `left[-i]` when `i=0`),Unknown,123.0,1,1,0,CREATE -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14635,Error collecting tests on 9.1.1 - fixtures not found when a parent directory appears multiple times in a argument list ,Bug,740.3544444444444,9,5,0,CREATE -> COMMENT -> ISSUE_TYPE_ADDED -> LABEL -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MARK_DUPLICATE -> RENAME -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> SUBSCRIBE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14634,`pytest --help` fails on Python 3.15+,Unknown,0.2822222222222222,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14623,Getting `duplicate parametrization` error with `pytest==9.1.0`,Unknown,0.3238888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14619,Spurious comma in `parametrize` causes obfuscated crash,Unknown,2114.244166666667,1,1,0,CREATE -> COMMENT -> REFERENCE -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,14613,environment `PYTEST_CACHE_DIR_BASE` for better share location,Unknown,832.5736111111111,10,3,0,CREATE -> COMMENT -> LABEL -> LABEL -> LABEL -> ISSUE_TYPE_ADDED -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> LABEL -> CLOSE
+pytest-dev/pytest,14608,pytest 9.1.0: conftest.py `addoption` regressed in nested directories,Unknown,87.9725,2,1,0,CREATE -> COMMENT -> SUBSCRIBE -> REFERENCE -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pytest,14606,pytest 9.1.0: new `parametrize` `argvalues` typing produces a spurious mypy error for a list of class objects with differing constructor signatures,Bug,23.163055555555555,6,2,0,CREATE -> COMMENT -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> LABEL -> CLOSE
+pytest-dev/pytest,14603,pytest 9.1.0 add handlers to non-propagated loggers,Unknown,29.489166666666666,11,3,0,CREATE -> RENAME -> COMMENT -> LABEL -> COMMENT -> COMMENT -> COMMENT -> RENAME -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,14602,[phantomstars] Fake engagement detected on this repository,Unknown,0.38472222222222224,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14592,Bunches of new errors on NumPy CI,Unknown,556.2397222222222,5,2,0,CREATE -> SUBSCRIBE -> COMMENT -> LABEL -> SUBSCRIBE -> COMMENT -> LABEL -> COMMENT -> CLOSE
+pytest-dev/pytest,14591,"pytest 9.1.0 does not allow overriding fixture's parameters via `@pytest.mark.parametrize(..., indirect=True)` anymore",Unknown,44.25222222222222,2,1,0,CREATE -> SUBSCRIBE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> COMMENT -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> REFERENCE -> SUBSCRIBE -> REFERENCE -> COMMENT -> CLOSE
+pytest-dev/pytest,14583,Pytest 9.1 release planning,Unknown,64.54,3,3,0,CREATE -> MILESTONE -> ASSIGN -> ISSUE_TYPE_ADDED -> SUBSCRIBE -> SUBSCRIBE -> CLOSE
+pytest-dev/pytest,14560,Pytest can't handle custom classes in parameterized tests (major bug).,Unknown,95.34611111111111,10,2,0,CREATE -> COMMENT -> COMMENT -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14557,"`pytest_report_header` from `conftest.py` not collected, in contradiction with documented behavior",Unknown,74.7311111111111,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14554,Modul top-level stuff (variable in the example) could be overwritten during test collection,Unknown,0.5347222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14534,"mark expression tokenizer: backslash check in quoted string parsing scans entire input, causing false SyntaxError",Unknown,34.17944444444444,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14533,enabling doctest-modules causes fixture to not be found,Bug,232.14527777777778,11,4,0,CREATE -> COMMENT -> MILESTONE -> LABEL -> LABEL -> ISSUE_TYPE_ADDED -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> REFERENCE -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+pytest-dev/pytest,14528,"pytest 9.0.3 + Python 3.14: ""ValueError: I/O operation on closed file"" in capture teardown when collection short-circuits inside a dot-prefix path (Windows)",Unknown,783.1291666666667,5,2,0,CREATE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> LABEL -> COMMENT -> LABEL -> COMMENT -> CLOSE
+pytest-dev/pytest,14524,Python 3.15 support,Unknown,31.668333333333333,4,3,0,CREATE -> COMMENT -> ASSIGN -> COMMENT -> RENAME -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14513,Fixture override order should be determined by visibility?,Unknown,337.75166666666667,5,3,0,CREATE -> ASSIGN -> LABEL -> LABEL -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14500,Windows fatal exception: access violation (GC crash on exit) with Python 3.14.5,Unknown,379.5341666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14492,"Code.getargs: CO_VARARGS/CO_VARKEYWORDS bit flags treated as counts, local vars leak into argument list",Unknown,313.2597222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pytest,14483,bin_xml_escape: supplementary plane characters (U+10000+) incorrectly escaped due to wrong unicode escape in regex,Unknown,323.7875,0,0,0,CREATE -> REFERENCE -> CLOSE
+pytest-dev/pytest,14477,"minimal example if possible
+#test_web.py",Unknown,0.2947222222222222,0,0,0,CREATE -> CLOSE
+pytest-dev/pytest,14476,"test case doesn't match pytest -k""name""",Unknown,5.1658333333333335,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pytest,14474,mark expression scanner: backslash check in string literal searches entire input instead of the string value,Unknown,8.690555555555555,0,0,0,CREATE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,757,Add project_urls metadata so tools can find the repository,Unknown,1.6308333333333334,1,1,0,CREATE -> ASSIGN -> CLOSE
+pytest-dev/pluggy,750,[Downstream] python-lsp-server failed,Unknown,5.9475,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,749,[Downstream] devpi broken - trying to register `None`,Unknown,342.6038888888889,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pluggy,748,[Downstream] Conda broken - cannot import name 'DistFacade' from 'pluggy._manager',Unknown,8.424166666666666,0,0,0,CREATE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,733,PluginManager.register leaves partial state after validation failure,Unknown,85.805,1,1,0,CREATE -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pluggy,681,Tracing crashes with UnicodeEncodeError on surrogate escapes in hook arguments/results,Unknown,2881.0108333333333,2,1,0,CREATE -> UNSUBSCRIBE -> COMMENT -> COMMENT -> UNSUBSCRIBE -> UNSUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,671,Remove PYPI_TOKEN github actions secret,Unknown,0.010833333333333334,0,0,0,CREATE -> CLOSE
+pytest-dev/pluggy,643,Question about creating plugin instances from setuptools entrypoints,Unknown,371.15,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,629,`pluggy` requires `from __future__ import annotations` although it shouldn't in Python 3.14,Unknown,4484.275,2,1,0,CREATE -> COMMENT -> COMMENT -> REFERENCE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,611,Warning on Python 3.14,Unknown,0.04138888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,608,Drop Python 3.9 following pytest,Unknown,1760.763611111111,1,1,0,CREATE -> UNSUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,573,`'return' in a 'finally' block` is a SyntaxWarning in Python 3.14,Unknown,595.5405555555556,4,2,0,CREATE -> RENAME -> COMMENT -> COMMENT -> UNSUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,569,Hookwrapper and hook not executing in proper order,Unknown,726.5730555555556,3,1,0,CREATE -> COMMENT -> COMMENT -> UNSUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,554,Why does the hook function not receive **kwargs arguments?,Unknown,0.4888888888888889,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,544,StopIteration passtrough not handled correctly,Bug,284.8438888888889,3,3,0,CREATE -> LABEL -> ASSIGN -> REFERENCE -> REFERENCE -> CONNECTED -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,522,Why `pluggy` ignore `hookimpl` kwargsnames?,Unknown,15347.319166666666,6,1,0,CREATE -> UNSUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,514,[FR] Rename `load_setuptools_entrypoints` to `load_package_metadata_entrypoints()`,Unknown,1217.1222222222223,2,1,0,CREATE -> UNSUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pluggy,492,How to get in touch regarding a security concern,Unknown,84.16194444444444,6,1,0,CREATE -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> UNSUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,488,load_setuptools_entrypoints messing up with rpath,Unknown,3.1863888888888887,2,1,0,CREATE -> COMMENT -> UNSUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,485,Possible to tell which hook answered a call?,Unknown,11459.880277777778,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pluggy,480,Bug: Pluggy 1.4 searches all home dirs for __init__.py,Unknown,115.68833333333333,2,1,0,CREATE -> COMMENT -> UNSUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,468,Troubles to understand the new updates on Pluggy,Unknown,20804.148333333334,12,1,0,CREATE -> COMMENT -> REFERENCE -> COMMENT -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,465,Add python-lsp-server to downstream tests,Unknown,18719.3625,1,1,0,CREATE -> UNSUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,463,Warn when old-style hookwrapper raises during teardown,Unknown,740.2422222222223,1,1,0,CREATE -> ASSIGN -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,457,pluggy loads disabled pytest plugins,Unknown,3426.0475,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,455,Is it possible to override an existing hook with a HookCaller class?,Unknown,333.34027777777777,0,0,0,CREATE -> CLOSE
+pytest-dev/pluggy,449,discussion: pluggy speedup by using 'codegen',Unknown,115.8375,7,1,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> UNSUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,442,Question about default values in hook implementation,Unknown,26655.8425,5,1,0,CREATE -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+pytest-dev/pluggy,441,Issue with ordering of hooks,Unknown,3166.5880555555555,1,1,0,CREATE -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,440,Rename misleading function name `PluggyManager.load_setuptools_entrypoints`,Unknown,0.805,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,438,pytest won't run root conftest.py's pytest_configure in special circumstances,Unknown,3398.1030555555553,1,1,0,CREATE -> COMMENT -> REFERENCE -> CLOSE
+pytest-dev/pluggy,436,Can plugins be executed concurrently?,Question,26707.966666666667,4,2,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> LABEL -> CLOSE
+pytest-dev/pluggy,431,multi hook registration does not unregister,Bug,22221.620277777776,7,2,0,CREATE -> LABEL -> UNSUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,428,Export our typing,Unknown,535.4002777777778,3,2,0,CREATE -> ASSIGN -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> UNSUBSCRIBE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,426,Drop Python 3.7,Unknown,1.6469444444444445,1,1,0,CREATE -> ASSIGN -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,424,Avoid erroring from tracing,Unknown,27881.603333333333,4,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,422,Patterns to enable and disable plugins?,Unknown,12.753333333333334,10,2,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> RENAME -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,419,Feature Suggestion: Collect multiple exceptions from hook implementations,Unknown,219.23055555555555,9,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,417,1.2.0: strange output on generate documentation.,Unknown,28095.905,2,1,0,CREATE -> COMMENT -> REFERENCE -> COMMENT -> CLOSE
+pytest-dev/pluggy,416,Missing py.typed file,Unknown,0.285,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,406,RELEASING: add pre-release suggestion to test downstream projects,Unknown,22.864166666666666,0,0,0,CREATE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,405,Require new-style hooks to also be marked as hook-wrappers,Unknown,37.041666666666664,0,0,0,CREATE -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,403,Upgrading pluggy to 1.1.0 causes KeyError,Unknown,1.6377777777777778,20,3,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> REFERENCE -> RENAME -> PIN -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,402,"Version 1.1.0 breaks devpi with ""AttributeError: 'PluginManager' object has no attribute '_implprefix'""",Unknown,0.3788888888888889,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,372,Please consider switching the build-system to flit_core to ease setuptools bootstrap,Unknown,2.4658333333333333,0,0,0,CREATE -> CLOSE
+pytest-dev/pluggy,358,incorrect hookimpl signature inspection for decorated functions,Bug,8493.576111111111,13,2,0,CREATE -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pytest-dev/pluggy,356,"Does pluggy work with all package managers (setuptools, poetry, ...)?",Question,1312.8022222222223,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,353,A small change about the add_hookspec method！,Unknown,3.343888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,351,pluggy vs namespace packages,Question,691.7505555555556,5,2,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> LABEL -> COMMENT -> CLOSE
+pytest-dev/pluggy,350,Remove manual kwargs-only check?,Unknown,865.3980555555555,6,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,347,historic calls made through a subset_hook_caller get lost,Unknown,26.864722222222223,2,1,0,CREATE -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,346,`PluginManager.subset_hook_caller` can cause high memory usage,Unknown,27.178333333333335,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,335,Add Kedro to the list of real world examples,Unknown,164.52722222222224,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pluggy,333,"Закрепите скопированные фрагменты, чтобы ",Unknown,0.6011111111111112,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,331,Please review again my PR,Unknown,4008.1575,0,0,0,CREATE -> CLOSE
+pytest-dev/pluggy,327,Plugins must be hashable,Documentation,63.882222222222225,5,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> LABEL -> LABEL -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,317,use intersphinx for references to pytest docs,Enhancement,30.778055555555557,1,1,0,CREATE -> LABEL -> CLOSE
+pytest-dev/pluggy,315,resolve setuptools_scm issue where pluggy version is 0.0.0,Unknown,45162.625,2,2,0,CREATE -> MENTION -> SUBSCRIBE -> ASSIGN -> COMMENT -> CLOSE
+pytest-dev/pluggy,313,Prefix all internal modules with _ to clarify they're private,Unknown,20.37361111111111,2,2,0,CREATE -> MILESTONE -> ASSIGN -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,309,Add official support for Python 3.9,Unknown,3.6505555555555556,2,2,0,CREATE -> ASSIGN -> MILESTONE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,308,Drop support for Python 3.5,Unknown,3.658333333333333,2,2,0,CREATE -> MILESTONE -> ASSIGN -> REFERENCE -> CLOSE
+pytest-dev/pluggy,306,How to define a hookspec with no hookimpl?,Unknown,1.0894444444444444,1,1,0,CREATE -> COMMENT -> CLOSE
+pytest-dev/pluggy,305,Pluggy should install importlib_metadata for Python 3.7 or lower,Unknown,0.7302777777777778,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,291,[Feature request] Remote plugins,Unknown,284.2894444444444,2,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pluggy,286,"Documentation mentions ""new in version 0.13.2"", but that version was still not released",Unknown,4423.217777777778,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,285,Is it possible to implement a method hook via entry_points?,Question,6468.873611111111,5,3,1,CREATE -> COMMENT -> LABEL -> COMMENT -> CLOSE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> REOPEN -> CLOSE
+pytest-dev/pluggy,284,"Question about ""Plugin method inheritance""",Unknown,15501.763333333334,3,2,0,CREATE -> RENAME -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,281,Deeper inspection of hookspec for implementation,Unknown,13557.268333333333,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,278,old installed importlib_metadata triggers issues on python 3.8,Unknown,5.1497222222222225,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,272,Drop support for Python 2,Unknown,127.6211111111111,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,267,Drop official support for Python 3.4,Unknown,50.35472222222222,1,1,0,CREATE -> LABEL -> CLOSE
+pytest-dev/pluggy,260,_Result is unnecessary?,Unknown,26636.364166666666,9,1,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,259,default multicall swallows exceptions thrown by hook implementations that do not inherit from BaseException,Unknown,210.79,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pytest-dev/pluggy,256,No module named importlib_metadata when using Python 2.7.17,Unknown,101.06916666666666,3,2,0,CREATE -> RENAME -> RENAME -> COMMENT -> CLOSE
+pytest-dev/pluggy,249,mark something as not a hook,Enhancement,55728.482777777775,13,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> UNSUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,244,hookwrappers can't modify the in-flight exception without skipping later hookwrapper teardowns,Unknown,30281.99777777778,6,2,0,CREATE -> COMMENT -> TRANSFER -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+pytest-dev/pluggy,243,documentation old,Unknown,1524.4133333333334,6,2,0,CREATE -> COMMENT -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,241,testing structure is testing pytest's pluggy dependency,Unknown,17.998333333333335,4,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+pytest-dev/pluggy,237,[Bug] WinError 3 FileNotFoundError,Unknown,2618.117222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7633,"2.34.0+: merge_cookies raises ""You can only merge into CookieJar"" when http.cookiejar is loaded twice",Unknown,0.105,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7624,CSOAI — Requests AI governance HTTP,Unknown,0.5761111111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7623,tok perm test - close,Unknown,0.0016666666666666668,0,0,0,CREATE -> CLOSE
+psf/requests,7622,Encoding of escaped values in parameter?,Question,0.0022222222222222222,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7621,API-provided proxies are silently overridden by environment variables; no per-request opt-out,Feature,0.002777777777777778,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7618,Embed Agent-Friendly Score badge in README,Unknown,0.7686111111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7615,Proposed fix for #5888: preserve manually-set Proxy-Authorization on initial request,Feature,0.0030555555555555557,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7611,"Discrepancy in status_codes.py: 102 mapped to ""early-hints"" instead of 103",Unknown,1.3305555555555555,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7607,SSRF: Unrestricted redirect following allows internal network access,Unknown,1.0238888888888888,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7605,Cookies are not sent when the URL contains credentials,Unknown,69.29972222222223,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7602,Test issue,Unknown,0.01361111111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7601,Support specifying adapter per-request,Feature,0.0022222222222222222,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7600,"`HTTPError.response` is annotated `Response | None`, but is never `None`",Unknown,1.9352777777777779,3,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7594,MockResponse.getheaders does not return headers,Unknown,0.5280555555555555,0,0,0,CREATE -> CLOSE
+psf/requests,7593,LookupDict does not implement full contract of the dict class,Unknown,6.070277777777778,0,0,0,CREATE -> CLOSE
+psf/requests,7592,rfc7617 inconsistency,Unknown,3.9158333333333335,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7563,.,Unknown,0.0002777777777777778,0,0,0,CREATE -> CLOSE
+psf/requests,7558,Feature Suggestion: Add Native requests.query() Support for HTTP QUERY Method,Feature,0.0022222222222222222,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7512,<spam>,Unknown,1.125,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7511,<spam>,Unknown,0.013888888888888888,0,0,0,CREATE -> CLOSE
+psf/requests,7510,<spam>,Unknown,0.255,0,0,0,CREATE -> CLOSE
+psf/requests,7509,<spam>,Unknown,0.2808333333333333,0,0,0,CREATE -> CLOSE
+psf/requests,7504,<spam>,Unknown,0.2075,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7465,"requests work when debugging (DAP, Neovim, debugpy) but not from commandline",Unknown,1.7725,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7462,Clarify contributor guidance location for first-time contributors,Unknown,15.871666666666666,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7459,"`Session.get` docstring (added in #7429) is missing indentation, breaks Sphinx builds since v2.34.0",Unknown,6.464722222222222,2,2,0,CREATE -> RENAME -> COMMENT -> CLOSE
+psf/requests,7456,"typing.get_type_hints() fails on Response, PreparedRequest, and Request after 2.34.0",Unknown,29.85472222222222,7,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7442,mypy warns about invalid types for headers,Unknown,14.792777777777777,3,2,0,CREATE -> COMMENT -> COMMENT -> SUBSCRIBE -> CONNECTED -> CLOSE
+psf/requests,7435,wafid.com Medical Centre select appointment system?,Unknown,5.738888888888889,3,2,1,CREATE -> CLOSE -> REOPEN -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7434,Inline annotations in 2.34.0 cause mypy error for Request json payloads,Unknown,23.295833333333334,9,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> SUBSCRIBE -> COMMENT -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> CONNECTED -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+psf/requests,7432,`prepare_body` stream detection regression,Unknown,4.1475,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+psf/requests,7375,Tweak urllib3 version checker,Unknown,3.0277777777777777,0,0,0,CREATE -> REFERENCE -> REFERENCE -> CLOSE
+psf/requests,7359,[Docs] Sidebar is hidden in mobile layout,Unknown,13.960833333333333,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+psf/requests,7358,<spam>,Unknown,0.013888888888888888,0,0,0,CREATE -> CLOSE
+psf/requests,7353,[Docs] No clickable button in other pages can return back to the Home page,Unknown,25.450555555555557,2,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CONNECTED -> CLOSE
+psf/requests,7352,[Docs] Content in left sidebar cannot be extracted by gettext builder,Unknown,26.997777777777777,2,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CONNECTED -> CLOSE
+psf/requests,7335,`check_header_validity` does not reject null bytes and ASCII control characters in header names and values,Unknown,47.191944444444445,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7324,<spam>,Unknown,0.015555555555555555,2,2,0,CREATE -> PIN -> UNPIN -> CLOSE
+psf/requests,7299,Code Review Submission - Comprehensive Analysis,Unknown,0.012777777777777779,0,0,0,CREATE -> CLOSE
+psf/requests,7284,Clarify problematic chardet dependency warning,Unknown,60.413333333333334,2,1,0,CREATE -> COMMENT -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+psf/requests,7276,CVE-2026-21441 pypi:urllib3/2.5.0 to urllib3 2.6.3,Unknown,0.3477777777777778,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+psf/requests,7274,check_compatibility() naively expects only released versions of chardet and charset_normalizer,Unknown,1.5966666666666667,2,2,0,CREATE -> RENAME -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE -> CLOSE
+psf/requests,7271,RFC: Adding inline type annotations to Requests,Unknown,1898.1883333333333,26,6,1,CREATE -> PIN -> MILESTONE -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> UNSUBSCRIBE -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> SUBSCRIBE -> SUBSCRIBE -> REFERENCE -> SUBSCRIBE -> MILESTONE_REMOVE -> MILESTONE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE -> REOPEN -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> UNSUBSCRIBE -> REFERENCE -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> UNPIN -> COMMENT -> CLOSE
+psf/requests,7265,use milestones for better release management,Unknown,6.476111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7248,Follow redirects - timeout waiting for connection to close,Unknown,2.0458333333333334,2,1,0,CREATE -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7247,New chardet version,Unknown,0.26472222222222225,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7234,Quoted charset values are not detected by `get_encoding_from_headers`,Unknown,369.0261111111111,2,1,0,CREATE -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> CLOSE
+psf/requests,7231,MockResponse.getheaders() has two bugs: missing return and nonexistent method call,Unknown,66.49416666666667,0,0,0,CREATE -> CLOSE
+psf/requests,7228,RequestsCookieJar shouldn't inherit from MutableMapping,Unknown,713.2741666666667,3,1,0,CREATE -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+psf/requests,7222,Dependency warning,Unknown,1.376111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7219,chardet 6 triggers RequestsDependencyWarning on stderr,Unknown,8.559722222222222,4,2,0,CREATE -> COMMENT -> COMMENT -> RENAME -> SUBSCRIBE -> SUBSCRIBE -> UNSUBSCRIBE -> COMMENT -> CLOSE
+psf/requests,7209,TooManyRedirects exception loop when requesting FQDN URLs with a trailing dot,Unknown,1396.5916666666667,3,2,0,CREATE -> COMMENT -> REFERENCE -> COMMENT -> MENTION -> SUBSCRIBE -> LABEL -> REFERENCE -> REFERENCE -> CLOSE
+psf/requests,7198,`chardet` is preferred over explicit dependency `charset_normalizer`,Unknown,3.411388888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7182,<spam>,Unknown,0.02277777777777778,0,0,0,CREATE -> CLOSE
+psf/requests,7177,"AttributeError when passing None to utility functions (get_encoding_from_headers, parse_header_links)",Unknown,1.2047222222222222,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7172,<spam>,Unknown,0.06055555555555556,0,0,0,CREATE -> CLOSE
+psf/requests,7171,<spam>,Unknown,0.06055555555555556,0,0,0,CREATE -> CLOSE
+psf/requests,7170,<spam>,Unknown,0.06388888888888888,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7169,`timeout` is not a true end-to-end timeout (causes confusion + bugs),Unknown,1.1469444444444445,0,0,0,CREATE -> CLOSE
+psf/requests,7167,<spam>,Unknown,2.9994444444444444,0,0,0,CREATE -> CLOSE
+psf/requests,7166,<spam>,Unknown,2.998611111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7165,<spam>,Unknown,2.9983333333333335,0,0,0,CREATE -> CLOSE
+psf/requests,7164,<spam>,Unknown,3.0027777777777778,0,0,0,CREATE -> CLOSE
+psf/requests,7163,<spam>,Unknown,3.0052777777777777,0,0,0,CREATE -> CLOSE
+psf/requests,7162,<spam>,Unknown,3.0077777777777777,0,0,0,CREATE -> CLOSE
+psf/requests,7161,<spam>,Unknown,3.0083333333333333,0,0,0,CREATE -> CLOSE
+psf/requests,7160,<spam>,Unknown,3.0277777777777777,0,0,0,CREATE -> CLOSE
+psf/requests,7159,<spam>,Unknown,3.0294444444444446,0,0,0,CREATE -> CLOSE
+psf/requests,7158,<spam>,Unknown,3.038611111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7157,<spam>,Unknown,3.0641666666666665,0,0,0,CREATE -> CLOSE
+psf/requests,7156,Decode bytes for HTTP method names instead of builtin_str in requests/models.py,Unknown,3.073888888888889,0,0,0,CREATE -> CLOSE
+psf/requests,7155,Decode bytes for HTTP method names in requests/models.py instead of using builtin_str,Unknown,3.0855555555555556,0,0,0,CREATE -> CLOSE
+psf/requests,7154,Decode bytes to string for HTTP method names in requests/models.py,Unknown,3.0933333333333333,0,0,0,CREATE -> CLOSE
+psf/requests,7153,builtin_str(method) incorrectly converts binary method names,Unknown,3.1694444444444443,0,0,0,CREATE -> CLOSE
+psf/requests,7152,builtin_str(method) incorrectly converts binary method names,Unknown,459.31944444444446,6,2,0,CREATE -> COMMENT -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> REFERENCE -> COMMENT -> CLOSE
+psf/requests,7150,"Query parameter keys set to None are silently converted to ""None""",Unknown,1.1536111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7140,Request for clarification: URL parsing behavior in Requests (RFC 3986 vs WHATWG),Question,0.0030555555555555557,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7134,Add clear best practices for using timeouts in the documentation,Feature,0.0025,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7132,Improve documentation with best practices for request timeouts,Feature,0.002777777777777778,4,3,0,CREATE -> LABEL -> LABEL -> COMMENT -> LOCK -> CLOSE
+psf/requests,7126,requests that timeout are re-tried 3 times in some situations,Unknown,2.82,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7118,<spam>,Unknown,0.7269444444444444,0,0,0,CREATE -> CLOSE
+psf/requests,7117,<spam>,Unknown,0.7363888888888889,0,0,0,CREATE -> CLOSE
+psf/requests,7116,<spam>,Unknown,0.7444444444444445,0,0,0,CREATE -> CLOSE
+psf/requests,7115,<spam>,Unknown,0.8030555555555555,0,0,0,CREATE -> CLOSE
+psf/requests,7114,<spam>,Unknown,0.9097222222222222,0,0,0,CREATE -> CLOSE
+psf/requests,7113,<spam>,Unknown,0.9361111111111111,0,0,0,CREATE -> CLOSE
+psf/requests,7112,<spam>,Unknown,0.9833333333333333,6,1,0,CREATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> MARK_DUPLICATE -> CLOSE
+psf/requests,7085,"self sign certificate validation error (requests-2.23.5, urllib3-2.5.0)",Unknown,909.8938888888889,4,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+psf/requests,7079,Feature Request: Add built-in logger hooks for all HTTP requests and responses,Feature,0.0022222222222222222,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7055,"Could not find a suitable TLS CA certificate bundle, invalid path: /agents/python/common/certifi/cacert.pem",Unknown,3.4227777777777777,1,1,0,CREATE -> COMMENT -> CLOSE
+psf/requests,7048,"Cloudflare blocks my api bot, but not when I use http.client?",Question,0.0019444444444444444,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7047,Add Response Status Code to HTTPError Exception,Feature,0.0025,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+psf/requests,7045,About connection release when maintaining sessions,Question,0.002777777777777778,4,3,0,CREATE -> LABEL -> LABEL -> COMMENT -> LOCK -> CLOSE
+pydantic/pydantic,14001,Negative fractional Unix timestamps produce the wrong datetime,Bug,8.214444444444444,2,2,0,CREATE -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13993,model_json_schema() does not honor by_alias=True for validation,Bug,5.983611111111111,5,3,0,CREATE -> LABEL -> LABEL -> COMMENT_DELETE -> UNLABEL -> LABEL -> CLOSE
+pydantic/pydantic,13991,Parametrized generic models no longer resolvable by `__module__`/`__qualname__` (pickle fails) since 2.14.0,Bug,15.818888888888889,4,3,0,CREATE -> COMMENT_DELETE -> COMMENT_DELETE -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13985,`JsonValue` serialization in Python mode is 3-4x slower than `Any`,Unknown,28.31861111111111,1,1,0,CREATE -> LABEL -> CLOSE
+pydantic/pydantic,13984,2.14 regression: Field(min_length/max_length) on Url-typed fields raises TypeError: object of type 'Url' has no len(),Bug,27.77888888888889,6,3,0,CREATE -> LABEL -> LABEL -> COMMENT_DELETE -> COMMENT_DELETE -> COMMENT_DELETE -> COMMENT -> CLOSE
+pydantic/pydantic,13976,Sequence validation reconstructs named tuples incorrectly,Bug,2.0191666666666666,2,2,0,CREATE -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13974,Templates aren't working on the conversion table documentation page,Unknown,5.181111111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13971,models_json_schema reuses a serialization body for a nested validation model,Bug,39.223055555555554,6,4,0,CREATE -> COMMENT_DELETE -> USER_BLOCKED -> COMMENT_DELETE -> LABEL -> LABEL -> COMMENT -> ASSIGN -> CLOSE
+pydantic/pydantic,13969,Huge int input to a timedelta field wraps to a small wrong timedelta,Bug,21.769444444444446,3,3,0,CREATE -> USER_BLOCKED -> COMMENT_DELETE -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13965,`max_digits` whole-digit limit not enforced when a validator precedes `Field` on `Decimal`,Bug,33.210277777777776,4,3,0,CREATE -> COMMENT -> COMMENT -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13957,TypeError: ForwardRef.__init__() got an unexpected keyword argument 'is_class` on Python 3.10,Bug,20.868333333333332,8,5,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT_DELETE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> COMMENT -> ASSIGN -> UNLABEL -> CLOSE
+pydantic/pydantic,13950,`TypeAdapter.json_schemas()` ignores an overridden `generate_definitions()` (regression in 2.14.0),Unknown,4.0569444444444445,2,2,0,CREATE -> COMMENT -> ASSIGN -> CLOSE
+pydantic/pydantic,13946,"Agent skill: the discriminated union example uses TypeAlias, which Ruff flags",Unknown,1.2355555555555555,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13927,Perf: Avoid the Python tuple round trip between `ModelFieldsValidator` and `ModelValidator`,Unknown,120.99944444444445,8,4,0,CREATE -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> UNLABEL -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13925,JSON model validation allocates an unused extras dict per model when `extra` isn't `'allow'`,Unknown,133.04916666666668,7,5,0,CREATE -> LABEL -> COMMENT -> COMMENT_DELETE -> UNLABEL -> LABEL -> COMMENT -> ASSIGN -> CLOSE
+pydantic/pydantic,13919,TypedDict `closed`/`extra_items` (PEP 728) not inherited by subclasses; `extra_items=Never` and `ReadOnly[...]` fail,Bug,174.71472222222224,4,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> MENTION -> CLOSE
+pydantic/pydantic,13908,`ZoneInfo` validation raises `IsADirectoryError`/`OSError` instead of `ValidationError` for some invalid keys,Unknown,9.292222222222222,5,3,0,CREATE -> COMMENT -> COMMENT -> ASSIGN -> UNASSIGN -> ASSIGN -> CLOSE
+pydantic/pydantic,13900,Publish the SkipJsonSchema example in the JSON Schema docs,Unknown,11.972777777777777,2,1,0,CREATE -> COMMENT -> MENTION -> COMMENT -> CLOSE
+pydantic/pydantic,13888,IPv4Address accepts integer in JSON in non-strict mode,Documentation,11.503333333333334,7,4,0,CREATE -> LABEL -> LABEL -> COMMENT_DELETE -> ASSIGN -> UNLABEL -> UNLABEL -> LABEL -> CLOSE
+pydantic/pydantic,13870,Attribute-docstring inspection raises TypeError while cloudpickle reconstructs a local model in a fresh worker,Bug,8.683333333333334,5,4,0,CREATE -> LABEL -> LABEL -> MENTION -> SUBSCRIBE -> COMMENT_DELETE -> ASSIGN -> UNLABEL -> CLOSE
+pydantic/pydantic,13868,multiple_of=0 still raises ZeroDivisionError for non-native numeric types,Bug,10.988611111111112,4,4,0,CREATE -> COMMENT_DELETE -> COMMENT -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13867,`FieldInfo.get_default` is 5-6x slower on 2.13 because of a relative import in the function body,Unknown,11.654444444444444,1,1,0,CREATE -> COMMENT_DELETE -> CLOSE
+pydantic/pydantic,13860,Field(multiple_of=0) panics with an uncatchable PanicException instead of raising a user error,Bug,8.501666666666667,3,3,0,CREATE -> COMMENT -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13857,"_FieldNameStack/_ModelTypeStack lose their pop() on exception, corrupting later unrelated schema builds",Unknown,22.275833333333335,0,0,0,CREATE -> CLOSE
+pydantic/pydantic,13854,Track plugin-discovery crash with Python 3.15 global lazy imports,Unknown,1.4294444444444445,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13849,Publish wheels for 3.13 free-threading,Unknown,0.1213888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13845,JSON schema ignores propagated config for stdlib dataclasses (`extra='forbid'` validates but no `additionalProperties: false`),Bug,179.86694444444444,6,4,0,CREATE -> COMMENT -> ASSIGN -> LABEL -> UNLABEL -> LABEL -> LABEL -> CLOSE
+pydantic/pydantic,13842,cvinvnte,Feature,0.6955555555555556,2,2,1,CREATE -> LABEL -> CLOSE -> REOPEN -> CLOSE
+pydantic/pydantic,13840,Validation JSON schema keeps a numeric temporal `default` under `type: string`,Bug,205.63361111111112,6,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> ASSIGN -> LABEL -> LABEL -> CLOSE
+pydantic/pydantic,13838,Half the test suite is silently skipped on a Windows checkout without symlink privilege (tests/pydantic_core),Unknown,107.1211111111111,2,2,0,CREATE -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> COMMENT_DELETE -> ASSIGN -> CLOSE
+pydantic/pydantic,13835,pydantic.v1._hypothesis_plugin cannot be imported under pydantic 2,Unknown,152.58055555555555,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pydantic/pydantic,13834,`create_model`'s `__validators__` annotation excludes the descriptor proxy returned by `model_validator`,Bug,266.5975,10,3,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT_DELETE -> COMMENT_DELETE -> COMMENT_DELETE -> COMMENT_DELETE -> COMMENT -> CLOSE
+pydantic/pydantic,13833,Field(init=False) is not reflected in dataclass metadata,Bug,268.79555555555555,5,3,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> COMMENT -> LABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13817,Refcount corruption during GC when a `mode='wrap'` validator's `handler` outlives validation (shared validator tree traversed twice),Bug,672.8975,5,3,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> ASSIGN -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> SUBSCRIBE -> CLOSE
+pydantic/pydantic,13810,CSOAI — Pydantic AI governance validation,Unknown,3.1661111111111113,0,0,0,CREATE -> CLOSE
+pydantic/pydantic,13809,[GLD Serializer Benchmark] Python pydantic 2.13.5 — spec compliance misses,Unknown,45.7475,0,0,0,CREATE -> CLOSE
+pydantic/pydantic,13802,"Three error-reference examples no longer raise the error they document, and the docs test suite cannot detect it",Bug,78.12194444444444,6,4,0,CREATE -> LABEL -> LABEL -> REFERENCE -> COMMENT -> COMMENT -> UNLABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13786,Derived alias config is stored in model_config and inherited as if declared,Unknown,370.8863888888889,0,0,0,CREATE -> CLOSE
+pydantic/pydantic,13780,Concurrent TypeAdapter construction raises RuntimeError on free-threaded Python,Bug,7.000277777777778,4,3,0,CREATE -> LABEL -> LABEL -> ASSIGN -> UNLABEL -> CLOSE
+pydantic/pydantic,13771,`validate_call` cannot call a function with a keyword parameter named `self`,Bug,0.4152777777777778,3,3,0,CREATE -> COMMENT -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13764,Pipeline API `multiple_of()` rejects every `timedelta` and raises `TypeError` for `date`/`time`/`datetime`,Unknown,24.799444444444443,2,2,0,CREATE -> COMMENT -> USER_BLOCKED -> ASSIGN -> CLOSE
+pydantic/pydantic,13760,"InstanceOf is callable at runtime but typed as non-callable, preventing runtime annotation introspection",Bug,0.5122222222222222,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13739,`gt`/`ge`/`lt`/`le` on `Decimal` are missing from the JSON Schema for string values,Bug,12.231111111111112,4,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> CLOSE
+pydantic/pydantic,13729,Smart union selects the wrong model in JSON mode with a before validator,Bug,7.536111111111111,6,3,0,CREATE -> COMMENT -> COMMENT -> ASSIGN -> COMMENT -> LABEL -> LABEL -> CLOSE
+pydantic/pydantic,13727,Optional field should be  immutable once set and if not set (default value of None) should be allowed to be set,Unknown,1.2116666666666667,5,2,0,CREATE -> COMMENT -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pydantic/pydantic,13716,validate_by_alias=False still produces a validation JSON schema keyed by the alias,Bug,19.66722222222222,5,3,0,CREATE -> COMMENT -> COMMENT -> USER_BLOCKED -> ASSIGN -> LABEL -> LABEL -> CLOSE
+pydantic/pydantic,13713,str_min_length and str_max_length are enforced by the validator but absent from the JSON schema,Bug,2.950833333333333,1,1,0,CREATE -> ASSIGN -> CLOSE
+pydantic/pydantic,13707,ParamSpec type alias crashes model creation,Bug,0.2725,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13704,"Length constraints on deque, Counter and OrderedDict emit the string JSON Schema keywords (minLength) instead of minItems/minProperties",Bug,557.8677777777777,13,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> USER_BLOCKED -> LABEL -> LABEL -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> USER_BLOCKED -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> USER_BLOCKED -> COMMENT -> COMMENT -> CLOSE
+pydantic/pydantic,13701,"Type mismatch of `model_dump` when using `mode=""plain""` serializer",Bug,19.663055555555555,9,4,1,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REOPEN -> ASSIGN -> CLOSE
+pydantic/pydantic,13692,model_dump_json crashes on a SecretStr field with an unvalidated None default (internal AttributeError instead of null/warning),Bug,31.599722222222223,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+pydantic/pydantic,13687,`populate_by_name` (and implicit `validate_by_name` when `validate_by_alias=False`) is ignored by `@validate_call`,Bug,101.99527777777777,3,3,0,CREATE -> COMMENT -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13675,`TypeAdapter` config not used for JSON Schema generation,Bug,8.456111111111111,3,2,0,CREATE -> ASSIGN -> LABEL -> LABEL -> CLOSE
+pydantic/pydantic,13671,Docs: Support URL with explicit version for the latest version,Unknown,12.936666666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13664,"JSON Schema ignores `ser_json_temporal`, so serialization schemas contradict `model_dump_json()` output",Unknown,9.635555555555555,2,2,0,CREATE -> COMMENT -> ASSIGN -> CLOSE
+pydantic/pydantic,13661,"Runtime by_name/by_alias arguments dropped by model_validator(mode=""wrap"")",Bug,63.117222222222225,8,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> LABEL -> UNLABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13660,`None` is not treated as `Literal[None]` when annotating the discriminator in discriminated unions.,Bug,60.79944444444445,7,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> USER_BLOCKED -> UNLABEL -> ASSIGN -> CLOSE
+pydantic/pydantic,13653,[Bug] Experimental pipeline .len() adds redundant Python-level validation for native length types,Unknown,93.735,5,2,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> ASSIGN -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+pydantic/pydantic,13647,`SerializeAsAny` fails on a deferred model: `TypeError: 'MockValSer' object is not an instance of 'SchemaSerializer'`,Bug,1323.27,9,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> USER_BLOCKED -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> REFERENCE -> REFERENCE -> UNLABEL -> ASSIGN -> COMMENT -> CLOSE
+pydantic/pydantic,13645,TypeError: unhashable type: 'list' in match_type for PEP 695 aliases with a ParamSpec (regression in 2.14.0b1),Unknown,2.2552777777777777,1,1,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+pydantic/pydantic,13631,JSON schema discriminator mapping uses Python-style `True`/`False` keys for `bool` discriminators,Unknown,1.4136111111111112,1,1,0,CREATE -> ASSIGN -> CLOSE
+pydantic/pydantic,13630,`Decimal` json schema pattern relies on look-around assertions,Bug,139.06555555555556,6,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+pydantic/pydantic,13621,Memory leak: transient models using Enum methods or Field(exclude_if=...) survive GC,Bug,20.06138888888889,5,4,0,CREATE -> LABEL -> LABEL -> UNLABEL -> ASSIGN -> COMMENT -> CLOSE
+pydantic/pydantic,13617,Cannot create `defauldict` field with `dict` value type,Feature,410.1763888888889,7,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> ASSIGN -> UNLABEL -> UNLABEL -> LABEL -> SUBSCRIBE -> CLOSE
+pydantic/pydantic,13609,Real usage of alias_priority,Bug,0.44222222222222224,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13602,Allow access to strict-mode JSON type coercions after JSON decode,Feature,8.633055555555556,2,2,0,CREATE -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13601,"model_dump(exclude=...) is silently ignored in python mode when a wrap model_serializer is gated with when_used=""json""",Bug,402.3619444444444,7,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> UNLABEL -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13599,PEP 695 type aliases don't work with callable discriminators,Bug,17.380277777777778,5,3,0,CREATE -> LABEL -> LABEL -> UNLABEL -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13592,Strict not in ValidationInfo when using with_info_after_validator_function,Bug,0.325,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13579,Allow arbitrary core schemas for serialization,Feature,345.44416666666666,3,3,0,CREATE -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> ASSIGN -> CLOSE
+pydantic/pydantic,13564,Pipeline API raises `SchemaError` for numeric constraints not coercible to the schema type,Unknown,0.15194444444444444,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13520,Generic model parametrization drops field defaults and typevar substitution after `__annotations__` is read on a metaclass (Python <= 3.13),Bug,4.298333333333333,2,2,0,CREATE -> MENTION -> SUBSCRIBE -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13507,Experimental pipeline: every constraint chained after `ge`/`lt`/`le` is dropped from the JSON schema,Bug,55.3025,2,2,0,CREATE -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13467,Support Ellipsis,Feature,382.3566666666667,3,3,0,CREATE -> LABEL -> ASSIGN -> COMMENT -> CLOSE
+pydantic/pydantic,13465,Generic __pydantic_extra__ typevar substitution lost in non-generic subclasses of parametrized models,Unknown,41.83777777777778,1,1,0,CREATE -> ASSIGN -> CLOSE
+pydantic/pydantic,13461,[benchmark] Request for call-path / fairness review (GLD.SerializerBenchmark),Unknown,55.298611111111114,1,1,0,CREATE -> COMMENT -> CLOSE
+pydantic/pydantic,13460,Unexpected serialization schema with `ValidateAs`,Bug,404.22,2,2,0,CREATE -> ASSIGN -> LABEL -> CLOSE
+pydantic/pydantic,13453,RootModel.model_dump() typing signature rejects supported serialization arguments,Bug,3.991111111111111,5,4,0,CREATE -> LABEL -> LABEL -> UNLABEL -> ASSIGN -> COMMENT -> CLOSE
+pydantic/pydantic,13450,Experimental pipeline: `Interval` bounds of zero are silently dropped,Unknown,11.759444444444444,0,0,0,CREATE -> CLOSE
+pydantic/pydantic,13448,Model serialization issue with def_build + named tuple,Bug,494.30305555555555,10,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> COMMENT -> UNLABEL -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> ASSIGN -> CLOSE
+pydantic/pydantic,13431,missing_sentinel_error raised for fields with other types allowed,Bug,60.885,3,2,0,CREATE -> LABEL -> LABEL -> COMMENT -> CLOSE
+pydantic/pydantic,13423,"`to_json` `temporal_mode=""seconds""`/`""milliseconds""` ignores the timezone offset, producing a wrong unix timestamp for aware datetimes",Bug,184.2325,5,4,0,CREATE -> LABEL -> LABEL -> COMMENT -> UNLABEL -> ASSIGN -> CLOSE
+encode/httpx,3663,Documentation about SSL_CERT_FILE environment variable is not correct,Unknown,2.2025,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3627,httpx.AsyncHTTPTransport and httpx.HTTPTransport reload from disk space default ca bundle on every creation,Unknown,11.187222222222223,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3615,Deadlock: Stream Synchronization Issue Between httpcore and h2,Unknown,180.05638888888888,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3604,Docs are incorrect about SSL_CERT_FILE behavior,Unknown,5.5225,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3602,httpx.BaseTransport dropped from 0.28.1 to 1.0.dev1,Unknown,176.36666666666667,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3578,naming problem with your tool,Unknown,0.04111111111111111,0,0,0,CREATE -> CLOSE
+encode/httpx,3563,Making removal of space from JSON encoding configurable and documenting the behaviour,Unknown,3.6769444444444446,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3562,httpx.ConnectError: getaddrinfo failed on Windows using Python 3.13.3 with Supabase REST API,Unknown,3.283611111111111,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3553,iter_bytes w/ chunk_size ignores last non-full chunk,Unknown,394.25444444444446,1,1,0,CREATE -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,3550,Again httpx==0.28.1: params overrides query string in url,Unknown,3.1033333333333335,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3548,Python 3.14 a6/a7 Compatibility Issue with httpx 0.28.1 and typing.Union,Unknown,4.645,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3544,Unable to perform operation on <TCPTransport closed=True reading=False 0x558a7fd773a0>; the handler is closed,Unknown,333.53694444444443,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3539,tame71267@gmail.com‬‏,Unknown,1.7675,0,0,0,CREATE -> CLOSE
+encode/httpx,3533,Load client certificate from string instead of file,Unknown,3.6155555555555554,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3522,bug: multipart/formdata boundary is not set in header,Unknown,75.3375,3,2,0,CREATE -> RENAME -> COMMENT -> MENTION -> SUBSCRIBE -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,3503,ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007),Unknown,33.66388888888889,0,0,0,CREATE -> CLOSE
+encode/httpx,3496,[Potential issue] Using AsyncClient leads to OOM,Unknown,40.85138888888889,0,0,0,CREATE -> CLOSE
+encode/httpx,3483,Breaking Change in `httpx` 0.28.1: Handling of Empty `params` in `URL`,Unknown,21.185555555555556,2,1,0,CREATE -> SUBSCRIBE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3482,http/2 not working correctly,Unknown,476.61027777777775,0,0,0,CREATE -> CLOSE
+encode/httpx,3477,AsyncClient doesn't read proxy settings from environment variables while HTTPClient does  ,Unknown,2196.293611111111,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3474,"我想要知道 httpx 的 proxies 底层设计原理,为什么可以达到 90% 的成功率,而 requests 只有 20% 成功率",Unknown,127.43888888888888,4,2,0,CREATE -> RENAME -> COMMENT -> COMMENT -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,3463,Certain websites with HTTP/2 only protocol implementations return StreamReset stream_id:1 [Detailed Repro],Unknown,0.11694444444444445,0,0,0,CREATE -> CLOSE
+encode/httpx,3458,"Conflict Between Python httpx Module and Project Discovery ""httpx"" Tool",Unknown,0.6688888888888889,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3453,Connections in the pool never get to the idle state when a proxy is being used,Unknown,0.12638888888888888,0,0,0,CREATE -> CLOSE
+encode/httpx,3446,"httpx.AsyncClient stream on different os, data different",Unknown,25.019444444444446,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3443," from httpx._types import AuthTypes, CertTypes, CookieTypes, HeaderTypes, VerifyTypes ImportError: cannot import name 'VerifyTypes' from 'httpx._types' (/usr/local/lib/python3.11/site-packages/httpx/_types.py)",Unknown,0.25166666666666665,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3441,httpx.ReadError: [SSL: TLSV13_ALERT_CERTIFICATE_REQUIRED] tlsv13 alert certificate required for version 0.28.0,Unknown,145.5975,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3433,Missing query params in url when params option is set,Unknown,1636.9047222222223,10,1,0,CREATE -> REFERENCE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> COMMENT -> COMMENT -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3431,AsyncHttpxClientWrapper has no attribute '_state' in v0.28.0,Unknown,64.24361111111111,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3424,Drop-in replacement for `proxies` argument in (httpx.post),Unknown,6.228888888888889,4,2,1,CREATE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> MENTION -> SUBSCRIBE -> CLOSE -> REOPEN -> CLOSE
+encode/httpx,3414,GET request to Brightcove returns `200 OK` using requests but `404 NOT FOUND` in httpx,Unknown,40.69277777777778,4,3,0,CREATE -> COMMENT -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3413,Prevent encoding '+' sign,Unknown,62.528055555555554,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3411,Zstandard data is incomplete on HEAD requests,Unknown,2.1705555555555556,0,0,0,CREATE -> CLOSE
+encode/httpx,3386,#proxy Please add support for socks5h proxy support for DNS through socks5,Unknown,11.001388888888888,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3381,Cleanup `_utils.py` functions. ✨🧹✨,Unknown,686.5372222222222,5,2,0,CREATE -> LABEL -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,3363,Ensure JSON representation is compact.,Unknown,91.98,7,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> RENAME -> LABEL -> SUBSCRIBE -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+encode/httpx,3354,Intersphinx catalog to link to the documentation,Documentation,2771.483888888889,6,4,0,CREATE -> COMMENT -> LABEL -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3349,`mounts` kwarg to `AsyncClient` is not documented in the docstring,Unknown,16815.751111111113,4,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> REFERENCE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3332, URL.host returns Punycode instead of Unicode for some URLs,Unknown,2.9105555555555553,3,3,0,CREATE -> RENAME -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3313,Misleading error when header value is None,Unknown,72.52694444444444,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3308,Add the possibility to update client proxy,Unknown,59.13861111111111,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3306,"Support DigestAuth with ""x-www-authenticate"" in first response header",Unknown,0.08722222222222223,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3302,not support headers :authority,Unknown,1.8030555555555556,0,0,0,CREATE -> CLOSE
+encode/httpx,3301,_load_client_certs() should raise an error if `cert` could not be handled.,Unknown,617.1877777777778,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3298,"When making HTTPS requests, the following error was encountered: ` httpx ConnectError: [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED]",Unknown,2.7383333333333333,0,0,0,CREATE -> CLOSE
+encode/httpx,3297,V2.7 connect localhost fail,Unknown,2.4227777777777777,0,0,0,CREATE -> CLOSE
+encode/httpx,3283,407 Proxy Authentication Required,Unknown,5.596388888888889,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3282,Added web socket,Unknown,0.8283333333333334,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3277," error: ""HTTPError"" has no attribute ""response""  [attr-defined]",Unknown,1.1980555555555557,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3268,Module 'httpx' has no attribute 'BasicAuthentication' - Documentation is not up-to-date,Unknown,314.495,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3261,How to force enable HTTP/2.0,Unknown,13.709166666666667,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3257,Random httpx.ConnectError,Unknown,120.95472222222222,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3243,httpx能支持get或者post请求的时候传入代理，而不是httpx.AsyncClient初始化的时候传入吗,Unknown,4.862222222222222,0,0,0,CREATE -> CLOSE
+encode/httpx,3236,Httpx connection Nonetype error,Unknown,2.4272222222222224,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3235,BasicAuth vs BasicAuthentication,Unknown,162.1025,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3232,How to implement failed retry,Unknown,16.188333333333333,0,0,0,CREATE -> CLOSE
+encode/httpx,3223,http2协议发送请求会发送两次，第一次数据，第二次空包End Stream，如何将第二次空包的End Stream放到第一次包中,Unknown,0.015277777777777777,0,0,0,CREATE -> CLOSE
+encode/httpx,3218,HTTPX and Celery \ GEvent Issue ,Unknown,2756.5055555555555,6,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+encode/httpx,3203,Authentification docs reference non-existing class,Unknown,2452.2919444444447,2,1,0,CREATE -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3196,"Shipping broken. ""Could not find module httpx"" even when installed. ",Unknown,0.8861111111111111,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3195,502 Error When Using Global Proxy,Unknown,2.6694444444444443,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3194,Pressure test httpx Slower and slower,Unknown,50.67638888888889,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3181,"Install httpx without pulling anyio, trio and socks",Unknown,2.1169444444444445,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3170,add more type checking in params/form-data,Unknown,3911.0591666666664,18,2,0,CREATE -> RENAME -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3157,"[docs] broken link to ""see also: request instances""",Unknown,21.748333333333335,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3146,Set proxy for a single request,Unknown,1085.7833333333333,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3140,"Httpx is not encoding ""%"" symbol while sending requests",Unknown,1261.3333333333333,1,1,0,CREATE -> REFERENCE -> REFERENCE -> REFERENCE -> REFERENCE -> COMMENT -> CLOSE
+encode/httpx,3127,Stricter type checking on request data.,Unknown,5035.267222222222,4,3,0,CREATE -> LABEL -> LABEL -> UNLABEL -> COMMENT -> CLOSE
+encode/httpx,3117,Httpx behaving differently than requests?,Unknown,11.508055555555556,5,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3113,Installation Error,Unknown,95.02166666666666,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3111,0.27.0: replacing `app=app` with `transport=ASGITransport(app)` doesn't type check,Unknown,24.763333333333332,0,0,0,CREATE -> CLOSE
+encode/httpx,3101,"httpx package not encoding ""%"" as ""%25"" while sending request",Unknown,4.1402777777777775,0,0,0,CREATE -> CLOSE
+encode/httpx,3099,Gunicorn worker fails to boot due to NotImplementedError ,Unknown,6.478888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,3092,Problem with proxy and streaming,Unknown,9.493611111111111,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3089,Send http request but try tls protocol upgrade,Unknown,21.171388888888888,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,3029,Auth type makes problem in `dbt-duckdb` > `fsspec` > `webdav4` > `httpx`,Unknown,0.6927777777777778,2,2,0,CREATE -> MENTION -> SUBSCRIBE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3021,Base transport error,Unknown,0.4880555555555556,0,0,0,CREATE -> CLOSE
+encode/httpx,3017,Inconsistent Timeout Exception,Unknown,0.1761111111111111,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3006,Httpx 5 second delay,Unknown,141.78166666666667,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,3003,cannot reuse already awaited aclose()/athrow(),Unknown,20.843611111111112,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2985,Allow URLs where username or password contains unescaped '@'.,Bug,20.331944444444446,1,1,0,CREATE -> LABEL -> CLOSE
+encode/httpx,2977,httpx.ConnectError: [Errno -2] Name or service not known using Docker Supabase Image,Unknown,234.64666666666668,0,0,0,CREATE -> CLOSE
+encode/httpx,2975,Connection hangs/does not timeout after 350 seconds.,Unknown,30.596666666666668,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2960,Catch asyncio.CancelledError and raise GeneratorExit in aiter functions,Unknown,92.00916666666667,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2956,"httpx use async mode make a get request,but get the null content from response",Unknown,17.990555555555556,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2948,please support nonstandard http request,Unknown,7.113888888888889,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2946,Unable to override cookie policy,Unknown,131.965,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2934,Fix `httpcore>=0.17.2` for lastest httpx version,Unknown,183.05083333333334,5,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,2924,reques和httpx对同一个请求结果不一致,Unknown,5.165,0,0,0,CREATE -> CLOSE
+encode/httpx,2907,httpcore dependency issue with httpx 0.25.0 [AttributeError: 'AsyncLock' object has no attribute '_anyio_lock'],Unknown,12.008055555555556,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2906,Support brotlicffi in tests,Unknown,284.5472222222222,4,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> REFERENCE -> REFERENCE -> CLOSE
+encode/httpx,2898,error in client httpx,Unknown,25.68138888888889,0,0,0,CREATE -> CLOSE
+encode/httpx,2890,AttributeError: 'AsyncLock' object has no attribute '_anyio_lock',Unknown,0.04888888888888889,1,1,0,CREATE -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,2888,AsyncClient does not recognize a `cert` has been passed.,Unknown,23.965,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2884,Support httpcore >= 1.0.0,Unknown,570.9608333333333,5,1,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,2883,ULR parser percent encoding corrupting query params,Unknown,1666.1294444444445,10,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+encode/httpx,2868,Can't open the URL where the domain is set to resolve in /etc/hosts.,Unknown,286.8727777777778,4,3,0,CREATE -> COMMENT -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2864,Don't always encode forward slashes as `%2F` in query parameters,Unknown,39.47361111111111,2,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> CLOSE
+encode/httpx,2834,h11._util.LocalProtocolError: can't handle event type Request when role=CLIENT and state=DONE,Unknown,2.0033333333333334,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2826,Hope to be able to add fingerprint information,Unknown,10.163611111111111,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2823,Timeout issue,Unknown,0.7852777777777777,8,3,0,CREATE -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2819,udp proxy,Unknown,1.5272222222222223,3,3,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2814,RDNS parameter support for SOCKS proxies (socks4h/socks5h) ,Unknown,0.7766666666666666,3,2,0,CREATE -> RENAME -> RENAME -> COMMENT -> CLOSE
+encode/httpx,2810,ASGI `raw_path` scope key should not include the query string portion.,Unknown,3154.1052777777777,8,3,1,CREATE -> COMMENT -> CLOSE -> COMMENT -> REOPEN -> COMMENT -> COMMENT -> COMMENT -> RENAME -> COMMENT -> CLOSE
+encode/httpx,2795,"HTTPX returns 403, but requests 200.",Unknown,3.828888888888889,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2794,Change the type of `Extensions` from `Mapping` to `MutableMapping`.,Unknown,1074.858888888889,0,0,0,CREATE -> CLOSE
+encode/httpx,2788,DigestAuthentication not working,Unknown,1219.3933333333334,7,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> CLOSE
+encode/httpx,2780,"When sending packets with http 2.0, there is a problem that the host value is continuously transmitted.",Unknown,16.74222222222222,3,3,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2774,Proposal: make `raise_for_status` chainable,Unknown,0.07138888888888889,3,3,0,CREATE -> RENAME -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2762,error,Unknown,3.243333333333333,3,3,0,CREATE -> COMMENT -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2761,"HTTP/2 error during request `KeyError: (<ConnectionState.CLOSED: 3>, <ConnectionInputs.SEND_HEADERS: 0>)`",Unknown,0.23555555555555555,1,1,0,CREATE -> COMMENT -> MENTION -> SUBSCRIBE -> CLOSE
+encode/httpx,2760,_send_single_request logs sensitive data / leaks credentials,Unknown,41.30361111111111,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2759,Logged Exceptions contain sensitive data ,Unknown,67.46388888888889,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2748,Client Side Certificate: support for passing certificate and private key as the actual raw string & I/O stream object ,Unknown,47.17055555555555,2,2,0,CREATE -> COMMENT -> MARK_DUPLICATE -> CLOSE
+encode/httpx,2738,Cookies are not being imported properly?,Unknown,1.7691666666666668,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2721,"Use percent-encoding for `/` in query params, for better robustness.",Enhancement,351.68055555555554,3,3,0,CREATE -> COMMENT -> RENAME -> LABEL -> CLOSE
+encode/httpx,2718,Make elapsed time available in the `response` event hook,Unknown,63.547222222222224,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2715,Add `socket_options` to `httpx.HTTPTransport`.,Enhancement,21.567777777777778,1,1,0,CREATE -> LABEL -> CLOSE
+encode/httpx,2713,"If `params=...` is passed then replace any existing query parameters, rather than merge them.",Unknown,548.6675,7,3,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> COMMENT -> MENTION -> SUBSCRIBE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2712,Reverting #2354,Unknown,0.5966666666666667,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2709,httpx ignores no_proxy and https_proxy in docker-compose,Unknown,1.1291666666666667,2,2,0,CREATE -> LOCK -> CONVERT_TO_DISCUSSION -> CLOSE
+encode/httpx,2707,0.24.1 is not released to pypi,Unknown,5.485833333333333,1,1,0,CREATE -> COMMENT -> CLOSE
+encode/httpx,2706,Unable to get cookies,Unknown,17.372222222222224,3,1,0,CREATE -> COMMENT -> COMMENT -> COMMENT -> CLOSE

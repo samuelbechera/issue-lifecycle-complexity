@@ -1,0 +1,3 @@
+run_id,script,dataset,started_at,finished_at,python,platform,requests_version,pseudonym_key_fingerprint,requests,retries,network_errors,rate_limit_waits,rate_limit_wait_seconds,http_errors_json,repositories
+20261112T202126Z_37496c,collect_issues_v2.py,pilot,2026-11-12T20:21:26.756411Z,2026-11-12T20:30:10.165861Z,3.13.7,Windows-11-10.0.26200-SP0,2.34.2,a3167d96968c,474,0,0,2,70.7,{},fmtlib/fmt;rust-lang/rust
+20261112T203035Z_9f3440,collect_events_v2.py,pilot,2026-11-12T20:30:35.006548Z,2026-11-12T20:35:43.273047Z,3.13.7,Windows-11-10.0.26200-SP0,2.34.2,a3167d96968c,402,0,0,0,0,{},fmtlib/fmt;rust-lang/rust

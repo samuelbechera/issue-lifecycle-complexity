@@ -1,0 +1,25 @@
+variant,variant_label,issue_type,issues,in_statistical_tests,largest_repository,largest_repository_share_percent,repositories
+type_v0,"V0 original (labels, existing mapping)",Bug,78,True,pydantic/pydantic,61.53846153846154,encode/httpx=1; facebook/react=20; pydantic/pydantic=48; pytest-dev/pluggy=3; pytest-dev/pytest=6
+type_v0,"V0 original (labels, existing mapping)",Documentation,11,True,pallets/flask,72.72727272727273,encode/httpx=1; pallets/flask=8; pydantic/pydantic=1; pytest-dev/pluggy=1
+type_v0,"V0 original (labels, existing mapping)",Enhancement,5,True,pytest-dev/pluggy,40.0,encode/httpx=2; pytest-dev/pluggy=2; pytest-dev/pytest=1
+type_v0,"V0 original (labels, existing mapping)",Feature,13,True,psf/requests,61.53846153846154,psf/requests=8; pydantic/pydantic=5
+type_v0,"V0 original (labels, existing mapping)",Question,8,True,pytest-dev/pluggy,50.0,psf/requests=4; pytest-dev/pluggy=4
+type_v0,"V0 original (labels, existing mapping)",Unknown,566,False,pallets/flask,24.204946996466433,encode/httpx=119; facebook/react=64; pallets/flask=137; psf/requests=81; pydantic/pydantic=28; pytest-dev/pluggy=69; pytest-dev/pytest=68
+type_v1,V1 experimental (labels incl. type: docs),Bug,78,True,pydantic/pydantic,61.53846153846154,encode/httpx=1; facebook/react=20; pydantic/pydantic=48; pytest-dev/pluggy=3; pytest-dev/pytest=6
+type_v1,V1 experimental (labels incl. type: docs),Documentation,12,True,pallets/flask,66.66666666666667,encode/httpx=1; pallets/flask=8; pydantic/pydantic=1; pytest-dev/pluggy=1; pytest-dev/pytest=1
+type_v1,V1 experimental (labels incl. type: docs),Enhancement,5,True,pytest-dev/pluggy,40.0,encode/httpx=2; pytest-dev/pluggy=2; pytest-dev/pytest=1
+type_v1,V1 experimental (labels incl. type: docs),Feature,13,True,psf/requests,61.53846153846154,psf/requests=8; pydantic/pydantic=5
+type_v1,V1 experimental (labels incl. type: docs),Question,8,True,pytest-dev/pluggy,50.0,psf/requests=4; pytest-dev/pluggy=4
+type_v1,V1 experimental (labels incl. type: docs),Unknown,565,False,pallets/flask,24.24778761061947,encode/httpx=119; facebook/react=64; pallets/flask=137; psf/requests=81; pydantic/pydantic=28; pytest-dev/pluggy=69; pytest-dev/pytest=67
+type_v2,V2 experimental (labels and title prefixes),Bug,124,True,facebook/react,50.0,encode/httpx=2; facebook/react=62; pydantic/pydantic=49; pytest-dev/pluggy=5; pytest-dev/pytest=6
+type_v2,V2 experimental (labels and title prefixes),Documentation,19,True,pallets/flask,52.63157894736842,encode/httpx=2; pallets/flask=10; psf/requests=3; pydantic/pydantic=2; pytest-dev/pluggy=1; pytest-dev/pytest=1
+type_v2,V2 experimental (labels and title prefixes),Enhancement,5,True,pytest-dev/pluggy,40.0,encode/httpx=2; pytest-dev/pluggy=2; pytest-dev/pytest=1
+type_v2,V2 experimental (labels and title prefixes),Feature,16,True,psf/requests,50.0,psf/requests=8; pydantic/pydantic=5; pytest-dev/pluggy=3
+type_v2,V2 experimental (labels and title prefixes),Question,8,True,pytest-dev/pluggy,50.0,psf/requests=4; pytest-dev/pluggy=4
+type_v2,V2 experimental (labels and title prefixes),Unknown,509,False,pallets/flask,26.522593320235757,encode/httpx=117; facebook/react=22; pallets/flask=135; psf/requests=78; pydantic/pydantic=26; pytest-dev/pluggy=64; pytest-dev/pytest=67
+type_v3,V3 experimental (V2 without unconfirmed reports),Bug,92,True,pydantic/pydantic,53.26086956521739,encode/httpx=2; facebook/react=30; pydantic/pydantic=49; pytest-dev/pluggy=5; pytest-dev/pytest=6
+type_v3,V3 experimental (V2 without unconfirmed reports),Documentation,19,True,pallets/flask,52.63157894736842,encode/httpx=2; pallets/flask=10; psf/requests=3; pydantic/pydantic=2; pytest-dev/pluggy=1; pytest-dev/pytest=1
+type_v3,V3 experimental (V2 without unconfirmed reports),Enhancement,5,True,pytest-dev/pluggy,40.0,encode/httpx=2; pytest-dev/pluggy=2; pytest-dev/pytest=1
+type_v3,V3 experimental (V2 without unconfirmed reports),Feature,16,True,psf/requests,50.0,psf/requests=8; pydantic/pydantic=5; pytest-dev/pluggy=3
+type_v3,V3 experimental (V2 without unconfirmed reports),Question,8,True,pytest-dev/pluggy,50.0,psf/requests=4; pytest-dev/pluggy=4
+type_v3,V3 experimental (V2 without unconfirmed reports),Unknown,541,False,pallets/flask,24.953789279112755,encode/httpx=117; facebook/react=54; pallets/flask=135; psf/requests=78; pydantic/pydantic=26; pytest-dev/pluggy=64; pytest-dev/pytest=67

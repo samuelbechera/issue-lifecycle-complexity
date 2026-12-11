@@ -1,0 +1,573 @@
+{
+ "dataset": "full",
+ "applied": false,
+ "time": "2026-11-13T09:27:15.886095Z",
+ "rule": {
+  "known_bot_logins": 19,
+  "bot_login_patterns": [
+   "\\[bot\\]$"
+  ]
+ },
+ "files": [
+  {
+   "file": "issues/angular__angular.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "5dbea53ebef43c16a4697c0cca4b34056fa47c8f812eb4c117755f4ae5139018",
+   "sha256_after": "5dbea53ebef43c16a4697c0cca4b34056fa47c8f812eb4c117755f4ae5139018"
+  },
+  {
+   "file": "issues/astral-sh__uv.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "45fed2c4066ef3e3b7e133a6cd9055e855ef323d611d362ce5925760409be8d7",
+   "sha256_after": "45fed2c4066ef3e3b7e133a6cd9055e855ef323d611d362ce5925760409be8d7"
+  },
+  {
+   "file": "issues/caddyserver__caddy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "7e188f1c4f634f3dab729bd9478aec4082c72aceb5df17eb7ccca3fce6816f0f",
+   "sha256_after": "7e188f1c4f634f3dab729bd9478aec4082c72aceb5df17eb7ccca3fce6816f0f"
+  },
+  {
+   "file": "issues/elastic__elasticsearch.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "0ac975f11bcc80ae4b43090add97f4fabc668e6b1dc4978b0071cd07b9f7f6ab",
+   "sha256_after": "0ac975f11bcc80ae4b43090add97f4fabc668e6b1dc4978b0071cd07b9f7f6ab"
+  },
+  {
+   "file": "issues/encode__httpx.jsonl",
+   "records": 72,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "d83773fc0b9e83f7cc70a0222914a44bbaf037955fba256d2f828fdf6c2eac76",
+   "sha256_after": "d83773fc0b9e83f7cc70a0222914a44bbaf037955fba256d2f828fdf6c2eac76"
+  },
+  {
+   "file": "issues/fmtlib__fmt.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "fb12e768ee412f03560c3f585a2ffe3a02f0265a095a9eb35835b6b6f79b9e0b",
+   "sha256_after": "fb12e768ee412f03560c3f585a2ffe3a02f0265a095a9eb35835b6b6f79b9e0b"
+  },
+  {
+   "file": "issues/godotengine__godot.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "eb75b779e56574e5e632581950111823d9b37785bb956a6c2ccf7fbabab0af78",
+   "sha256_after": "eb75b779e56574e5e632581950111823d9b37785bb956a6c2ccf7fbabab0af78"
+  },
+  {
+   "file": "issues/gohugoio__hugo.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "735774804c416c426c1d46124b310ac8e919d562d85243d4c32f3bc9846cc9a3",
+   "sha256_after": "735774804c416c426c1d46124b310ac8e919d562d85243d4c32f3bc9846cc9a3"
+  },
+  {
+   "file": "issues/golang__go.jsonl",
+   "records": 200,
+   "records_changed": 1,
+   "fields_redacted": 0,
+   "emails_masked": 1,
+   "sha256_before": "9296b143806399cfc5e99bffa9d5560534d8fd39a579146022ef4c2930449b8e",
+   "sha256_after": "9296b143806399cfc5e99bffa9d5560534d8fd39a579146022ef4c2930449b8e"
+  },
+  {
+   "file": "issues/keycloak__keycloak.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "bbd73b35cfa61b3721747808d5a8b74715ba9a0b6079688fcfb9313d67a2a007",
+   "sha256_after": "bbd73b35cfa61b3721747808d5a8b74715ba9a0b6079688fcfb9313d67a2a007"
+  },
+  {
+   "file": "issues/netty__netty.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "e83aba5f6d99c8b2b9981474a1c44a06a127686ffc2a8cddc906de7fbe8587e0",
+   "sha256_after": "e83aba5f6d99c8b2b9981474a1c44a06a127686ffc2a8cddc906de7fbe8587e0"
+  },
+  {
+   "file": "issues/numpy__numpy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "c570f6edabc6bcfa2053c69eac6b75641b6149f23fa841828277bfc4a27ee8e5",
+   "sha256_after": "c570f6edabc6bcfa2053c69eac6b75641b6149f23fa841828277bfc4a27ee8e5"
+  },
+  {
+   "file": "issues/ocornut__imgui.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "440407ef6122d7693e4f269ef8e8ccab0576a0f53d91a7973f23dcfc42d447bf",
+   "sha256_after": "440407ef6122d7693e4f269ef8e8ccab0576a0f53d91a7973f23dcfc42d447bf"
+  },
+  {
+   "file": "issues/pallets__flask.jsonl",
+   "records": 76,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "7ab341cced848501f4c17f057972db7de02cda09ea71fbb8ba37d553adea5a74",
+   "sha256_after": "7ab341cced848501f4c17f057972db7de02cda09ea71fbb8ba37d553adea5a74"
+  },
+  {
+   "file": "issues/pandas-dev__pandas.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "78acbe019d7d5da3bf44aa0b2a919ad6d9ef110c2ff06aa9f685eac7b2ea8d45",
+   "sha256_after": "78acbe019d7d5da3bf44aa0b2a919ad6d9ef110c2ff06aa9f685eac7b2ea8d45"
+  },
+  {
+   "file": "issues/prettier__prettier.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "d945a75f469595282f723b2b7d730459ebf891643d816e14b9ae581141bc4552",
+   "sha256_after": "d945a75f469595282f723b2b7d730459ebf891643d816e14b9ae581141bc4552"
+  },
+  {
+   "file": "issues/protocolbuffers__protobuf.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "f8ccb3d4500b288509c9436ed4598ba26c28d74162482ba831ed98dffdd7653b",
+   "sha256_after": "f8ccb3d4500b288509c9436ed4598ba26c28d74162482ba831ed98dffdd7653b"
+  },
+  {
+   "file": "issues/psf__black.jsonl",
+   "records": 194,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "c36af9c10f4608c0550fe5698039f9f58097c649117735a92b33e4b573c715cb",
+   "sha256_after": "c36af9c10f4608c0550fe5698039f9f58097c649117735a92b33e4b573c715cb"
+  },
+  {
+   "file": "issues/psf__requests.jsonl",
+   "records": 131,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "e46177f9a98d6727ce868e3bc85a6027360421fb5c0f1ba4a95d87baebadd425",
+   "sha256_after": "e46177f9a98d6727ce868e3bc85a6027360421fb5c0f1ba4a95d87baebadd425"
+  },
+  {
+   "file": "issues/pydantic__pydantic.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "378aac099d02ef09415c24f61315cea7276195d38238f7b5d40282415d8e504a",
+   "sha256_after": "378aac099d02ef09415c24f61315cea7276195d38238f7b5d40282415d8e504a"
+  },
+  {
+   "file": "issues/pytest-dev__pluggy.jsonl",
+   "records": 9,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "7ec2b6e53181256cd32e00cc293c208a1cab44fadf83110cf54c98f4eb01c533",
+   "sha256_after": "7ec2b6e53181256cd32e00cc293c208a1cab44fadf83110cf54c98f4eb01c533"
+  },
+  {
+   "file": "issues/pytest-dev__pytest.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "44c40850dbf4719decccbb531d62e427ca1e5fe8d4fc1e3f9882dfce614407c8",
+   "sha256_after": "44c40850dbf4719decccbb531d62e427ca1e5fe8d4fc1e3f9882dfce614407c8"
+  },
+  {
+   "file": "issues/python__mypy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "fb7720ee7e32760298ff5de10a63f71490a7f2f928839a320a5052cf8e6d7f2f",
+   "sha256_after": "fb7720ee7e32760298ff5de10a63f71490a7f2f928839a320a5052cf8e6d7f2f"
+  },
+  {
+   "file": "issues/react__react.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "48d6c3760e20e00d5f56364b51f02aac08d446292d1f61eebac0f0d813a6f0c8",
+   "sha256_after": "48d6c3760e20e00d5f56364b51f02aac08d446292d1f61eebac0f0d813a6f0c8"
+  },
+  {
+   "file": "issues/rust-lang__rust.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "3a91cd7030c95b58b19d74609df7df6ab6c5207d3027e388276edb6a7f02d395",
+   "sha256_after": "3a91cd7030c95b58b19d74609df7df6ab6c5207d3027e388276edb6a7f02d395"
+  },
+  {
+   "file": "issues/spring-projects__spring-boot.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "7576fe923338c3c7f17add41c0fe4312a4ef5e4806b0d9736178c9428c738cb7",
+   "sha256_after": "7576fe923338c3c7f17add41c0fe4312a4ef5e4806b0d9736178c9428c738cb7"
+  },
+  {
+   "file": "issues/syncthing__syncthing.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "be1ea5d0a6ca1ae16719ae613dfb045cb24d98ec389145ff80ba98dd4b8c84b6",
+   "sha256_after": "be1ea5d0a6ca1ae16719ae613dfb045cb24d98ec389145ff80ba98dd4b8c84b6"
+  },
+  {
+   "file": "issues/tauri-apps__tauri.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "f7a2dcb2df774113da8fb0fc2cbb530d51d12ed79afa80be76859bb01782ccf3",
+   "sha256_after": "f7a2dcb2df774113da8fb0fc2cbb530d51d12ed79afa80be76859bb01782ccf3"
+  },
+  {
+   "file": "issues/tokio-rs__tokio.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "b3917ccb4119bb39c80b66fa6dd6ea7e81e5f44af5616d58790620cd39f04243",
+   "sha256_after": "b3917ccb4119bb39c80b66fa6dd6ea7e81e5f44af5616d58790620cd39f04243"
+  },
+  {
+   "file": "issues/vitejs__vite.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "9356c1d73814b8aff75964ffaf73ea97bd3f2a73b0858474ddb124f805dcf542",
+   "sha256_after": "9356c1d73814b8aff75964ffaf73ea97bd3f2a73b0858474ddb124f805dcf542"
+  },
+  {
+   "file": "issues/vuejs__core.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "7301dc17358df8fc8ef719e510d2a888e5a9e56c2141ceb6c66a4d4903bac4d2",
+   "sha256_after": "7301dc17358df8fc8ef719e510d2a888e5a9e56c2141ceb6c66a4d4903bac4d2"
+  },
+  {
+   "file": "timelines/angular__angular.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "9b6ccbb19b7dfbfe5158d628eb4b95f5554105a35ac76c7f6a5582b885ddcfa9",
+   "sha256_after": "9b6ccbb19b7dfbfe5158d628eb4b95f5554105a35ac76c7f6a5582b885ddcfa9"
+  },
+  {
+   "file": "timelines/astral-sh__uv.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "0619342ec98080250e905b064a4d4926e12ab23867d91e5199d50eb0efdfd6c0",
+   "sha256_after": "0619342ec98080250e905b064a4d4926e12ab23867d91e5199d50eb0efdfd6c0"
+  },
+  {
+   "file": "timelines/caddyserver__caddy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "6bfeed271a7075558b8126ab6c57bf61676432e23c956f2e7caf7f65b15e1b26",
+   "sha256_after": "6bfeed271a7075558b8126ab6c57bf61676432e23c956f2e7caf7f65b15e1b26"
+  },
+  {
+   "file": "timelines/elastic__elasticsearch.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "006bcc79cc5030262fab77ad115fc5f6b08c3b491740842bb5a19cee5b5f6041",
+   "sha256_after": "006bcc79cc5030262fab77ad115fc5f6b08c3b491740842bb5a19cee5b5f6041"
+  },
+  {
+   "file": "timelines/encode__httpx.jsonl",
+   "records": 72,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "c1c18ff3cf5e1799c3481726423c52d4c5711c59080fbc2b691e043660336bac",
+   "sha256_after": "c1c18ff3cf5e1799c3481726423c52d4c5711c59080fbc2b691e043660336bac"
+  },
+  {
+   "file": "timelines/fmtlib__fmt.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "793b88ea68bb86c47baf56cc74a22423dd3c9c1ab2f242878a756d07cbaa9750",
+   "sha256_after": "793b88ea68bb86c47baf56cc74a22423dd3c9c1ab2f242878a756d07cbaa9750"
+  },
+  {
+   "file": "timelines/godotengine__godot.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "4958338bedef2d9b7da820a80e1333e48caf4c9480b0049acac3e41c17fc386c",
+   "sha256_after": "4958338bedef2d9b7da820a80e1333e48caf4c9480b0049acac3e41c17fc386c"
+  },
+  {
+   "file": "timelines/gohugoio__hugo.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "fe42f62f34f0dae009e969c58d0ad7ecd195fc761680a262761d4b0dba9ccd00",
+   "sha256_after": "fe42f62f34f0dae009e969c58d0ad7ecd195fc761680a262761d4b0dba9ccd00"
+  },
+  {
+   "file": "timelines/golang__go.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "8fb1329db4dfd9af683e3c41aa57857b619bfe01130de101e5f1a1c7d23127d1",
+   "sha256_after": "8fb1329db4dfd9af683e3c41aa57857b619bfe01130de101e5f1a1c7d23127d1"
+  },
+  {
+   "file": "timelines/keycloak__keycloak.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "25f860cd0195bcce36722261a59ed612ccaeabea34f13eabf321794d515cc758",
+   "sha256_after": "25f860cd0195bcce36722261a59ed612ccaeabea34f13eabf321794d515cc758"
+  },
+  {
+   "file": "timelines/netty__netty.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "4a24c02a9fc9cb1aba74ffee7d4ec998561208b903631891e2d6ecd7f834ff00",
+   "sha256_after": "4a24c02a9fc9cb1aba74ffee7d4ec998561208b903631891e2d6ecd7f834ff00"
+  },
+  {
+   "file": "timelines/numpy__numpy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "5f7255a0c433c224eb476fd34f41a0f7176298a44af14624a91896568a71413a",
+   "sha256_after": "5f7255a0c433c224eb476fd34f41a0f7176298a44af14624a91896568a71413a"
+  },
+  {
+   "file": "timelines/ocornut__imgui.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "4e97e4416c1b727dce2a65995f10c0e802732369ca5b2910fd73fcc32a6c10e1",
+   "sha256_after": "4e97e4416c1b727dce2a65995f10c0e802732369ca5b2910fd73fcc32a6c10e1"
+  },
+  {
+   "file": "timelines/pallets__flask.jsonl",
+   "records": 76,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "67ee4224c8f4c93f3956abf6e87b0027f9109e396bd918ae2262482c1c6b4f88",
+   "sha256_after": "67ee4224c8f4c93f3956abf6e87b0027f9109e396bd918ae2262482c1c6b4f88"
+  },
+  {
+   "file": "timelines/pandas-dev__pandas.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "2ec83b4362577e899fbdf21a429316f52c4956b2a9b35153ef6f1b50807e9cf0",
+   "sha256_after": "2ec83b4362577e899fbdf21a429316f52c4956b2a9b35153ef6f1b50807e9cf0"
+  },
+  {
+   "file": "timelines/prettier__prettier.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "de6a7137b504a41fb6fd5421f893769f7dca3d624f31f159eb472a4df5209704",
+   "sha256_after": "de6a7137b504a41fb6fd5421f893769f7dca3d624f31f159eb472a4df5209704"
+  },
+  {
+   "file": "timelines/protocolbuffers__protobuf.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "d3c941d98c5bdbcbed34816895f206f08ef8eacb003303e41ac2e9fb2859a1a9",
+   "sha256_after": "d3c941d98c5bdbcbed34816895f206f08ef8eacb003303e41ac2e9fb2859a1a9"
+  },
+  {
+   "file": "timelines/psf__black.jsonl",
+   "records": 194,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "ef8e96ee46589130efd1460c1513d1b4dcece08a39b92cc54eac7c5d714174c7",
+   "sha256_after": "ef8e96ee46589130efd1460c1513d1b4dcece08a39b92cc54eac7c5d714174c7"
+  },
+  {
+   "file": "timelines/psf__requests.jsonl",
+   "records": 131,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "69003eaccd85ce522edd71410bc27edd4c4c643676dd4833507e15b8d4744ede",
+   "sha256_after": "69003eaccd85ce522edd71410bc27edd4c4c643676dd4833507e15b8d4744ede"
+  },
+  {
+   "file": "timelines/pydantic__pydantic.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "af1e3ed3ac30ea4f1e4f587a00e9ba9f9204c14bb931b88fcf3a73e82697a607",
+   "sha256_after": "af1e3ed3ac30ea4f1e4f587a00e9ba9f9204c14bb931b88fcf3a73e82697a607"
+  },
+  {
+   "file": "timelines/pytest-dev__pluggy.jsonl",
+   "records": 9,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "97813577200af40f91c91a0fb2c0496891b5be275f0f37451b40b88e9000f6aa",
+   "sha256_after": "97813577200af40f91c91a0fb2c0496891b5be275f0f37451b40b88e9000f6aa"
+  },
+  {
+   "file": "timelines/pytest-dev__pytest.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "54bc60dec8c1b8494234dc6c3a586f964c34a6e8ba910f17b58a76d13536645c",
+   "sha256_after": "54bc60dec8c1b8494234dc6c3a586f964c34a6e8ba910f17b58a76d13536645c"
+  },
+  {
+   "file": "timelines/python__mypy.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "2cbd513ee67746d97e959d9166d2b0c3fb8661c0f29c7b4677dc1b4b6da32855",
+   "sha256_after": "2cbd513ee67746d97e959d9166d2b0c3fb8661c0f29c7b4677dc1b4b6da32855"
+  },
+  {
+   "file": "timelines/react__react.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "ef971bee083b5f2b2f3310d170401999129b28f736f60e3e5e9b48f24644e61c",
+   "sha256_after": "ef971bee083b5f2b2f3310d170401999129b28f736f60e3e5e9b48f24644e61c"
+  },
+  {
+   "file": "timelines/rust-lang__rust.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "13d85162cb1e7d4b9a54d34a37be9e5106bfbe97f1a250ad19b7fd681c06336e",
+   "sha256_after": "13d85162cb1e7d4b9a54d34a37be9e5106bfbe97f1a250ad19b7fd681c06336e"
+  },
+  {
+   "file": "timelines/spring-projects__spring-boot.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "746b8c0f1b56d198fce85c88443585bed6afba4cb81314dcbd2ce19d286a868e",
+   "sha256_after": "746b8c0f1b56d198fce85c88443585bed6afba4cb81314dcbd2ce19d286a868e"
+  },
+  {
+   "file": "timelines/syncthing__syncthing.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "a0a686b3f3e0f8a6bb2eba87d5562d0550255955c5f57be9d7c04a9d678f3fbb",
+   "sha256_after": "a0a686b3f3e0f8a6bb2eba87d5562d0550255955c5f57be9d7c04a9d678f3fbb"
+  },
+  {
+   "file": "timelines/tauri-apps__tauri.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "11ed00a6f35c170dcb4f6808c1090d52d588f9343de5b2395f6746c119d31208",
+   "sha256_after": "11ed00a6f35c170dcb4f6808c1090d52d588f9343de5b2395f6746c119d31208"
+  },
+  {
+   "file": "timelines/tokio-rs__tokio.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "16bee95b4c119849bba943360ec1faecc9cbf0df7b952bc254b822f84d17a2cd",
+   "sha256_after": "16bee95b4c119849bba943360ec1faecc9cbf0df7b952bc254b822f84d17a2cd"
+  },
+  {
+   "file": "timelines/vitejs__vite.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "d4ba0368ba74be1a17764df9c66733ad641ef8425fa209a1ad68ca3a84c954d0",
+   "sha256_after": "d4ba0368ba74be1a17764df9c66733ad641ef8425fa209a1ad68ca3a84c954d0"
+  },
+  {
+   "file": "timelines/vuejs__core.jsonl",
+   "records": 200,
+   "records_changed": 0,
+   "fields_redacted": 0,
+   "emails_masked": 0,
+   "sha256_before": "108820ef07133d59b7f2494fa480057cfe05245c5314a1f88b6458be8844cce8",
+   "sha256_after": "108820ef07133d59b7f2494fa480057cfe05245c5314a1f88b6458be8844cce8"
+  }
+ ],
+ "total_fields_redacted": 0,
+ "total_emails_masked": 1
+}

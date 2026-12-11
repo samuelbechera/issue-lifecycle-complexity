@@ -1,0 +1,268 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+%Template version as of 6/27/2024
+% Source template: IEEE-conference-template-062824 (conference-latex-template.zip), used unchanged:
+% same class file, class options, packages, and heading/caption/citation conventions.
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+% Notation used in the text (no extra packages)
+\newcommand{\ev}[1]{\textsc{\MakeLowercase{#1}}}
+\newcommand{\pat}[1]{\textsc{create}$\rightarrow$#1$\rightarrow$\textsc{close}}
+\newcommand{\arr}{$\rightarrow$}
+
+\begin{document}
+
+\title{Issue Lifecycle Complexity in Open-Source GitHub Projects}
+
+\author{\IEEEauthorblockN{Samuel Bechera}
+\IEEEauthorblockA{\textit{Faculty of Electrical Engineering and Informatics} \\
+\textit{Technical University of Ko\v{s}ice}\\
+Ko\v{s}ice, Slovakia}
+}
+
+\maketitle
+
+\begin{abstract}
+Issue trackers record how a reported problem or request is triaged, discussed, and closed, but little is known about how varied these recorded lifecycles are, whether they depend on the kind of issue, and how they relate to the time an issue stays open. We study 5\,682 issues created in 2024 and sampled at random from 31 popular open-source GitHub repositories in six programming languages, together with their 79\,717 timeline events, and measure lifecycle complexity by the number of events and of distinct event types. The most common lifecycle, a single comment followed by closure, covers only 7.9 percent of closed issues, the five most common patterns cover 19 percent, and more than half of the closed issues (56 percent) follow a unique pattern; which short pattern ranks first depends on whether repeated events are merged. Issue types, derived from labels and title prefixes by two independently implemented classifiers (Cohen kappa 0.87), explain only a small part of the variation in complexity, and within repositories almost none; the only stable difference is that questions have about 15 percent fewer events than bugs. Complexity is moderately correlated with lifetime (Spearman 0.53), but in a survival analysis that counts events as they accumulate, more activity goes together with faster closure at every issue age (hazard ratio 2.07 per unit of log events), and events older than 30 days show no association. The static correlation therefore mostly reflects exposure time: an issue that stays open longer has more time to collect events.
+\end{abstract}
+
+\begin{IEEEkeywords}
+GitHub issues, issue lifecycle, issue tracking, mining software repositories, issue classification, survival analysis.
+\end{IEEEkeywords}
+
+% =====================================================================================
+\section{Introduction}
+
+Issue trackers are the place where users and maintainers of open-source projects report defects, request features, ask questions, and coordinate work. On GitHub, every issue carries a timeline: comments, labels, assignments, milestones, references from commits and pull requests, closures, and reopenings. Together, these events describe how the project handled the issue, and they are the main trace of maintenance work that is visible from outside the project. Their analysis has a long tradition in mining software repositories, for example in predicting how long an issue will stay open~\cite{kikas2016lifetime}.
+
+Most of this work treats an issue as a set of features, such as the number of comments, the reporter's experience, or the labels it received. Less attention has been paid to the \emph{order and shape} of the recorded events, that is, to the lifecycle as a sequence. Sequences answer questions that feature counts cannot: whether most issues follow a few routine paths, whether the path depends on what kind of issue it is, and whether issues with richer lifecycles take longer to close. They are also the natural input to process-mining approaches~\cite{poncin2011processmining}. We are not aware of a study that combines exact event sequences, issue types, and censored survival models with time-updated activity on one random, multi-repository sample of GitHub issues, and this paper provides one.
+
+This paper studies \emph{issue lifecycle complexity}: how many events, and how many different kinds of events, an issue accumulates between its creation and its closure. We pursue three research questions:
+\begin{itemize}
+\item \textbf{RQ1:} What are the most common lifecycle patterns of GitHub issues?
+\item \textbf{RQ2:} How does issue lifecycle complexity differ across different issue types?
+\item \textbf{RQ3:} Is issue lifecycle complexity associated with issue lifetime?
+\end{itemize}
+
+Answering these questions on GitHub data raises three methodological problems that we address explicitly. First, issues are clustered in repositories whose workflows differ greatly; any pooled result may simply reflect which repositories are in the sample. Second, issue types are not recorded consistently: GitHub's native issue types are rare, and labels differ from project to project, so types must be inferred, and labels are at the same time part of the lifecycle that is being measured. Third, lifetime is right-censored for issues that are still open, and an issue that stays open longer has more time to collect events, which makes a correlation between event count and lifetime hard to interpret.
+
+Our contributions are as follows. (1) A random sample of 5\,682 issues from a fixed 2024 cohort in 31 repositories across six languages, including open issues. (2) A reconstruction of lifecycle patterns with a sensitivity analysis of the event representation. (3) A comparison of complexity across issue types based on two independently implemented classifiers and their consensus, and an explicit estimate of how uncertain the classification is. (4) An analysis of the association between complexity and lifetime that accounts for censoring and for the time an issue has been exposed, separating recent from earlier activity and showing that the sign of the static correlation is a product of exposure. The data, scripts, and results are public (see Data Availability).
+
+% =====================================================================================
+\section{Related Work}\label{sec:related}
+
+\textit{Issue trackers on GitHub.} Bissyand\'e et al.~\cite{bissyande2013issues} examined about 20\,000 GitHub projects and found that only about 30\% of the projects had any issues in their tracker and that the number of issues correlates strongly with project popularity (watchers and forks). Kalliamvakou et al.~\cite{kalliamvakou2014promises} documented perils of mining GitHub that apply directly to issue data: many repositories are personal or inactive, and the recorded activity is only part of the actual work. We follow their advice by restricting the sample to active software projects and by treating the event trace as recorded activity, not as effort.
+
+\textit{Issue types and labels.} Cabot et al.~\cite{cabot2015labels} analysed more than three million GitHub projects and found that the label mechanism is scarcely used, that projects use labels in different ways, and that using labels favours the resolution of issues. Herzig et al.~\cite{herzig2013bug} manually inspected more than 7\,000 issue reports and found that 33.8\% of the bug reports did not refer to corrective maintenance. The type recorded in a tracker is therefore itself uncertain. Automatic classifiers predict the type label of an issue from its title and description; more recently, Colavito et al.~\cite{colavito2024labeling} showed that GPT-like language models can classify issue reports without the labelled data needed for fine-tuning. Unlike these approaches, we do not train a classifier and do not read issue bodies; we derive types only from explicit signals (maintainer labels, reporter title prefixes, and GitHub's native types) and measure how much our conclusions depend on the classification rules.
+
+\textit{Issue and bug lifetime.} Kikas et al.~\cite{kikas2016lifetime} showed that \emph{dynamic} features, which describe the activity on an issue up to the moment of prediction, complement static features in predicting issue lifetime in GitHub projects. In a recent study of 25\,173 issues and pull requests of nf-core pipelines, Alam and Roy~\cite{alam2026nfcore} reported that half of them are resolved within three days and that the presence of labels is associated with a higher likelihood of resolution. Such analyses relate the final state of an issue to its outcome; we show how strongly the answer changes when activity is measured as it accumulates. Our RQ3 is related but not predictive: we ask whether complexity and lifetime are associated and how this association depends on time. Like Kikas et al., we measure activity only up to each point in time, but we embed it in a survival model with censoring.
+
+\textit{Lifecycles as processes.} Poncin et al.~\cite{poncin2011processmining} proposed applying process mining to software repositories by combining and matching the events recorded in version control systems, bug trackers, and mail archives into event logs. We use a simpler representation, ordered event sequences, and study how often each sequence occurs instead of discovering a process model. Bots are used in a substantial share of popular open-source projects to automate repetitive tasks~\cite{wessel2018bots}, so part of the recorded activity does not come from people. We therefore report how bot events affect our measures.
+
+% =====================================================================================
+\section{Research Questions}
+
+\textbf{RQ1: What are the most common lifecycle patterns of GitHub issues?} We describe which event sequences occur most often between the creation and the closure of an issue, how much of the population they cover, how long the tail of rare patterns is, and how much the answer depends on the repository and on the representation of events. The question is descriptive; it establishes what a ``typical'' lifecycle is and whether one exists.
+
+\textbf{RQ2: How does issue lifecycle complexity differ across different issue types?} Bugs, feature requests, documentation issues, and questions plausibly require different handling. We test whether their lifecycles differ in the number of events and of distinct event types, and whether such differences persist within repositories, without label events, and under alternative classification rules.
+
+\textbf{RQ3: Is issue lifecycle complexity associated with issue lifetime?} We measure the association between complexity and the time from creation to closure, first as a correlation among closed issues and then in a survival model that includes open issues as censored observations and counts only the events that have occurred so far.
+
+In addition, we report a few supplementary descriptions (the first 24 and 48 hours, closure reasons, and differences between repositories and languages) only as context for these three questions.
+
+% =====================================================================================
+\section{Research Methodology}
+
+\subsection{Repository Selection}
+
+We selected repositories with eight eligibility criteria fixed before data collection: the repository is public, not archived, and not a fork; it uses GitHub Issues; its primary GitHub language is one of six target strata (C++, Go, Java, JavaScript/TypeScript, Python, Rust); it has at least 150 issues (excluding pull requests) created in 2024, of which at least 100 were closed at the time of the eligibility check; the issue timeline is accessible; it was pushed to after May 12, 2026; and it is a software project rather than a list, book, or mirror. Among eligible candidates we took four repositories per language in descending order of stars, with at most one repository per GitHub owner, because repositories of one organisation share maintainers, bots, and label conventions. This gives 24 repositories. Seven further popular repositories (six Python projects and React) were included by the author's decision as a fixed additional set; they were not selected with the criteria above, and four of them have fewer than 150 issues in the cohort, in which case all their cohort issues were taken. Table~\ref{tab:dataset} summarises the sample.
+
+\input{tables/tab_dataset}
+
+\subsection{Issue Sampling and Data Collection}
+
+For each repository, we enumerated all issues created between January 1 and December 31, 2024 (UTC) with the GitHub Search API in monthly slices (49\,268 issues in total) and drew a simple random sample of at most 200 issues with a fixed seed. Issues in all states were kept. Using a creation cohort instead of recently closed issues avoids over-representing short lifecycles. For each sampled issue we collected the issue record and its complete timeline with the GitHub REST API on November 12-13, 2026. All 5\,682 issues and timelines were retrieved. This first pass contained no \emph{cross-reference} events (another issue or pull request mentioning the issue): in a test with five issues, the API returned none of them for the fine-grained access token we had used, but all of them for a classic token and without authentication. We therefore downloaded all timelines again on November 26, 2026 with a classic token and kept only the cross-references created before the first collection of each issue (7\,245 events, 62\% from pull requests; 64 later ones were dropped); all other events come from the first pass. For the 120 issues of an unauthenticated check (Section~\ref{sec:rq1}), the second pass returned the same 252 cross-references, and all other event types matched the first pass. At collection time, 4\,827 issues were closed (3\,467 as completed, 1\,339 as not planned, 21 as duplicate) and 855 were open after 681 to 1\,047 days of follow-up (median 862 days); open issues are treated as right-censored and are never assigned a closing date.
+
+To minimise personal data, we stored no issue or comment bodies and no user logins; actors are represented by a keyed hash and an actor type (user or bot), and e-mail addresses found in titles were masked. Titles were used only for the title-prefix rules of RQ2. Bots produced 10.5\% of all timeline events.
+
+\subsection{Lifecycle Reconstruction}
+
+Each timeline event is mapped to a normalised type and assigned to one of three classes. \emph{Lifecycle} events are actions that change or discuss the issue itself: comments and comment deletions, labelling and unlabelling, assignment and unassignment, setting and removing a milestone, renaming, locking and unlocking, reopening, conversion to a discussion, marking and unmarking as duplicate, issue-type and issue-field changes, adding to a project board and project status changes, connections, pinning and unpinning, transfer, and parent/sub-issue links. \emph{Auxiliary} events are cross-references from other issues and pull requests, commit references, mentions, subscriptions and unsubscriptions, removals from a project board, conversions from a draft, and user blocking. The third class consists of the \emph{closure} events themselves. Of the 79\,717 events, 43\,524 are lifecycle events (including 194 reopenings), 30\,968 auxiliary events (7\,245 of them cross-references), and 5\,225 closure events; no event remained unclassified. Cross-references thus enter the patterns, but not the complexity metrics or the survival models.
+
+The lifecycle of a closed issue starts at its creation and ends at its \texttt{closed\_at} timestamp. Events before the creation time (2 events) are dropped. Closure events within $\pm5$\,s of \texttt{closed\_at} (for example, a bot closing an issue twice) are merged into one final \ev{CLOSE}; all other events after \texttt{closed\_at}, such as automatic locking, are not counted. Earlier closures that were followed by a reopening remain in the sequence as \ev{CLOSE} tokens. Events with identical timestamps keep the order returned by the API. The 65 issues that were converted to a GitHub discussion are kept; their lifecycle also ends at \texttt{closed\_at}, and the locking and conversion events that precede it (present before \texttt{closed\_at} in 63 of them) are lifecycle events. The pattern of an issue is the ordered sequence \ev{CREATE}\arr\dots\arr\ev{CLOSE} of all retained events (lifecycle, auxiliary, and earlier closures). Open issues have no final closure; their sequences run until data collection and are analysed separately.
+
+\subsection{Complexity Metrics}
+
+The two primary complexity metrics are the \emph{event count}, the number of lifecycle events in the lifecycle as defined above, and the number of \emph{distinct event types} among these lifecycle events. Reopenings are counted; \ev{CREATE}, the final \ev{CLOSE}, earlier closures, and auxiliary events are not. We also report the pattern length (the number of all tokens between \ev{CREATE} and the final \ev{CLOSE}, including auxiliary events and earlier closures), the comment count, and the reopen count, and two sensitivity variants of the event count: without label and unlabel events, and without events of bot accounts (actor type \emph{Bot} or a known bot account). RQ2 and the correlations of RQ3 use these per-issue metrics; the survival models of RQ3 count the same lifecycle events cumulatively up to each point in time. Among closed issues, the median event count is 4 (interquartile range 2-8, maximum 138) and the median number of distinct types is 2 (2-3). The primary lifetime is $T=\texttt{closed\_at}-\texttt{created\_at}$. Its distribution is extremely skewed: the median among closed issues is 51.5\,h, but the mean is 1\,804\,h. We therefore use rank-based statistics, logarithmic scales, and survival methods.
+
+\subsection{Issue-Type Classification}
+
+GitHub's native issue types are present for only 143 issues, concentrated in a few repositories, so types have to be inferred. \emph{Classifier~A} applies a fixed hierarchy: the native type if present, otherwise an explicit list of label rules (e.g., \texttt{bug}, \texttt{kind/bug}, \texttt{C-bug}, \texttt{type: feature}), otherwise a title prefix written by the reporter (e.g., \texttt{Bug:}, \texttt{[feat]}, \texttt{DOC:}). Generic prefixes are not used because, for example, \texttt{T-compiler} denotes a team. \emph{Classifier~B} was implemented independently and does not use native types: it splits label names and titles into tokens, scores evidence with separate lexicons (label 3, title prefix 2, title keywords 1), applies negation, and assigns a type only if the best score is at least 2 and exceeds the runner-up by at least 1. Issues without sufficient evidence are \emph{Unknown} in both classifiers; no type is forced.
+
+The categories are Bug, Feature, Enhancement, Documentation, Question, Other (e.g., tasks and chores), and Unknown. Because the boundary between Feature and Enhancement is the least reliable one (Section~\ref{sec:rq2}), our \textbf{primary classification} is the \emph{consensus} of A and B with Feature and Enhancement merged: an issue receives a type only if both classifiers assign the same category, and is Unknown otherwise. Classifier~A alone, classifier~B alone, and the fine-grained categories serve as sensitivity analyses. We did not label issues manually, and we report no precision, recall, or F1, because no independent ground truth exists. Agreement between the two classifiers is measured with Cohen's $\kappa$, and the 143 issues with native types serve as a small reference set, not as ground truth.
+
+\subsection{Statistical Analysis}
+
+\textit{RQ1.} We report pattern frequencies with 95\% confidence intervals from a repository-cluster bootstrap (2\,000 resamples), coverage of the top-$k$ patterns, and the share of issues with a unique pattern. Differences between repositories are tested with a $\chi^2$ test of repository $\times$ (top five patterns + other) with a permutation $p$-value and Cram\'er's $V$. The sensitivity analysis varies the representation: ending the lifecycle at the last closure event instead of \texttt{closed\_at}; removing mentions and subscriptions; removing all auxiliary events; collapsing runs of the same event into one token; ordering tied timestamps alphabetically or at random (200 permutations); and leaving out the cross-references of the second collection pass.
+
+\textit{RQ2.} For types with at least 20 closed issues (Unknown excluded), we use the Kruskal-Wallis test with the effect size $\eta^2_H=(H-k+1)/(n-k)$, where $k$ is the number of groups, and Holm correction over the four complexity metrics tested within each classification. To separate type effects from repository effects, we use a stratified mean-score permutation test (2\,000 permutations within repositories) and report the partial $\eta^2$ of ranks within repositories. We also fit a Poisson generalised estimating equation (GEE)~\cite{liang1986gee} for the event count with an exchangeable working correlation within repositories, robust standard errors, Bug as reference, and $\log(1+T)$ as a covariate, and report rate ratios (RR).
+
+\textit{RQ3.} Among closed issues, we compute Spearman's $\rho$ with Fisher and repository-bootstrap confidence intervals, the pooled within-repository $\rho$, a DerSimonian-Laird random-effects meta-analysis of per-repository coefficients on the Fisher-$z$ scale with the heterogeneity measure $I^2$ and a prediction interval, and a linear mixed model of $\log T$ on $\log(1+\text{events})$ with a random intercept per repository (lifetimes below one minute set to one minute). We compare the lifetimes of the five most frequent patterns with all others (Kruskal-Wallis, Dunn tests, stratified test). Because a correlation among closed issues ignores open issues and the time an issue has to accumulate events, the main analysis of RQ3 is a survival analysis of all 5\,682 issues. We estimate the time to closure with the Kaplan-Meier estimator~\cite{kaplan1958nonparametric}. To relate it to complexity, we fit a Cox model~\cite{cox1972regression} stratified by repository, in which the covariate is $x(t)=\log(1+\text{lifecycle events up to } t)$, a time-varying quantity that uses no information from the future. Time $t$ is measured in hours since creation, and open issues are censored at the time their timeline was collected. Confidence intervals come from a repository-cluster bootstrap (300 resamples for the primary model, 200 for the other Cox models). We check the proportional-hazards assumption in two ways. First, we add an interaction of $x(t)$ with $\log t$, which yields a time-dependent hazard ratio
+\begin{equation}
+\mathrm{HR}(t)=\exp\left(\beta_0+\beta_1\log t\right),\label{eq:hrt}
+\end{equation}
+where, in every risk set, $\log t$ is evaluated at the event time for all issues at risk. Evaluating it at the end of each issue's own interval instead would use information from the future and bias $\beta_1$ downwards; we verified our estimator on simulated data with known coefficients. Second, without assuming a functional form, we fit separate models in six windows of issue age. To check whether the association is produced by the activity that immediately accompanies a closure (e.g., a final comment), we refit all models counting events only after a lag of 1\,h and 24\,h. Finally, to separate current from accumulated activity, we replace $x(t)$ by two covariates, the log number of events in the last 30 (or 7) days and the log number of earlier events, and we fit landmark models that relate the activity accumulated by a fixed age to the closure rate afterwards.
+
+All analyses are observational; $p$-values are corrected with the Holm method within families of tests. With several thousand issues, nearly every test is significant, so we interpret effect sizes and their stability, not $p$-values alone. The analysis was run with Python 3.13 (pandas, SciPy, statsmodels, lifelines) and fixed random seeds; it is deterministic.
+
+% =====================================================================================
+\section{Results}
+
+\subsection{RQ1: Most Common Lifecycle Patterns}\label{sec:rq1}
+
+The 4\,827 closed issues follow 2\,907 distinct patterns. Table~\ref{tab:rq1top} shows the most frequent ones. The most common pattern is \pat{\ev{COMMENT}}, a single comment followed by closure, with 382 issues (7.9\%; 95\% CI 4.3-12.1\%) in 22 repositories. It is followed by two patterns in which an issue is labelled and receives one comment, \pat{\ev{LABEL}\arr\ev{LABEL}\arr\ev{COMMENT}} (4.1\%) and \pat{\ev{LABEL}\arr\ev{COMMENT}} (3.6\%), by two comments (2.1\%), and by issues closed without any recorded event (\textsc{create}$\rightarrow$\textsc{close}; 1.7\%). Nine of the ten most frequent patterns are short and consist only of comments and labels (or no event); the tenth is \pat{\ev{LABEL}\arr\ev{MILESTONE}}.
+
+\input{tables/tab_rq1_top}
+
+
+\textit{Coverage and long tail.} Frequent patterns cover only a minority of issues: the top five cover 19.4\%, the top ten 24.1\%, and the top twenty 28.5\% of closed issues. Of the 2\,907 patterns, 2\,679 (92\%) occur exactly once, and they account for 55.5\% of all closed issues; only 72 patterns occur five times or more. Fig.~\ref{fig:rq1cov} shows the resulting coverage curve: the 228 patterns that occur more than once cover 44.5\% of the closed issues, and the rest consists of single-issue patterns. Lifecycles with reopening (133 issues, 2.8\%) are all unique, whereas conversions to a GitHub discussion (63 issues, 1.3\%) follow a stable path, mostly \ev{LOCK}\arr\ev{CONVERT\_TO\_DISCUSSION}\arr\ev{CLOSE}. Among the 855 open issues, 82\% have an incomplete sequence that no other open issue shares.
+
+\begin{figure}[!t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig_rq1_coverage.pdf}}
+\caption{Share of the 4\,827 closed issues covered by the $k$ most frequent lifecycle patterns, for the primary representation and with repeated events collapsed. Dots mark the last pattern that occurs more than once; to the right of them, every pattern covers a single issue.}
+\label{fig:rq1cov}
+\end{figure}
+
+\textit{Repositories.} Pattern frequencies differ substantially between repositories ($\chi^2(150)=2\,339$, permutation $p=0.0005$, Cram\'er's $V=0.31$). The share of issues with a unique pattern ranges from 34\% (fmt) to 94-96\% (rust, elasticsearch), and the most frequent pattern within a repository varies: a single comment in fmt (37\%) and flask (34\%), two labels and a comment in syncthing (36\%), a label and a milestone in spring-boot (15\%), and locking followed by conversion to a discussion in httpx (19\%). Repositories with extensive label-based triage have almost no repeated patterns. Pattern frequencies therefore reflect the workflow of a repository at least as much as the nature of an issue.
+
+\input{tables/tab_rq1_sens}
+
+\textit{Sensitivity to the representation.} Table~\ref{tab:rq1sens} shows that the ranking of the frequent patterns is stable with respect to the end rule, auxiliary events, and the order of tied events: \pat{\ev{COMMENT}} is the most frequent pattern in all of these variants and in all 200 random orderings of tied timestamps. The ranking does, however, change when \emph{repeated events are collapsed}. Then \pat{\ev{LABEL}\arr\ev{COMMENT}} becomes the most frequent pattern (12.6\% of issues), and \pat{\ev{COMMENT}} falls to second place (11.6\%). The reason is that collapsing merges different multiplicities into one class: lifecycles with one or several labels followed by one or several comments become a single pattern, and this family is larger than the family of lifecycles with comments only. The two variants answer slightly different questions. Counting exact sequences, the most common single lifecycle is one comment and closure; counting the \emph{kinds} of steps, the most common lifecycle is triage by labels followed by discussion. Collapsing also shrinks the long tail (unique share 43.0\%, top-five coverage 28.4\%), but even in the most compressed representation a third of the issues remain unique. Across all representations, 34-57\% of the closed issues have a unique pattern, so the long tail is present in every variant.
+
+\textit{Cross-references.} 2\,003 closed issues (41.5\%) were referenced from another issue or pull request before closure (3\,705 references). Without these events (last row of Table~\ref{tab:rq1sens}), the top five patterns are the same and in the same order, but the tail is shorter (2\,657 patterns, 50.0\% unique). The earlier unauthenticated check had predicted this: 39 of 80 random closed issues (49\%; 95\% CI 38-60\%), but only 2 of the 40 issues with a top-five pattern (5\%; 1-17\%), had a cross-reference before closure.
+
+\textit{Answer to RQ1.} The most common lifecycle patterns are short sequences of comments and labels before closure, led by \pat{\ev{COMMENT}} (7.9\%) and two label-then-comment patterns. They are common only in relative terms: the five most frequent patterns cover about one fifth of closed issues and more than half of the issues have a pattern that occurs only once. Which short pattern ranks first depends on whether repeated events are merged, and pattern frequencies differ strongly between repositories.
+
+\subsection{RQ2: Complexity Across Issue Types}\label{sec:rq2}
+
+\textit{Classification and its reliability.} Classifiers A and B agree on 90.6\% of all 5\,682 issues, including Unknown ($\kappa=0.87$; repository-bootstrap 95\% CI 0.81-0.91), and on 97.3\% of the 3\,101 issues that both classify ($\kappa=0.96$). Because both read the same labels, this agreement shows how much the result depends on the classification rules. It says nothing about accuracy, and errors shared by both (for example, a wrong label set by a maintainer) cannot be detected. A partly independent check compares the type from the maintainer's label with the type from the reporter's title prefix: for the 655 issues with both signals they agree in 93.1\% ($\kappa=0.88$). The positive agreement between A and B is highest for Bug (0.96), Documentation (0.92), and Question (0.89) and lowest for Feature (0.72), mainly because issues labelled as \emph{proposals} are Unknown in A and Feature in B, and because projects use Feature and Enhancement for overlapping concepts. On the 143 issues with a native GitHub type, classifier A (with the native step removed) assigns a type to 72 issues; its exact agreement is 66.7\%, and it is 100\% once Feature and Enhancement are merged; all exact disagreements come from one repository in which the native type \emph{Feature} coexists with the label \emph{enhancement}. Classifier B reaches 64.4\% and 92.0\%, respectively. This reference set covers only eight repositories and no documentation or question issues, so it cannot establish the accuracy of the classification.
+
+Under the primary consensus classification, 2\,542 of the 4\,827 closed issues (52.7\%) receive a type and 2\,285 (47.3\%) remain Unknown. Types are missing \emph{non-randomly}: coverage by classifier A ranges from 3\% to 97\% of a repository's issues, depending on whether the project uses type labels at all. The results below therefore apply to issues with an explicit type signal, not to all issues.
+
+\textit{Labels as source and as event.} A type that is derived from a label is also an event that is counted in the complexity metric. Typed issues have a median of 5 events, Unknown issues 3; without label events both have a median of 2. For this reason we always report the complexity without label events alongside the primary metric.
+
+\input{tables/tab_rq2_types}
+
+\begin{figure}[!t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig_rq2_types.pdf}}
+\caption{Lifecycle events of closed issues by type (primary consensus classification; $n$ in parentheses). Boxes show quartiles, whiskers the 10th and 90th percentiles.}
+\label{fig:rq2types}
+\end{figure}
+
+\textit{Differences between types.} Table~\ref{tab:rq2types} and Fig.~\ref{fig:rq2types} show that Bug, Feature/Enhancement, Documentation, and Other have very similar distributions (median 5 events), whereas questions have fewer (median 3, IQR 1-4) and typically no label event. The differences are statistically significant but small: Kruskal-Wallis $H(4)=148.4$, Holm $p<10^{-29}$, $\eta^2_H=0.057$ for the event count and $\eta^2_H=0.087$ for distinct event types. Within repositories, type explains even less: the partial $\eta^2$ is 0.010 for the event count and 0.018 for distinct types, although the stratified test remains significant (Holm $p=0.002$). Without label events, $\eta^2_H$ drops to 0.013 and the stratified test is not significant (Holm $p=0.066$). Most of the pooled difference therefore stems from which repositories contribute which types (e.g., 34\% of questions come from a single repository) and from labelling itself.
+
+\input{tables/tab_rq2_robust}
+
+\textit{Robustness across classifications.} Table~\ref{tab:rq2robust} repeats the analysis for six classifications. The overall effect of type is practically the same in all of them ($\eta^2_H$ of 0.055-0.068 for the event count across all nine classification variants we computed, 0.011-0.016 without label events, partial $\eta^2\approx0.01$). The GEE confirms that \emph{Question} issues have fewer events than Bug issues in every classification: the rate ratio is 0.81-0.86 for the event count and 0.84-0.88 without label events, and its confidence interval excludes 1 in all cases except one (classifier B with fine types without label events: 0.88, 0.77-1.00). In the primary classification, RR is 0.85 (0.75-0.95), i.e., about 15\% fewer events.
+
+The comparison of Feature (or Feature/Enhancement) with Bug is not robust. In the primary classification the rate ratio is 0.83 (0.71-0.97), but under classifier B it is 0.90 (0.76-1.06) with labels and 0.96 (0.79-1.16) without, so the apparent difference depends on how proposals and enhancements are classified. We therefore do not interpret it as a finding. Documentation and Other do not differ from Bug in any classification.
+
+\textit{Answer to RQ2.} Among issues with an explicit type signal, lifecycle complexity differs only slightly across issue types. The overall effect is small, nearly vanishes within repositories and without label events, and does not depend on the classification rules. The one stable difference is that questions accumulate about 12-19\% fewer lifecycle events than bugs. We find no evidence for a large or classification-independent difference between bugs, feature requests, and documentation issues. Because no manual ground truth is available, the accuracy of the types is unknown, and nearly half of the closed issues could not be typed.
+
+\subsection{RQ3: Complexity and Lifetime}\label{sec:rq3}
+
+\textit{Correlation among closed issues.} Complexity is positively associated with lifetime (Table~\ref{tab:rq3corr}, Fig.~\ref{fig:rq3life}). The Spearman correlation is $\rho=0.53$ for the event count (repository-bootstrap CI 0.47-0.58) and $\rho=0.38$ for distinct event types. The Pearson correlation on raw lifetimes is much weaker ($r=0.29$) because of the skewed distribution and approaches the Spearman value after log transformation ($r=0.52$). The association changes little when we remove label events ($\rho=0.48$), bot events ($\rho=0.49$), and discussion conversions ($\rho=0.53$), to the alternative end rule ($\rho=0.53$), and to leaving out any single repository (0.52-0.55). The median lifetime grows from a few hours for issues with up to three events to hundreds of hours for issues with ten events (Fig.~\ref{fig:rq3life}).
+
+\input{tables/tab_rq3_corr}
+
+\begin{figure}[!t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig_rq3_lifetime_by_events.pdf}}
+\caption{Lifetime of closed issues by the number of lifecycle events before closure (median and interquartile range; event counts with at least 20 issues, 20 or more pooled).}
+\label{fig:rq3life}
+\end{figure}
+
+\textit{Repositories.} Within repositories the pooled correlation is 0.49 for the event count (stratified permutation $p\leq0.0001$), and the random-effects estimate across 30 repositories is 0.51 (0.43-0.57). The heterogeneity is large ($I^2=0.90$): the 95\% prediction interval for a new repository is 0.07-0.78, and per-repository coefficients range from 0.06 (requests, not significant) to 0.78 (react) (Fig.~\ref{fig:rq3forest}). The association is positive in every repository, significant after Holm correction in 27 of 30, and its strength is a property of the project. The mixed model gives a slope of 2.62 (2.50-2.75) for $\log T$ on $\log(1+\text{events})$; since this model conditions on closure, we use it only as a description.
+
+\begin{figure}[!t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig_rq3_forest.pdf}}
+\caption{Spearman correlation between event count and lifetime per repository (closed issues; one repository with nine issues omitted), with the random-effects estimate and its 95\% prediction interval.}
+\label{fig:rq3forest}
+\end{figure}
+
+\textit{Frequent patterns.} Issues that follow one of the five most frequent patterns close within hours (median 1.4-4.5\,h), whereas all other closed issues have a median lifetime of 119.0\,h. This is a medium effect ($\eta^2_H=0.174$) that persists within repositories (partial $\eta^2=0.159$); the five frequent patterns do not differ from one another (Dunn tests with Holm correction, $p\geq0.05$).
+
+\textit{Survival analysis.} With open issues included, the Kaplan-Meier median time to closure of all issues is 127.4\,h (5.3 days), 2.5 times the median of closed issues alone; 64.4\% of issues are still open after 24\,h, 37.0\% after 30 days, and 21.5\% after one year (Fig.~\ref{fig:rq3surv}, left). A correlation computed on closed issues alone thus describes a selected, faster subset.
+
+\input{tables/tab_rq3_cox}
+
+\begin{figure}[!t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig_rq3_survival.pdf}}
+\caption{Left: Kaplan-Meier estimate of the share of issues still open (all 5\,682 issues, open issues censored; dotted line: median). Right: hazard ratio of closure per unit of $\log(1+\text{events so far})$ in windows of issue age (stratified Cox models, 95\% repository-bootstrap CIs), without lag and with events counted after a lag of 1\,h and 24\,h.}
+\label{fig:rq3surv}
+\end{figure}
+
+\textit{Time-varying Cox model.} Table~\ref{tab:rq3cox} reports the Cox models in which complexity is the number of events \emph{accumulated so far}. Averaged over time, issues with more activity at a given age close \emph{faster}: HR $=2.07$ (1.91-2.29) per unit of $\log(1+\text{events})$ in the stratified model, consistent with an independent implementation (lifelines, HR $=2.08$) and with the unstratified model (1.67). Part of this effect is activity immediately preceding closure, such as a final comment: with a 1\,h lag the HR is 1.40 (1.28-1.52), and with a 24\,h lag 1.33 (1.21-1.44). When the model is fitted separately per repository, the HR is above 1 in all 30 repositories (1.57-5.32).
+
+\textit{Dependence on issue age.} The proportional-hazards assumption is violated, but the direction of the association does not change (Table~\ref{tab:rq3cox}b; Fig.~\ref{fig:rq3surv}, right). Without a lag, the interaction with $\log t$ is negative ($\beta_1=-0.08$, 95\% CI $-0.12$ to $-0.04$): the hazard ratio falls from 4.48 in the first hour to 2.23 in the rest of the first day, stays between 1.77 and 1.92 until one year, and is 1.44 (1.18-1.77) afterwards. Much of the high early value is activity that accompanies the closure itself: with a 1\,h lag, the hazard ratio is 1.16 (0.96-1.34) on the first day and 1.29-1.58 later, with a 24\,h lag it is 1.18-1.47, and the interaction is slightly positive in both lagged models ($\beta_1=0.03$). In every window of every model, the estimate is above 1.
+
+\textit{Recent and earlier activity.} Table~\ref{tab:rq3cox}c shows where the association comes from. When events of the last 30 days and earlier events enter the model separately, recent events are associated with faster closure (HR 2.70 without a lag, 1.70 with a 24\,h lag), whereas earlier events are not (HR 0.98 and 1.05; all CIs include 1). With a 7-day window, recent events again dominate (2.90 without a lag), and earlier events, which then include those 7 to 30 days old, have a small association (1.20, 1.07-1.32). Consistently, the activity accumulated by a landmark age says little about the closure rate afterwards: for issues still open after 24\,h, 7 days, 30 days, and one year, the hazard ratios are 1.10, 1.10, 1.05, and 1.05, and all CIs include 1. Closure therefore goes together with current activity on the issue, and the amount of earlier activity adds little.
+
+\textit{Answer to RQ3.} Yes, but the sign of the association depends on how it is measured. Among closed issues, more complex lifecycles go together with longer lifetimes ($\rho=0.53$), consistently within repositories but with strong heterogeneity between them. When open issues are included as censored and activity is counted only up to each point in time, more activity goes together with \emph{faster} closure at every issue age, an association that is carried by recent activity. The static correlation therefore largely reflects \emph{exposure}: an issue that stays open longer has more time to accumulate events. All results are observational and do not support causal claims.
+
+% =====================================================================================
+\section{Discussion}
+
+\textit{Lifecycles are short but rarely routine.} The most common lifecycles consist of one or two comments and a few labels, and a typical closed issue has four lifecycle events. Yet no small set of patterns describes the population: more than half of the closed issues have a unique sequence, even though most of them are short. For process-oriented analyses~\cite{poncin2011processmining}, this means that exact-sequence models will be dominated by the tail, and that coarser representations (collapsed repeats, event families) are needed to find structure. These choices affect the results: in our data, collapsing repeated events changes which pattern ranks first.
+
+\textit{The repository matters more than the type.} Across all three questions, the repository was a major source of variation: the most frequent pattern, the share of unique patterns, whether types can be inferred at all, the correlation between complexity and lifetime (0.06-0.78), and the median time to closure all differed strongly between repositories. In contrast, the issue type explained about 1-2\% of the rank variance in complexity within repositories. Earlier studies also found that projects use labels in very different ways~\cite{cabot2015labels}. Our results suggest that issue-level studies pooled across repositories should always model the repository, as a stratum, a cluster, or a random effect. In our data, the pooled effect of type on the event count ($\eta^2_H=0.057$) is several times larger than its effect within repositories (partial $\eta^2=0.010$).
+
+\textit{What the type difference means.} Questions have fewer events than bugs in every classification, which is plausible: a question is often answered once and closed, without triage. That other types hardly differ is less intuitive. One reason is that our metrics count recorded actions, not the work behind them; a bug fix may happen in a pull request whose discussion is not part of the issue timeline. Another is the uncertainty of the types themselves~\cite{herzig2013bug}: if a sizeable share of labels does not match the content, real differences are diluted.
+
+\textit{Complexity and lifetime.} The positive correlation between event count and lifetime invites the interpretation that complex issues take longer. The survival analysis does not support this in general. Among issues of the same age, those with more activity are closed sooner, at any age, and the association is carried by recent events; events from more than a month ago are not informative. This is consistent with issues being closed while somebody works on them and with inactive issues staying open, whatever their history. These readings are interpretations of observational data. A static correlation computed on closed issues conflates exposure with complexity; lifetime models should measure activity only up to the time of prediction, as Kikas et al.~\cite{kikas2016lifetime} did.
+
+\textit{Supplementary observations.} Three further descriptions put the results into context. First, 36.0\% of issues are closed within 24\,h and 42.1\% within 48\,h; the median time to the first comment by someone other than the author is 19.8\,h. For issues still open at 24\,h, the amount of early activity has almost no predictive value for the remaining lifetime (landmark Cox HR 1.09, concordance 0.52), except for early bot activity (HR 1.37, 1.17-1.61), which is consistent with bots automating maintenance tasks~\cite{wessel2018bots}. This agrees with the landmark models of RQ3: accumulated activity says little about the closure rate afterwards. Second, issues closed as \emph{not planned} close faster than completed ones (median 14.3\,h vs.\ 71.2\,h) with marginally fewer events ($\eta^2_H\leq0.015$), but the share of not-planned closures ranges from 0\% to 62\% across repositories, so it mainly describes the habits of the maintainers. Third, languages did not differ at the repository level (Kruskal-Wallis over 24 repositories: $p=0.62$ for median lifetime and $p=0.77$ for median event count); issue-level tests that ignore clustering would suggest otherwise, but four repositories per language do not allow conclusions about language ecosystems.
+
+\textit{Implications.} For researchers, our results argue for (i) repository-aware analyses, (ii) reporting the event representation and its sensitivity, (iii) treating inferred issue types as uncertain and labels as both a classifier input and a measured event, and (iv) survival models with time-varying covariates instead of correlations on closed issues. For maintainers and tool builders, the pattern profiles of a repository describe its triage practice, and the role of recent activity suggests that the time since the last activity may be a better triage signal for open issues than their total number of comments: a long history alone was not associated with closure.
+
+% =====================================================================================
+\section{Threats to Validity}
+
+\subsection{Construct Validity}
+Our complexity metrics count recorded GitHub events; they do not measure effort, difficulty, or work done outside the issue (in pull requests, chats, or meetings). Labels are both a source of the type and a counted event, which inflates type differences; we report all type results also without label events. The pattern distribution depends on the representation of auxiliary and repeated events, which we varied systematically. Cross-references come from a second pass two weeks after the first; references whose source was deleted or made private in between are lost, but the agreement with an unauthenticated check of 120 issues suggests that such losses are rare. They affect only the patterns and the pattern length, and RQ1 reports results with and without them. Bots produce 10.5\% of events; results without bot events are similar. Activity that accompanies a closure can inflate the association with closure; we refitted the models with 1\,h and 24\,h lags. Issue types are inferred automatically and not validated against a manual ground truth; their accuracy is unknown, the Feature/Enhancement boundary is unreliable, and labels and native types reflect the state at collection time, not their history. Closure reasons reflect maintainer practice.
+
+\subsection{Internal Validity}
+The repository is a strong confounder of patterns, types, and lifetime. We addressed it with stratified tests, repository-cluster bootstraps, GEE, mixed models, a meta-analysis, and stratified Cox models, but unmeasured issue characteristics (e.g., the difficulty of the underlying problem) may still confound the type and lifetime results. The correlation between total event count and lifetime is affected by exposure time, which we addressed with time-varying covariates and landmark analyses; the hazard ratio varies with time, so the time-averaged HR must not be read as a constant effect. Missing types are not random, so RQ2 compares only issues with an explicit type signal.
+
+\subsection{External Validity}
+The sample consists of popular, active open-source repositories with at least moderate issue activity, four per language for six languages plus a fixed additional set; it is neither a random sample of GitHub nor of any language ecosystem. All issues were created in 2024 and observed in late 2026; workflows, bots, and GitHub features (such as native issue types) change over time. Two pairs of repositories share an owner, which slightly weakens independence at the repository level. The results may not transfer to small projects, industrial trackers, or other platforms.
+
+\subsection{Conclusion Validity}
+With several thousand issues, even trivial differences are significant; we therefore base conclusions on effect sizes and their stability across specifications. Many tests were run; Holm corrections were applied within families of tests but not across research questions. Cluster bootstraps with 30-31 repositories are adequate but approximate, and the bootstrap of the Cox models used 200-300 resamples. The agreement between the two classifiers is an upper bound for truly independent methods because both read the same labels. Some analyses were added after earlier results had been inspected, namely the lagged Cox models, the second classifier, and the separation of recent and earlier activity, which is exploratory; the choice of the consensus as the primary RQ2 classification was made after the agreement analysis, and we therefore report all classification variants.
+
+% =====================================================================================
+\section{Conclusion}
+
+We analysed the lifecycles of 5\,682 issues created in 2024 in 31 open-source GitHub repositories. Lifecycles are short but diverse: the most common pattern, a single comment followed by closure, covers 7.9\% of closed issues, and more than half of the issues follow a unique sequence. Which short pattern ranks first depends on whether repeated events are merged. Issue types explain little of the variation in complexity once the repository and label events are taken into account; only questions are consistently simpler than bugs. Complexity and lifetime are correlated, but this correlation mostly reflects exposure: among issues of the same age, more activity goes with faster closure, and this association comes from recent activity, while the accumulated history adds little.
+
+Future work should validate inferred issue types manually, link issue timelines to pull requests to capture the work behind an issue, and model lifecycles at the level of event families to find structure in the long tail.
+
+\section*{Data Availability}
+All collection and analysis scripts, the raw and processed data, the results, the tests, and the \LaTeX{} source of this article are available in the directory \texttt{extension\_v2} (instructions in \texttt{README.md}) of a public repository,
+\url{https://github.com/samuelbechera/issue-lifecycle-complexity}, and of the course GitLab repository with the full history of changes,
+\url{https://git.kpi.fei.tuke.sk/kpi-zp/2026/bp.samuel.bechera/workspace/ess-article-samuel-bechera}. One command reproduces all results from the stored data without network access. The data contain issue titles but no issue or comment texts and no user logins.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,10 @@
+numeric tokens in article body: 415; distinct: 236
+tokens not covered by a verification row and not in the list of design constants:
+  0001: 
+  01: 
+  05: 
+  015: 
+  90: fication and its reliability.} Classifiers A and B agree on 90.6\% of all 5682 issues, including Unk | n parentheses). Boxes show quartiles, whiskers the 10th and 90th percentiles.}   \end{figure}  \text
+  7000: ion of issues. Herzig et al.~  manually inspected more than 7000 issue reports and found that 33.8\%
+  20000: ue trackers on GitHub.} Bissyand\'e et al.~  examined about 20000 GitHub projects and found that onl
+  25173: ing issue lifetime in GitHub projects. In a recent study of 25173 issues and pull requests of nf-cor

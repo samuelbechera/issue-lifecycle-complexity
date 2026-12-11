@@ -1,0 +1,51 @@
+{
+ "population": "closed issues",
+ "profile": {
+  "issues": 4827,
+  "distinct_patterns": 2907,
+  "patterns_once": 2679,
+  "issues_with_unique_pattern_share": 0.5550031075201989,
+  "top1": 0.07913818106484359,
+  "top2": 0.12057178371659416,
+  "top5": 0.19390926041019266,
+  "top10": 0.24052206339341206,
+  "top20": 0.28547752227056145,
+  "patterns_with_ge5": 72,
+  "mean_tokens": 11.681375595608039
+ },
+ "repository_test": {
+  "chi2": 2339.299252239865,
+  "df": 150,
+  "p_asymptotic": 0.0,
+  "p_permutation": 0.0004997501249375312,
+  "permutations": 2000,
+  "cramers_v": 0.31132875822969486,
+  "table": "repository x (top-5 patterns + Other), closed issues"
+ },
+ "open_issues": {
+  "issues": 855,
+  "distinct_patterns": 740,
+  "patterns_once": 702,
+  "issues_with_unique_pattern_share": 0.8210526315789474,
+  "top1": 0.01871345029239766,
+  "top2": 0.03391812865497076,
+  "top5": 0.06900584795321638,
+  "top10": 0.10526315789473684,
+  "top20": 0.1368421052631579,
+  "patterns_with_ge5": 10,
+  "mean_tokens": 19.36842105263158,
+  "note": "sequences end with OPEN (censored), not comparable to closed patterns"
+ },
+ "tie_permutations": {
+  "top1_same": 200,
+  "top2_same_order": 200,
+  "distinct_patterns_range": [
+   2953,
+   2976
+  ],
+  "top5_coverage_range": [
+   0.19390926041019266,
+   0.19411642842345142
+  ]
+ }
+}

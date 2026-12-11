@@ -1,0 +1,22 @@
+{
+ "drawn_at": "2026-11-12T22:26:55.945696Z",
+ "frame_numbers_sha256": "a28a0495a8a18eb55e3feabdaaa1a7a288d84cb94f0eb077dc1b8955aa6a00a3",
+ "frame_sha256": "32ff4470b16fd80c0185e629228deebdd1055fee88d88c51dfa7ac5ea209c215",
+ "frame_size": 9,
+ "full_name": "pytest-dev/pluggy",
+ "method": "random.Random(seed_string).sample(sorted(frame_numbers), k)",
+ "numbers": [
+  468,
+  480,
+  485,
+  488,
+  492,
+  514,
+  522,
+  544,
+  554
+ ],
+ "repository_id": 34739117,
+ "sample_size": 9,
+ "seed_string": "20261112:34739117"
+}

@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\caption{Dataset: issues created in 2024, sampled per repository}
+\label{tab:dataset}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|l|r|r|r|r|r|r|r|}
+\hline
+\textbf{Stratum} & \textbf{Rep.} & \textbf{Issues} & \textbf{Closed} & \textbf{Open} & \textbf{Events} & \textbf{Med.\,C} & \textbf{Med.\,KM} \\
+\hline
+C++ & 4 & 800 & 690 & 110 & 9\,026 & 47.2 & 100.0 \\
+Go & 4 & 800 & 722 & 78 & 12\,788 & 20.3 & 29.5 \\
+Java & 4 & 800 & 704 & 96 & 15\,685 & 90.8 & 163.6 \\
+JS/TS & 4 & 800 & 688 & 112 & 8\,981 & 54.6 & 103.3 \\
+Python & 4 & 794 & 641 & 153 & 9\,098 & 107.1 & 527.6 \\
+Rust & 4 & 800 & 608 & 192 & 12\,840 & 58.2 & 321.3 \\
+Additional$^{\mathrm{a}}$ & 7 & 888 & 774 & 114 & 11\,299 & 41.2 & 89.7 \\
+\hline
+\textbf{Total} & 31 & 5\,682 & 4\,827 & 855 & 79\,717 & 51.5 & 127.4 \\
+\hline
+\multicolumn{8}{p{0.92\columnwidth}}{\scriptsize $^{\mathrm{a}}$Six Python repositories and React, included by the author's decision, not by the eligibility criteria. JS/TS: JavaScript/TypeScript. Events: all timeline events. Med.\,C: median lifetime (hours) of closed issues only. Med.\,KM: Kaplan-Meier median time to closure (hours) with open issues right-censored.}
+\end{tabular}
+\end{table}

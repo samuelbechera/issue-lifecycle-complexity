@@ -1,0 +1,3 @@
+# local analysis environment (not part of the research outputs)
+.venv-analysis/
+__pycache__/

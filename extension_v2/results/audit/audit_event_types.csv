@@ -1,0 +1,38 @@
+event,norm,events,class_v2,class_v1
+commented,COMMENT,21653,lifecycle,lifecycle
+labeled,LABEL,12777,lifecycle,lifecycle
+subscribed,SUBSCRIBE,11314,auxiliary,auxiliary
+cross-referenced,CROSS_REFERENCE,7245,auxiliary,auxiliary
+referenced,REFERENCE,6241,auxiliary,auxiliary
+closed,CLOSE,5225,close/reopen,close
+mentioned,MENTION,5091,auxiliary,auxiliary
+unlabeled,UNLABEL,2525,lifecycle,lifecycle
+milestoned,MILESTONE,1454,lifecycle,lifecycle
+locked,LOCK,1424,lifecycle,lifecycle
+unsubscribed,UNSUBSCRIBE,1050,auxiliary,auxiliary
+assigned,ASSIGN,953,lifecycle,lifecycle
+renamed,RENAME,937,lifecycle,lifecycle
+demilestoned,MILESTONE_REMOVE,552,lifecycle,lifecycle
+project_v2_item_status_changed,PROJECT_STATUS_CHANGED,275,lifecycle,unclassified (not counted)
+reopened,REOPEN,194,lifecycle,lifecycle
+added_to_project_v2,ADDED_TO_PROJECT,187,lifecycle,unclassified (not counted)
+unassigned,UNASSIGN,138,lifecycle,lifecycle
+issue_type_added,ISSUE_TYPE_ADDED,126,lifecycle,lifecycle
+marked_as_duplicate,MARK_DUPLICATE,124,lifecycle,lifecycle
+converted_to_discussion,CONVERT_TO_DISCUSSION,65,lifecycle,lifecycle
+comment_deleted,COMMENT_DELETE,36,lifecycle,lifecycle
+connected,CONNECTED,35,lifecycle,lifecycle
+transferred,TRANSFER,26,lifecycle,lifecycle
+removed_from_project_v2,OTHER,24,auxiliary,unclassified (not counted)
+pinned,PIN,13,lifecycle,lifecycle
+unpinned,UNPIN,12,lifecycle,lifecycle
+parent_issue_added,PARENT_ISSUE_ADDED,5,lifecycle,unclassified (not counted)
+unmarked_as_duplicate,UNMARKED_AS_DUPLICATE,4,lifecycle,unclassified (not counted)
+parent_issue_removed,PARENT_ISSUE_REMOVED,3,lifecycle,unclassified (not counted)
+converted_from_draft,CONVERTED_FROM_DRAFT,2,auxiliary,unclassified (not counted)
+issue_field_added,ISSUE_FIELD_ADDED,2,lifecycle,unclassified (not counted)
+issue_type_changed,ISSUE_TYPE_CHANGED,1,lifecycle,unclassified (not counted)
+issue_type_removed,ISSUE_TYPE_REMOVED,1,lifecycle,unclassified (not counted)
+sub_issue_added,SUB_ISSUE_ADDED,1,lifecycle,unclassified (not counted)
+unlocked,UNLOCK,1,lifecycle,lifecycle
+user_blocked,USER_BLOCKED,1,auxiliary,auxiliary

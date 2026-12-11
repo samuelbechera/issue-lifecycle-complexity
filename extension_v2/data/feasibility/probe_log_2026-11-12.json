@@ -1,0 +1,2276 @@
+{
+ "cohort": "2024-01-01..2024-12-31",
+ "activity_cutoff": "2026-05-12",
+ "authenticated": false,
+ "requests": [
+  {
+   "time": "2026-11-12T18:15:34.375147+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "repo:encode/httpx repo:facebook/react repo:pallets/flask repo:psf/requests repo:pydantic/pydantic repo:pytest-dev/pluggy repo:pytest-dev/pytest repo:pandas-dev/pandas repo:numpy/numpy repo:python/mypy repo:psf/black",
+    "per_page": 100
+   },
+   "status": 200,
+   "total_count": 10,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:15:42.307619+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "repo:microsoft/TypeScript repo:vuejs/core repo:angular/angular repo:vitejs/vite repo:prettier/prettier repo:spring-projects/spring-boot repo:elastic/elasticsearch repo:google/guava repo:junit-team/junit5 repo:apache/kafka",
+    "per_page": 100
+   },
+   "status": 200,
+   "total_count": 9,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:15:49.948228+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "repo:fmtlib/fmt repo:catchorg/Catch2 repo:nlohmann/json repo:google/googletest repo:ocornut/imgui repo:golang/go repo:gin-gonic/gin repo:prometheus/prometheus repo:spf13/cobra repo:caddyserver/caddy repo:tokio-rs/tokio",
+    "per_page": 100
+   },
+   "status": 200,
+   "total_count": 11,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:15:57.723255+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "repo:rust-lang/rust repo:serde-rs/serde repo:clap-rs/clap repo:BurntSushi/ripgrep",
+    "per_page": 100
+   },
+   "status": 200,
+   "total_count": 4,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:16:05.188076+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:encode/httpx is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 72,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:16:12.614635+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:encode/httpx is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 54,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:16:20.759274+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:encode/httpx is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 45,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:16:28.144523+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:encode/httpx is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 403
+  },
+  {
+   "time": "2026-11-12T18:16:48.177015+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:encode/httpx is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 9,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:16:55.607502+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/encode/httpx/issues/3089/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:16:55.948596+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:facebook/react is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:16:56.196568+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:facebook/react is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:16:56.446050+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:facebook/react is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:16:56.689865+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:facebook/react is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:16:56.962034+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pallets/flask is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 76,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:17:04.384318+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pallets/flask is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 76,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:17:12.608983+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pallets/flask is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 44,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:17:19.951715+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pallets/flask is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 32,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:17:27.352111+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/pallets/flask/issues/5373/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:17:27.937968+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/requests is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 403
+  },
+  {
+   "time": "2026-11-12T18:17:54.965987+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/requests is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 131,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:02.323574+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/requests is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 125,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:11.141861+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/requests is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 79,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:19.249953+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/requests is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 44,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:26.674249+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/psf/requests/issues/6616/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:18:27.162106+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pydantic/pydantic is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1279,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:34.530525+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pydantic/pydantic is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 1088,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:43.496325+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pydantic/pydantic is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 924,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:50.911021+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pydantic/pydantic is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 155,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:18:58.399614+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/pydantic/pydantic/issues/8458/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:18:58.756610+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pluggy is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 9,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:06.189427+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pluggy is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 9,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:13.692128+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pluggy is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 6,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:21.102923+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pluggy is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 3,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:28.433466+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/pytest-dev/pluggy/issues/468/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:19:29.172943+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pytest is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 415,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:36.533959+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pytest is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 341,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:45.299423+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pytest is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 216,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:19:52.654535+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pytest-dev/pytest is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 124,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:00.081880+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/pytest-dev/pytest/issues/11758/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:20:00.629748+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pandas-dev/pandas is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1392,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:08.009860+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pandas-dev/pandas is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 1213,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:16.596976+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pandas-dev/pandas is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1172,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:24.002076+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:pandas-dev/pandas is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 39,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:31.309168+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/pandas-dev/pandas/issues/56693/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:20:31.812893+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:numpy/numpy is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 953,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:39.179319+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:numpy/numpy is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 770,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:47.722633+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:numpy/numpy is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 602,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:20:55.074404+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:numpy/numpy is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 166,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:02.413986+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/numpy/numpy/issues/25518/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:21:03.001008+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:python/mypy is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 947,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:10.412174+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:python/mypy is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 559,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:18.974650+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:python/mypy is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 376,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:26.343210+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:python/mypy is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 175,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:33.710976+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/python/mypy/issues/16727/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:21:34.172951+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/black is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 194,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:41.565321+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/black is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 179,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:49.980215+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/black is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 104,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:21:57.354993+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:psf/black is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 74,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:04.704111+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/psf/black/issues/4140/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:22:05.250347+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:microsoft/TypeScript is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2539,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:12.636690+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:microsoft/TypeScript is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 1997,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:21.242474+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:microsoft/TypeScript is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1127,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:28.685857+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:microsoft/TypeScript is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 866,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:36.075584+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/microsoft/TypeScript/issues/56917/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:22:36.396050+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vuejs/core is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 896,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:43.736168+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vuejs/core is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 797,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:52.534900+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vuejs/core is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 595,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:22:59.958030+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vuejs/core is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 197,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:07.326743+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/vuejs/core/issues/9965/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:23:07.834469+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:angular/angular is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2059,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:15.253244+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:angular/angular is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 1944,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:24.027013+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:angular/angular is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 807,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:31.471019+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:angular/angular is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1105,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:38.870525+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/angular/angular/issues/53734/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:23:39.465615+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vitejs/vite is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1054,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:46.933107+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vitejs/vite is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 960,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:23:55.892129+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vitejs/vite is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 640,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:03.247724+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:vitejs/vite is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 308,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:10.595622+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/vitejs/vite/issues/15477/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:24:10.904936+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prettier/prettier is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 375,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:18.255131+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prettier/prettier is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 253,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:27.014287+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prettier/prettier is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 150,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:34.383194+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prettier/prettier is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 102,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:41.735473+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/prettier/prettier/issues/15853/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:24:42.071996+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spring-projects/spring-boot is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 4010,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:49.427941+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spring-projects/spring-boot is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 3953,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:24:57.613542+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spring-projects/spring-boot is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2885,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:04.936515+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spring-projects/spring-boot is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1065,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:12.308007+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/spring-projects/spring-boot/issues/38947/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:25:12.663142+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:elastic/elasticsearch is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 3645,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:20.079131+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:elastic/elasticsearch is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 3081,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:28.595202+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:elastic/elasticsearch is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2846,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:35.938453+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:elastic/elasticsearch is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 229,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:43.302190+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/elastic/elasticsearch/issues/103777/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:25:43.625927+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/guava is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 72,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:50.939669+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/guava is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 56,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:25:59.051796+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/guava is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 49,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:06.446928+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/guava is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 7,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:13.795203+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/google/guava/issues/6899/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:26:14.126643+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:junit-team/junit5 is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:26:14.343965+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:junit-team/junit5 is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:26:14.581139+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:junit-team/junit5 is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:26:14.815876+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:junit-team/junit5 is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 422
+  },
+  {
+   "time": "2026-11-12T18:26:15.053106+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:apache/kafka is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 0,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:22.314344+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:apache/kafka is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 0,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:29.592169+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:apache/kafka is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 0,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:36.838393+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:apache/kafka is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 0,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:44.106624+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:fmtlib/fmt is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 273,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:26:51.441455+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:fmtlib/fmt is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 273,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:00.021372+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:fmtlib/fmt is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 403
+  },
+  {
+   "time": "2026-11-12T18:27:20.052565+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:fmtlib/fmt is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 272,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:27.402722+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:fmtlib/fmt is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:34.781364+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/fmtlib/fmt/issues/3785/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:27:35.331633+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:catchorg/Catch2 is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 96,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:42.674373+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:catchorg/Catch2 is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 56,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:50.784250+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:catchorg/Catch2 is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 55,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:27:58.090082+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:catchorg/Catch2 is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:05.499973+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/catchorg/Catch2/issues/2787/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:28:05.967693+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:nlohmann/json is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 96,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:13.320975+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:nlohmann/json is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 96,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:21.675771+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:nlohmann/json is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 84,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:29.043728+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:nlohmann/json is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 12,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:36.354754+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/nlohmann/json/issues/4260/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:28:36.851828+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/googletest is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 96,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:44.211364+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/googletest is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 53,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:52.078908+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/googletest is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 30,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:28:59.428770+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:google/googletest is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 22,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:06.799456+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/google/googletest/issues/4439/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:29:07.165528+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:ocornut/imgui is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 757,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:14.554780+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:ocornut/imgui is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 593,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:23.114220+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:ocornut/imgui is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 589,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:30.450297+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:ocornut/imgui is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 4,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:37.745778+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/ocornut/imgui/issues/7185/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:29:38.086582+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:golang/go is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 5287,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:45.456454+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:golang/go is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 4356,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:29:54.148116+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:golang/go is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2408,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:01.478371+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:golang/go is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1904,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:08.844427+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/golang/go/issues/64914/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:30:09.343220+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:gin-gonic/gin is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 135,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:16.682550+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:gin-gonic/gin is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 59,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:24.659939+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:gin-gonic/gin is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 56,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:32.237280+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:gin-gonic/gin is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 3,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:39.559482+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/gin-gonic/gin/issues/3819/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:30:40.049128+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prometheus/prometheus is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 522,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:47.455472+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prometheus/prometheus is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 422,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:30:56.471380+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prometheus/prometheus is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 391,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:03.867303+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:prometheus/prometheus is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 29,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:11.221988+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/prometheus/prometheus/issues/13364/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:31:11.734613+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spf13/cobra is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 66,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:19.032971+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spf13/cobra is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 36,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:26.791755+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spf13/cobra is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 35,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:34.098886+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:spf13/cobra is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 1,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:41.443292+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/spf13/cobra/issues/2101/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:31:41.779014+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:caddyserver/caddy is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 393,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:49.142258+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:caddyserver/caddy is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 354,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:31:57.734298+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:caddyserver/caddy is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 185,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:05.041554+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:caddyserver/caddy is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 168,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:12.355273+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/caddyserver/caddy/issues/6015/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:32:12.825604+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:tokio-rs/tokio is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 271,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:20.137981+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:tokio-rs/tokio is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 223,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:28.657712+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:tokio-rs/tokio is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 164,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:36.043504+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:tokio-rs/tokio is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 58,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:43.668896+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/tokio-rs/tokio/issues/6259/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:32:44.000262+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:rust-lang/rust is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 5014,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:32:51.378262+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:rust-lang/rust is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 3497,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:00.004700+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:rust-lang/rust is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 2851,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:07.343576+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:rust-lang/rust is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 581,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:14.668386+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/rust-lang/rust/issues/119483/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:33:15.226028+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:serde-rs/serde is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 129,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:22.607402+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:serde-rs/serde is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 57,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:30.620027+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:serde-rs/serde is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 52,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:38.021585+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:serde-rs/serde is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 5,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:45.349559+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/serde-rs/serde/issues/2675/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:33:45.659285+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:clap-rs/clap is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 174,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:33:52.987690+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:clap-rs/clap is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 106,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:01.703783+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:clap-rs/clap is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 56,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:09.069431+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:clap-rs/clap is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 50,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:16.412651+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/clap-rs/clap/issues/5280/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:34:16.901203+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:BurntSushi/ripgrep is:issue created:2024-01-01..2024-12-31",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 115,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:24.261686+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:BurntSushi/ripgrep is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 403
+  },
+  {
+   "time": "2026-11-12T18:34:37.289910+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:BurntSushi/ripgrep is:issue created:2024-01-01..2024-12-31 is:closed",
+    "per_page": 100,
+    "sort": "created",
+    "order": "asc"
+   },
+   "status": 200,
+   "total_count": 103,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:45.965737+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:BurntSushi/ripgrep is:issue created:2024-01-01..2024-12-31 reason:completed",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 46,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:34:53.290671+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/issues",
+   "params": {
+    "q": "repo:BurntSushi/ripgrep is:issue created:2024-01-01..2024-12-31 reason:\"not planned\"",
+    "per_page": 1
+   },
+   "status": 200,
+   "total_count": 57,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:00.649366+00:00",
+   "kind": "core",
+   "url": "https://api.github.com/repos/BurntSushi/ripgrep/issues/2696/timeline",
+   "params": {
+    "per_page": 100
+   },
+   "status": 200
+  },
+  {
+   "time": "2026-11-12T18:35:00.998894+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"Python\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 1009,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:10.137572+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"JavaScript\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 638,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:19.948306+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"TypeScript\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 839,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:29.636167+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"Java\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 236,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:39.258368+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"C++\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 275,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:49.118242+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"Go\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 429,
+   "incomplete_results": false
+  },
+  {
+   "time": "2026-11-12T18:35:58.701923+00:00",
+   "kind": "search",
+   "url": "https://api.github.com/search/repositories",
+   "params": {
+    "q": "language:\"Rust\" stars:>=10000 archived:false fork:false",
+    "per_page": 100,
+    "sort": "stars",
+    "order": "desc"
+   },
+   "status": 200,
+   "total_count": 277,
+   "incomplete_results": false
+  }
+ ]
+}

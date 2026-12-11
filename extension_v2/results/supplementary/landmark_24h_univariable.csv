@@ -1,0 +1,2 @@
+covariate,coef,exp(coef),exp(coef) lower 95%,exp(coef) upper 95%,p,model,landmark_h
+log_ev,0.08945964926133686,1.0935832055319297,1.0269592175506808,1.1645294253006415,0.005279755934545464,univariable,24

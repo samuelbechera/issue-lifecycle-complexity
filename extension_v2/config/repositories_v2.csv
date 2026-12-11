@@ -1,0 +1,32 @@
+full_name,group,stratum,original_name,status,in_pilot,note
+pandas-dev/pandas,B,Python,,approved,0,
+numpy/numpy,B,Python,,approved,0,
+python/mypy,B,Python,,approved,0,
+psf/black,B,Python,,approved,0,C1 resolved 2026-11-12: R-ORG applies to group B only; same owner as psf/requests (group A)
+angular/angular,B,JavaScript/TypeScript,,approved,0,
+vitejs/vite,B,JavaScript/TypeScript,,approved,0,
+vuejs/core,B,JavaScript/TypeScript,,approved,0,
+prettier/prettier,B,JavaScript/TypeScript,,approved,0,
+spring-projects/spring-boot,B,Java,,approved,0,
+elastic/elasticsearch,B,Java,,approved,0,
+keycloak/keycloak,B,Java,,approved,0,
+netty/netty,B,Java,,approved,0,
+fmtlib/fmt,B,C++,,approved,1,pilot repository (small)
+godotengine/godot,B,C++,,approved,0,
+ocornut/imgui,B,C++,,approved,0,
+protocolbuffers/protobuf,B,C++,,approved,0,
+golang/go,B,Go,,approved,0,
+gohugoio/hugo,B,Go,,approved,0,
+syncthing/syncthing,B,Go,,approved,0,
+caddyserver/caddy,B,Go,,approved,0,
+tokio-rs/tokio,B,Rust,,approved,0,
+rust-lang/rust,B,Rust,,approved,1,pilot repository (large; heavy automation)
+tauri-apps/tauri,B,Rust,,approved,0,
+astral-sh/uv,B,Rust,,approved,0,
+encode/httpx,A,Python,,approved,0,K4 not met (72 issues in 2024)
+react/react,A,JavaScript/TypeScript,facebook/react,approved,0,renamed from facebook/react (repository id 10270250)
+pallets/flask,A,Python,,approved,0,K4 not met (76 issues in 2024)
+psf/requests,A,Python,,approved,0,K4 not met (131 issues in 2024); same owner as psf/black (C1 resolved)
+pydantic/pydantic,A,Python,,approved,0,
+pytest-dev/pluggy,A,Python,,approved,0,K4 not met (9 issues in 2024); R-ORG note C2
+pytest-dev/pytest,A,Python,,approved,0,R-ORG note C2

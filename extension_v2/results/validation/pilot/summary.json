@@ -1,0 +1,85 @@
+{
+ "fmtlib/fmt": {
+  "bot_events": 0,
+  "closed": 200,
+  "event_types": {
+   "closed": 212,
+   "comment_deleted": 3,
+   "commented": 668,
+   "labeled": 139,
+   "mentioned": 76,
+   "referenced": 94,
+   "renamed": 33,
+   "reopened": 12,
+   "subscribed": 94,
+   "unlabeled": 7
+  },
+  "frame_size": 273,
+  "max_events_one_issue": 34,
+  "median_lifetime_h_closed_only": 18.6872225,
+  "multi_page_timelines": 0,
+  "native_type": {},
+  "open": 0,
+  "open_at_24h": 82,
+  "open_at_48h": 53,
+  "retrieved": 200,
+  "sampled": 200,
+  "state_reason": {
+   "completed": 200
+  },
+  "timeline_entries": 1338,
+  "timelines": 200,
+  "with_labels": 127
+ },
+ "rust-lang/rust": {
+  "bot_events": 796,
+  "closed": 140,
+  "event_types": {
+   "added_to_project_v2": 16,
+   "assigned": 34,
+   "closed": 154,
+   "commented": 945,
+   "connected": 2,
+   "converted_from_draft": 1,
+   "labeled": 1075,
+   "locked": 1,
+   "marked_as_duplicate": 5,
+   "mentioned": 274,
+   "milestoned": 12,
+   "project_v2_item_status_changed": 24,
+   "referenced": 547,
+   "renamed": 60,
+   "reopened": 4,
+   "sub_issue_added": 1,
+   "subscribed": 654,
+   "transferred": 1,
+   "unassigned": 5,
+   "unlabeled": 287,
+   "unlocked": 1,
+   "unsubscribed": 123
+  },
+  "frame_size": 5014,
+  "max_events_one_issue": 272,
+  "median_lifetime_h_closed_only": 176.426667,
+  "multi_page_timelines": 1,
+  "native_type": {
+   "Bug": 4,
+   "Tracking Issue": 3
+  },
+  "open": 60,
+  "open_at_24h": 157,
+  "open_at_48h": 147,
+  "retrieved": 200,
+  "sampled": 200,
+  "state_reason": {
+   "completed": 104,
+   "duplicate": 3,
+   "not_planned": 33,
+   "null": 58,
+   "reopened": 2
+  },
+  "timeline_entries": 4226,
+  "timelines": 200,
+  "with_labels": 193
+ }
+}

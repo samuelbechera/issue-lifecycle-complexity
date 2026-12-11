@@ -1,0 +1,74 @@
+{
+ "v1_dependencies_unchanged": 60,
+ "processed_checksums_ok": true,
+ "repositories": 31,
+ "issues": 5682,
+ "events": 79717,
+ "closed": 4827,
+ "open": 855,
+ "state_reason_closed": {
+  "completed": 3467,
+  "not_planned": 1339,
+  "duplicate": 21
+ },
+ "state_reason_open": {
+  "null": 809,
+  "reopened": 46
+ },
+ "issues_with_labels": 4598,
+ "issues_with_native_type": 143,
+ "native_types": {
+  "Bug": 65,
+  "Feature": 31,
+  "enhancement": 18,
+  "Suggestion": 12,
+  "task": 5,
+  "feature": 3,
+  "Tracking Issue": 3,
+  "Task": 3,
+  "Enhancement": 2,
+  "bug": 1
+ },
+ "lifetime_hours_closed": {
+  "count": 4827.0,
+  "mean": 1804.183,
+  "std": 4288.3,
+  "min": 0.001,
+  "25%": 3.569,
+  "50%": 51.45,
+  "75%": 817.251,
+  "max": 24456.6
+ },
+ "open_observed_days": {
+  "count": 855.0,
+  "mean": 864.7,
+  "std": 108.0,
+  "min": 681.5,
+  "25%": 765.2,
+  "50%": 861.5,
+  "75%": 966.0,
+  "max": 1046.8
+ },
+ "open_with_closed_at": 0,
+ "open_with_lifetime": 0,
+ "timelines_ok": 5682,
+ "title_emails_masked": 1,
+ "events_without_timestamp": 0,
+ "bot_event_share": 0.1054,
+ "validation_flags": {
+  "converted_to_discussion (T10)": 65,
+  "closed minus reopened != 1 (T11)": 267,
+  "v1 lifetime != primary (I19)": 53,
+  "closed_by not derivable (I20)": 70,
+  "comments != commented events (T13)": 14,
+  "events before creation (T07)": 2,
+  "last closed event > 5 s after closed_at (T09)": 50,
+  "issues with tied timestamps (T14)": 4794,
+  "events after closed_at (T08)": 12137
+ },
+ "validation_severity": {
+  "ok": 161,
+  "info": 11,
+  "warning": 8
+ }
+}

@@ -1,0 +1,23 @@
+url,title,labels,label_type,title_prefix,title_prefix_type,agrees
+https://github.com/facebook/react/issues/37787,"[DevTools Bug] Cannot add child ""20185"" to parent ""19588"" because parent node was not found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37681,[DevTools Bug]: Extension reloads on client-side navigation,"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37508,"[DevTools Bug] Cannot remove node ""1708"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37377,"[DevTools Bug] Cannot remove node ""2450"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37320,"[DevTools Bug] Cannot add child ""271"" to parent ""259"" because parent node was not found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37319,"[DevTools Bug] Cannot reorder children for node ""2994"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37243,"[DevTools Bug] Cannot remove node ""5060"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37209,[Compiler Bug]: stale computed value,"Type: Bug, Status: Unconfirmed",Bug,compiler bug,Bug,True
+https://github.com/facebook/react/issues/37205,"[DevTools Bug] Cannot add child ""10146"" to parent ""5056"" because parent node was not found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37136,[DevTools Bug]: React DevTools crash Chrome DevTools,"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37074,[DevTools Bug]: Profiler tab position not remembered,"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37007,"[DevTools Bug] Cannot reorder children for node ""2547"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/37003,[DevTools Bug]: confused on prerender pages and resulting in high-cpu usage loop,"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/36989,"[DevTools Bug] Cannot remove node ""243"" because no matching node was found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/36890,Bug: onAllReady called after onShellError,"Type: Bug, Component: Server Rendering",Bug,bug,Bug,True
+https://github.com/facebook/react/issues/36880,"[DevTools Bug] Cannot add child ""1179"" to parent ""1102"" because parent node was not found in the Store.","Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/36763,Bug: (react-dom): Memory leak in Fizz Server due to unremoved AbortSignal listeners in Web Streams,Type: Bug,Bug,bug,Bug,True
+https://github.com/facebook/react/issues/36749,[DevTools Bug] Cannot read properties of null (reading 'ownerDocument'),"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/facebook/react/issues/36714,[DevTools Bug]: Brat Generator Text Rendering Problem on GitHub Deploymention,"Type: Bug, Status: Unconfirmed, Component: Developer Tools",Bug,devtools bug,Bug,True
+https://github.com/psf/requests/issues/7558,Feature Suggestion: Add Native requests.query() Support for HTTP QUERY Method,"Feature Request, actions/autoclose-feat",Feature,feature suggestion,Feature,True
+https://github.com/psf/requests/issues/7140,Request for clarification: URL parsing behavior in Requests (RFC 3986 vs WHATWG),"Question/Not a bug, actions/autoclose-qa",Question,request for clarification,ambiguous,False
+https://github.com/psf/requests/issues/7079,Feature Request: Add built-in logger hooks for all HTTP requests and responses,"Feature Request, actions/autoclose-feat",Feature,feature request,Feature,True

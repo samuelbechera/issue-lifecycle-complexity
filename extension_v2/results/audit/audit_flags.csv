@@ -1,0 +1,10 @@
+flag,issues_or_events
+converted_to_discussion (T10),65
+closed minus reopened != 1 (T11),267
+v1 lifetime != primary (I19),53
+closed_by not derivable (I20),70
+comments != commented events (T13),14
+events before creation (T07),2
+last closed event > 5 s after closed_at (T09),50
+issues with tied timestamps (T14),4794
+events after closed_at (T08),12137

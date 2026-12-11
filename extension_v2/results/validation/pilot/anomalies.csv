@@ -1,0 +1,1128 @@
+check_id,severity,full_name,number,detail
+I11,info,rust-lang/rust,125578,reopened
+I11,info,rust-lang/rust,130449,reopened
+I19,info,rust-lang/rust,119678,+237.70 h
+I19,info,rust-lang/rust,120081,+112.99 h
+I19,info,rust-lang/rust,123195,+0.14 h
+I19,info,rust-lang/rust,125449,+0.00 h
+I19,info,rust-lang/rust,129159,+47.38 h
+I19,info,rust-lang/rust,132688,+0.39 h
+I19,info,rust-lang/rust,134167,+0.02 h
+T03,info,rust-lang/rust,126600,"3 pages, 272 events"
+T07,warning,rust-lang/rust,126071,added_to_project_v2 2024-06-06T14:37:21Z < 2024-06-06 14:37:32+00:00
+T08,info,fmtlib/fmt,3796,commented +0.1 h
+T08,info,fmtlib/fmt,3799,labeled +0.0 h
+T08,info,fmtlib/fmt,3815,closed +0.0 h
+T08,info,fmtlib/fmt,3816,labeled +0.0 h
+T08,info,fmtlib/fmt,3816,commented +0.3 h
+T08,info,fmtlib/fmt,3816,mentioned +0.3 h
+T08,info,fmtlib/fmt,3816,subscribed +0.3 h
+T08,info,fmtlib/fmt,3823,labeled +0.0 h
+T08,info,fmtlib/fmt,3827,labeled +0.0 h
+T08,info,fmtlib/fmt,3827,commented +10.8 h
+T08,info,fmtlib/fmt,3827,commented +139.7 h
+T08,info,fmtlib/fmt,3835,referenced +659.3 h
+T08,info,fmtlib/fmt,3835,referenced +728.2 h
+T08,info,fmtlib/fmt,3835,referenced +1946.0 h
+T08,info,fmtlib/fmt,3835,referenced +1949.4 h
+T08,info,fmtlib/fmt,3835,referenced +4210.2 h
+T08,info,fmtlib/fmt,3835,referenced +7308.2 h
+T08,info,fmtlib/fmt,3838,labeled +0.0 h
+T08,info,fmtlib/fmt,3839,mentioned +0.0 h
+T08,info,fmtlib/fmt,3839,subscribed +0.0 h
+T08,info,fmtlib/fmt,3840,labeled +0.0 h
+T08,info,fmtlib/fmt,3842,labeled +0.0 h
+T08,info,fmtlib/fmt,3847,closed +0.0 h
+T08,info,fmtlib/fmt,3848,labeled +0.0 h
+T08,info,fmtlib/fmt,3848,commented +22.4 h
+T08,info,fmtlib/fmt,3848,commented +168.1 h
+T08,info,fmtlib/fmt,3848,commented +1568.2 h
+T08,info,fmtlib/fmt,3851,labeled +0.0 h
+T08,info,fmtlib/fmt,3854,referenced +1133.8 h
+T08,info,fmtlib/fmt,3854,referenced +15545.2 h
+T08,info,fmtlib/fmt,3855,labeled +0.0 h
+T08,info,fmtlib/fmt,3858,closed +0.0 h
+T08,info,fmtlib/fmt,3861,closed +0.0 h
+T08,info,fmtlib/fmt,3862,labeled +0.0 h
+T08,info,fmtlib/fmt,3862,commented +0.4 h
+T08,info,fmtlib/fmt,3862,commented +2.3 h
+T08,info,fmtlib/fmt,3862,commented +212.8 h
+T08,info,fmtlib/fmt,3862,commented +213.4 h
+T08,info,fmtlib/fmt,3862,mentioned +213.4 h
+T08,info,fmtlib/fmt,3862,subscribed +213.4 h
+T08,info,fmtlib/fmt,3862,commented +213.4 h
+T08,info,fmtlib/fmt,3862,mentioned +213.4 h
+T08,info,fmtlib/fmt,3862,subscribed +213.4 h
+T08,info,fmtlib/fmt,3862,commented +213.7 h
+T08,info,fmtlib/fmt,3862,commented +213.7 h
+T08,info,fmtlib/fmt,3862,commented +216.2 h
+T08,info,fmtlib/fmt,3862,commented +217.2 h
+T08,info,fmtlib/fmt,3869,labeled +0.0 h
+T08,info,fmtlib/fmt,3870,commented +0.1 h
+T08,info,fmtlib/fmt,3871,labeled +0.0 h
+T08,info,fmtlib/fmt,3871,commented +1.3 h
+T08,info,fmtlib/fmt,3872,labeled +0.0 h
+T08,info,fmtlib/fmt,3872,commented +0.1 h
+T08,info,fmtlib/fmt,3874,labeled +0.0 h
+T08,info,fmtlib/fmt,3877,labeled +0.0 h
+T08,info,fmtlib/fmt,3877,commented +7.6 h
+T08,info,fmtlib/fmt,3877,commented +37.7 h
+T08,info,fmtlib/fmt,3877,commented +64.7 h
+T08,info,fmtlib/fmt,3877,commented +64.9 h
+T08,info,fmtlib/fmt,3877,commented +68.5 h
+T08,info,fmtlib/fmt,3877,commented +109.5 h
+T08,info,fmtlib/fmt,3877,commented +116.7 h
+T08,info,fmtlib/fmt,3877,commented +164.9 h
+T08,info,fmtlib/fmt,3879,labeled +0.0 h
+T08,info,fmtlib/fmt,3884,commented +0.0 h
+T08,info,fmtlib/fmt,3884,closed +0.0 h
+T08,info,fmtlib/fmt,3889,labeled +0.0 h
+T08,info,fmtlib/fmt,3893,labeled +0.0 h
+T08,info,fmtlib/fmt,3893,commented +1.0 h
+T08,info,fmtlib/fmt,3898,mentioned +0.0 h
+T08,info,fmtlib/fmt,3898,subscribed +0.0 h
+T08,info,fmtlib/fmt,3898,unlabeled +0.0 h
+T08,info,fmtlib/fmt,3898,commented +23.0 h
+T08,info,fmtlib/fmt,3898,commented +23.5 h
+T08,info,fmtlib/fmt,3898,commented +104.1 h
+T08,info,fmtlib/fmt,3903,labeled +0.0 h
+T08,info,fmtlib/fmt,3908,closed +0.0 h
+T08,info,fmtlib/fmt,3908,mentioned +0.0 h
+T08,info,fmtlib/fmt,3908,subscribed +0.0 h
+T08,info,fmtlib/fmt,3908,renamed +0.0 h
+T08,info,fmtlib/fmt,3914,labeled +2834.9 h
+T08,info,fmtlib/fmt,3919,labeled +0.0 h
+T08,info,fmtlib/fmt,3921,commented +0.1 h
+T08,info,fmtlib/fmt,3921,commented +0.7 h
+T08,info,fmtlib/fmt,3921,mentioned +0.7 h
+T08,info,fmtlib/fmt,3921,subscribed +0.7 h
+T08,info,fmtlib/fmt,3921,commented +0.9 h
+T08,info,fmtlib/fmt,3921,commented +1.0 h
+T08,info,fmtlib/fmt,3921,commented +3.0 h
+T08,info,fmtlib/fmt,3921,commented +12.5 h
+T08,info,fmtlib/fmt,3921,subscribed +7229.7 h
+T08,info,fmtlib/fmt,3921,subscribed +14945.5 h
+T08,info,fmtlib/fmt,3922,labeled +0.0 h
+T08,info,fmtlib/fmt,3926,mentioned +0.0 h
+T08,info,fmtlib/fmt,3926,subscribed +0.0 h
+T08,info,fmtlib/fmt,3926,labeled +0.0 h
+T08,info,fmtlib/fmt,3932,closed +0.0 h
+T08,info,fmtlib/fmt,3932,labeled +0.0 h
+T08,info,fmtlib/fmt,3934,labeled +0.0 h
+T08,info,fmtlib/fmt,3934,commented +0.8 h
+T08,info,fmtlib/fmt,3934,commented +1.0 h
+T08,info,fmtlib/fmt,3935,mentioned +0.0 h
+T08,info,fmtlib/fmt,3935,subscribed +0.0 h
+T08,info,fmtlib/fmt,3936,labeled +0.0 h
+T08,info,fmtlib/fmt,3939,labeled +0.0 h
+T08,info,fmtlib/fmt,3939,commented +3.5 h
+T08,info,fmtlib/fmt,3940,labeled +0.0 h
+T08,info,fmtlib/fmt,3948,referenced +0.0 h
+T08,info,fmtlib/fmt,3952,closed +0.0 h
+T08,info,fmtlib/fmt,3952,labeled +0.0 h
+T08,info,fmtlib/fmt,3953,labeled +0.0 h
+T08,info,fmtlib/fmt,3953,commented +0.3 h
+T08,info,fmtlib/fmt,3954,labeled +0.0 h
+T08,info,fmtlib/fmt,3956,labeled +0.0 h
+T08,info,fmtlib/fmt,3957,commented +2.0 h
+T08,info,fmtlib/fmt,3959,labeled +0.0 h
+T08,info,fmtlib/fmt,3977,commented +0.1 h
+T08,info,fmtlib/fmt,3989,closed +0.0 h
+T08,info,fmtlib/fmt,3989,commented +1323.1 h
+T08,info,fmtlib/fmt,3989,commented +1353.1 h
+T08,info,fmtlib/fmt,3989,commented +2294.1 h
+T08,info,fmtlib/fmt,3989,commented +2295.4 h
+T08,info,fmtlib/fmt,3989,labeled +4907.5 h
+T08,info,fmtlib/fmt,3990,commented +3531.2 h
+T08,info,fmtlib/fmt,4003,labeled +0.0 h
+T08,info,fmtlib/fmt,4007,mentioned +0.0 h
+T08,info,fmtlib/fmt,4007,subscribed +0.0 h
+T08,info,fmtlib/fmt,4014,closed +0.0 h
+T08,info,fmtlib/fmt,4014,unlabeled +0.0 h
+T08,info,fmtlib/fmt,4014,unlabeled +0.0 h
+T08,info,fmtlib/fmt,4026,closed +0.0 h
+T08,info,fmtlib/fmt,4026,mentioned +0.0 h
+T08,info,fmtlib/fmt,4026,subscribed +0.0 h
+T08,info,fmtlib/fmt,4026,labeled +0.0 h
+T08,info,fmtlib/fmt,4026,commented +13.3 h
+T08,info,fmtlib/fmt,4028,labeled +0.0 h
+T08,info,fmtlib/fmt,4030,labeled +0.0 h
+T08,info,fmtlib/fmt,4033,labeled +0.0 h
+T08,info,fmtlib/fmt,4033,commented +1.7 h
+T08,info,fmtlib/fmt,4035,labeled +0.0 h
+T08,info,fmtlib/fmt,4035,commented +11.6 h
+T08,info,fmtlib/fmt,4037,labeled +0.0 h
+T08,info,fmtlib/fmt,4037,commented +14.1 h
+T08,info,fmtlib/fmt,4037,commented +24.7 h
+T08,info,fmtlib/fmt,4037,commented +41.3 h
+T08,info,fmtlib/fmt,4037,commented +47.8 h
+T08,info,fmtlib/fmt,4044,commented +1139.9 h
+T08,info,fmtlib/fmt,4044,commented +1140.1 h
+T08,info,fmtlib/fmt,4044,commented +1141.9 h
+T08,info,fmtlib/fmt,4044,commented +1141.9 h
+T08,info,fmtlib/fmt,4044,labeled +4153.1 h
+T08,info,fmtlib/fmt,4045,labeled +434.0 h
+T08,info,fmtlib/fmt,4046,labeled +0.0 h
+T08,info,fmtlib/fmt,4046,commented +0.1 h
+T08,info,fmtlib/fmt,4046,commented +0.2 h
+T08,info,fmtlib/fmt,4046,commented +0.2 h
+T08,info,fmtlib/fmt,4046,commented +16774.0 h
+T08,info,fmtlib/fmt,4051,commented +14907.9 h
+T08,info,fmtlib/fmt,4051,commented +14907.9 h
+T08,info,fmtlib/fmt,4058,commented +0.1 h
+T08,info,fmtlib/fmt,4058,commented +1.1 h
+T08,info,fmtlib/fmt,4058,labeled +281.7 h
+T08,info,fmtlib/fmt,4059,labeled +0.2 h
+T08,info,fmtlib/fmt,4064,labeled +0.0 h
+T08,info,fmtlib/fmt,4064,commented +0.8 h
+T08,info,fmtlib/fmt,4064,commented +0.8 h
+T08,info,fmtlib/fmt,4064,commented +1.0 h
+T08,info,fmtlib/fmt,4064,commented +2.1 h
+T08,info,fmtlib/fmt,4067,labeled +0.0 h
+T08,info,fmtlib/fmt,4068,labeled +0.0 h
+T08,info,fmtlib/fmt,4068,commented +15.0 h
+T08,info,fmtlib/fmt,4068,commented +25.5 h
+T08,info,fmtlib/fmt,4068,commented +41.1 h
+T08,info,fmtlib/fmt,4071,labeled +0.0 h
+T08,info,fmtlib/fmt,4071,commented +0.2 h
+T08,info,fmtlib/fmt,4071,commented +1.2 h
+T08,info,fmtlib/fmt,4075,labeled +0.0 h
+T08,info,fmtlib/fmt,4075,commented +6.4 h
+T08,info,fmtlib/fmt,4075,mentioned +6.4 h
+T08,info,fmtlib/fmt,4075,subscribed +6.4 h
+T08,info,fmtlib/fmt,4075,commented +14.4 h
+T08,info,fmtlib/fmt,4075,commented +125.1 h
+T08,info,fmtlib/fmt,4076,labeled +0.0 h
+T08,info,fmtlib/fmt,4076,renamed +54.9 h
+T08,info,fmtlib/fmt,4076,commented +2822.2 h
+T08,info,fmtlib/fmt,4076,commented +2837.2 h
+T08,info,fmtlib/fmt,4078,labeled +0.0 h
+T08,info,fmtlib/fmt,4078,commented +13.7 h
+T08,info,fmtlib/fmt,4080,labeled +0.0 h
+T08,info,fmtlib/fmt,4080,commented +5.7 h
+T08,info,fmtlib/fmt,4080,mentioned +5.7 h
+T08,info,fmtlib/fmt,4080,subscribed +5.7 h
+T08,info,fmtlib/fmt,4080,commented +50.0 h
+T08,info,fmtlib/fmt,4080,commented +52.7 h
+T08,info,fmtlib/fmt,4080,commented +54.6 h
+T08,info,fmtlib/fmt,4085,labeled +0.0 h
+T08,info,fmtlib/fmt,4085,subscribed +18202.6 h
+T08,info,fmtlib/fmt,4091,commented +998.5 h
+T08,info,fmtlib/fmt,4091,commented +1087.0 h
+T08,info,fmtlib/fmt,4091,mentioned +1087.0 h
+T08,info,fmtlib/fmt,4091,subscribed +1087.0 h
+T08,info,fmtlib/fmt,4091,commented +1102.8 h
+T08,info,fmtlib/fmt,4091,commented +1111.1 h
+T08,info,fmtlib/fmt,4091,commented +1111.4 h
+T08,info,fmtlib/fmt,4091,mentioned +1111.4 h
+T08,info,fmtlib/fmt,4091,subscribed +1111.4 h
+T08,info,fmtlib/fmt,4091,commented +1120.1 h
+T08,info,fmtlib/fmt,4101,closed +0.0 h
+T08,info,fmtlib/fmt,4101,labeled +0.0 h
+T08,info,fmtlib/fmt,4101,commented +0.8 h
+T08,info,fmtlib/fmt,4105,labeled +0.0 h
+T08,info,fmtlib/fmt,4105,commented +0.7 h
+T08,info,fmtlib/fmt,4106,labeled +0.0 h
+T08,info,fmtlib/fmt,4106,commented +0.4 h
+T08,info,fmtlib/fmt,4106,commented +2.0 h
+T08,info,fmtlib/fmt,4111,labeled +0.0 h
+T08,info,fmtlib/fmt,4112,labeled +0.0 h
+T08,info,fmtlib/fmt,4114,labeled +0.0 h
+T08,info,fmtlib/fmt,4114,commented +66.3 h
+T08,info,fmtlib/fmt,4114,commented +68.6 h
+T08,info,fmtlib/fmt,4114,commented +72.1 h
+T08,info,fmtlib/fmt,4114,commented +73.2 h
+T08,info,fmtlib/fmt,4119,labeled +0.0 h
+T08,info,fmtlib/fmt,4119,commented +0.1 h
+T08,info,fmtlib/fmt,4119,commented +0.6 h
+T08,info,fmtlib/fmt,4120,commented +0.0 h
+T08,info,fmtlib/fmt,4120,closed +0.0 h
+T08,info,fmtlib/fmt,4120,referenced +2029.7 h
+T08,info,fmtlib/fmt,4120,labeled +3157.8 h
+T08,info,fmtlib/fmt,4121,labeled +0.0 h
+T08,info,fmtlib/fmt,4121,commented +2300.4 h
+T08,info,fmtlib/fmt,4121,mentioned +2300.4 h
+T08,info,fmtlib/fmt,4121,subscribed +2300.4 h
+T08,info,fmtlib/fmt,4121,commented +3191.0 h
+T08,info,fmtlib/fmt,4121,mentioned +3191.0 h
+T08,info,fmtlib/fmt,4121,subscribed +3191.0 h
+T08,info,fmtlib/fmt,4122,labeled +0.0 h
+T08,info,fmtlib/fmt,4122,commented +0.6 h
+T08,info,fmtlib/fmt,4122,commented +2.1 h
+T08,info,fmtlib/fmt,4123,commented +0.0 h
+T08,info,fmtlib/fmt,4123,mentioned +0.0 h
+T08,info,fmtlib/fmt,4123,subscribed +0.0 h
+T08,info,fmtlib/fmt,4123,commented +0.3 h
+T08,info,fmtlib/fmt,4123,commented +0.8 h
+T08,info,fmtlib/fmt,4123,referenced +3439.4 h
+T08,info,fmtlib/fmt,4123,referenced +6238.7 h
+T08,info,fmtlib/fmt,4124,mentioned +0.0 h
+T08,info,fmtlib/fmt,4124,subscribed +0.0 h
+T08,info,fmtlib/fmt,4125,commented +23.8 h
+T08,info,fmtlib/fmt,4125,referenced +48.6 h
+T08,info,fmtlib/fmt,4125,referenced +66.1 h
+T08,info,fmtlib/fmt,4125,commented +94.6 h
+T08,info,fmtlib/fmt,4125,subscribed +9547.4 h
+T08,info,fmtlib/fmt,4128,closed +0.0 h
+T08,info,fmtlib/fmt,4128,labeled +0.0 h
+T08,info,fmtlib/fmt,4134,labeled +0.0 h
+T08,info,fmtlib/fmt,4134,commented +2.3 h
+T08,info,fmtlib/fmt,4134,commented +2.4 h
+T08,info,fmtlib/fmt,4134,commented +2.6 h
+T08,info,fmtlib/fmt,4135,labeled +0.0 h
+T08,info,fmtlib/fmt,4136,labeled +0.0 h
+T08,info,fmtlib/fmt,4136,commented +3.9 h
+T08,info,fmtlib/fmt,4136,commented +4.1 h
+T08,info,fmtlib/fmt,4137,closed +0.0 h
+T08,info,fmtlib/fmt,4137,labeled +0.0 h
+T08,info,fmtlib/fmt,4139,labeled +0.0 h
+T08,info,fmtlib/fmt,4146,commented +18.8 h
+T08,info,fmtlib/fmt,4146,labeled +261.5 h
+T08,info,fmtlib/fmt,4147,commented +0.1 h
+T08,info,fmtlib/fmt,4147,commented +1.1 h
+T08,info,fmtlib/fmt,4147,commented +1.1 h
+T08,info,fmtlib/fmt,4149,unlabeled +0.0 h
+T08,info,fmtlib/fmt,4149,labeled +0.0 h
+T08,info,fmtlib/fmt,4149,mentioned +0.0 h
+T08,info,fmtlib/fmt,4149,subscribed +0.0 h
+T08,info,fmtlib/fmt,4153,commented +13.9 h
+T08,info,fmtlib/fmt,4153,commented +26.0 h
+T08,info,fmtlib/fmt,4153,commented +36.4 h
+T08,info,fmtlib/fmt,4157,labeled +0.0 h
+T08,info,fmtlib/fmt,4157,commented +32.1 h
+T08,info,fmtlib/fmt,4158,closed +0.0 h
+T08,info,fmtlib/fmt,4160,commented +12.7 h
+T08,info,fmtlib/fmt,4160,mentioned +12.7 h
+T08,info,fmtlib/fmt,4160,subscribed +12.7 h
+T08,info,fmtlib/fmt,4160,commented +113.6 h
+T08,info,fmtlib/fmt,4160,commented +114.0 h
+T08,info,fmtlib/fmt,4160,commented +114.2 h
+T08,info,fmtlib/fmt,4160,commented +114.3 h
+T08,info,fmtlib/fmt,4160,commented +114.3 h
+T08,info,fmtlib/fmt,4160,mentioned +114.3 h
+T08,info,fmtlib/fmt,4160,subscribed +114.3 h
+T08,info,fmtlib/fmt,4160,commented +114.4 h
+T08,info,fmtlib/fmt,4160,commented +114.7 h
+T08,info,fmtlib/fmt,4160,mentioned +114.7 h
+T08,info,fmtlib/fmt,4160,subscribed +114.7 h
+T08,info,fmtlib/fmt,4165,labeled +0.0 h
+T08,info,fmtlib/fmt,4172,labeled +3.5 h
+T08,info,fmtlib/fmt,4174,labeled +0.0 h
+T08,info,fmtlib/fmt,4175,labeled +0.0 h
+T08,info,fmtlib/fmt,4175,commented +7.3 h
+T08,info,fmtlib/fmt,4175,commented +8.5 h
+T08,info,fmtlib/fmt,4175,commented +27.2 h
+T08,info,fmtlib/fmt,4175,commented +74.2 h
+T08,info,fmtlib/fmt,4175,commented +78.8 h
+T08,info,fmtlib/fmt,4177,closed +0.0 h
+T08,info,fmtlib/fmt,4177,commented +1.1 h
+T08,info,fmtlib/fmt,4177,mentioned +1.1 h
+T08,info,fmtlib/fmt,4177,subscribed +1.1 h
+T08,info,fmtlib/fmt,4177,commented +1.2 h
+T08,info,fmtlib/fmt,4177,commented +1.2 h
+T08,info,fmtlib/fmt,4177,commented +1.5 h
+T08,info,fmtlib/fmt,4177,commented +80.9 h
+T08,info,fmtlib/fmt,4177,mentioned +80.9 h
+T08,info,fmtlib/fmt,4177,subscribed +80.9 h
+T08,info,fmtlib/fmt,4177,commented +81.5 h
+T08,info,fmtlib/fmt,4177,commented +81.9 h
+T08,info,fmtlib/fmt,4177,commented +82.0 h
+T08,info,fmtlib/fmt,4177,commented +99.0 h
+T08,info,fmtlib/fmt,4177,commented +103.4 h
+T08,info,fmtlib/fmt,4177,referenced +6068.6 h
+T08,info,fmtlib/fmt,4177,referenced +6449.7 h
+T08,info,fmtlib/fmt,4177,referenced +6492.9 h
+T08,info,fmtlib/fmt,4177,referenced +6881.6 h
+T08,info,fmtlib/fmt,4177,referenced +8264.3 h
+T08,info,fmtlib/fmt,4177,referenced +9347.9 h
+T08,info,fmtlib/fmt,4177,referenced +9348.3 h
+T08,info,fmtlib/fmt,4177,referenced +10529.3 h
+T08,info,fmtlib/fmt,4177,referenced +10591.5 h
+T08,info,fmtlib/fmt,4177,referenced +10591.7 h
+T08,info,fmtlib/fmt,4177,referenced +12016.2 h
+T08,info,fmtlib/fmt,4177,referenced +14967.0 h
+T08,info,fmtlib/fmt,4177,referenced +16703.3 h
+T08,info,fmtlib/fmt,4178,labeled +2065.3 h
+T08,info,fmtlib/fmt,4180,labeled +10.3 h
+T08,info,fmtlib/fmt,4180,commented +42.7 h
+T08,info,fmtlib/fmt,4180,referenced +5189.5 h
+T08,info,fmtlib/fmt,4180,referenced +5190.7 h
+T08,info,fmtlib/fmt,4180,referenced +5236.0 h
+T08,info,fmtlib/fmt,4181,labeled +0.0 h
+T08,info,fmtlib/fmt,4181,subscribed +13344.9 h
+T08,info,fmtlib/fmt,4181,subscribed +16604.7 h
+T08,info,fmtlib/fmt,4191,labeled +0.0 h
+T08,info,fmtlib/fmt,4192,labeled +0.0 h
+T08,info,fmtlib/fmt,4193,labeled +0.0 h
+T08,info,fmtlib/fmt,4195,labeled +2.8 h
+T08,info,fmtlib/fmt,4196,labeled +0.0 h
+T08,info,fmtlib/fmt,4201,commented +0.0 h
+T08,info,fmtlib/fmt,4201,closed +0.0 h
+T08,info,fmtlib/fmt,4202,labeled +0.0 h
+T08,info,fmtlib/fmt,4202,commented +694.4 h
+T08,info,fmtlib/fmt,4202,commented +699.7 h
+T08,info,fmtlib/fmt,4202,commented +807.2 h
+T08,info,fmtlib/fmt,4202,commented +1085.0 h
+T08,info,fmtlib/fmt,4202,commented +1128.5 h
+T08,info,fmtlib/fmt,4202,subscribed +10253.8 h
+T08,info,fmtlib/fmt,4204,labeled +0.0 h
+T08,info,fmtlib/fmt,4204,commented +16.6 h
+T08,info,fmtlib/fmt,4205,commented +0.0 h
+T08,info,fmtlib/fmt,4205,closed +0.0 h
+T08,info,fmtlib/fmt,4206,commented +0.0 h
+T08,info,fmtlib/fmt,4207,closed +0.0 h
+T08,info,fmtlib/fmt,4207,referenced +0.0 h
+T08,info,fmtlib/fmt,4209,labeled +0.0 h
+T08,info,fmtlib/fmt,4212,commented +0.0 h
+T08,info,fmtlib/fmt,4212,closed +0.0 h
+T08,info,fmtlib/fmt,4212,labeled +0.0 h
+T08,info,fmtlib/fmt,4212,commented +334.5 h
+T08,info,fmtlib/fmt,4212,commented +434.2 h
+T08,info,fmtlib/fmt,4212,commented +477.5 h
+T08,info,fmtlib/fmt,4212,commented +532.1 h
+T08,info,fmtlib/fmt,4214,labeled +0.0 h
+T08,info,fmtlib/fmt,4216,labeled +0.0 h
+T08,info,fmtlib/fmt,4216,commented +11.5 h
+T08,info,fmtlib/fmt,4216,commented +21.7 h
+T08,info,fmtlib/fmt,4216,subscribed +4582.3 h
+T08,info,fmtlib/fmt,4217,commented +0.0 h
+T08,info,fmtlib/fmt,4217,closed +0.0 h
+T08,info,fmtlib/fmt,4217,labeled +1397.2 h
+T08,info,fmtlib/fmt,4218,commented +0.5 h
+T08,info,fmtlib/fmt,4218,mentioned +0.5 h
+T08,info,fmtlib/fmt,4218,subscribed +0.5 h
+T08,info,fmtlib/fmt,4218,labeled +4.7 h
+T08,info,fmtlib/fmt,4218,referenced +203.8 h
+T08,info,fmtlib/fmt,4219,labeled +0.0 h
+T08,info,fmtlib/fmt,4220,commented +15.8 h
+T08,info,fmtlib/fmt,4220,mentioned +15.8 h
+T08,info,fmtlib/fmt,4220,subscribed +15.8 h
+T08,info,fmtlib/fmt,4220,commented +16.8 h
+T08,info,fmtlib/fmt,4220,mentioned +16.8 h
+T08,info,fmtlib/fmt,4220,subscribed +16.8 h
+T08,info,fmtlib/fmt,4227,labeled +0.0 h
+T08,info,fmtlib/fmt,4227,commented +1.0 h
+T08,info,fmtlib/fmt,4227,commented +2.1 h
+T08,info,fmtlib/fmt,4229,referenced +1387.8 h
+T08,info,fmtlib/fmt,4240,labeled +0.0 h
+T08,info,fmtlib/fmt,4240,commented +0.5 h
+T08,info,fmtlib/fmt,4240,commented +61.7 h
+T08,info,fmtlib/fmt,4242,commented +1.5 h
+T08,info,fmtlib/fmt,4242,labeled +794.2 h
+T08,info,fmtlib/fmt,4245,closed +0.0 h
+T08,info,fmtlib/fmt,4247,mentioned +0.0 h
+T08,info,fmtlib/fmt,4247,subscribed +0.0 h
+T08,info,fmtlib/fmt,4247,labeled +4.0 h
+T08,info,fmtlib/fmt,4247,commented +4.5 h
+T08,info,fmtlib/fmt,4249,commented +0.0 h
+T08,info,fmtlib/fmt,4249,closed +0.0 h
+T08,info,fmtlib/fmt,4249,labeled +0.0 h
+T08,info,fmtlib/fmt,4252,labeled +0.0 h
+T08,info,fmtlib/fmt,4252,commented +2.1 h
+T08,info,fmtlib/fmt,4252,commented +2.8 h
+T08,info,fmtlib/fmt,4252,commented +3.1 h
+T08,info,fmtlib/fmt,4252,commented +4.5 h
+T08,info,fmtlib/fmt,4252,commented +4.6 h
+T08,info,fmtlib/fmt,4255,closed +0.0 h
+T08,info,fmtlib/fmt,4263,labeled +0.0 h
+T08,info,fmtlib/fmt,4264,labeled +0.0 h
+T08,info,fmtlib/fmt,4264,referenced +15264.9 h
+T08,info,fmtlib/fmt,4265,labeled +0.0 h
+T08,info,fmtlib/fmt,4268,commented +0.9 h
+T08,info,fmtlib/fmt,4269,labeled +0.0 h
+T08,info,fmtlib/fmt,4273,closed +0.0 h
+T08,info,fmtlib/fmt,4273,labeled +0.0 h
+T08,info,fmtlib/fmt,4274,labeled +0.0 h
+T08,info,fmtlib/fmt,4277,labeled +0.0 h
+T08,info,fmtlib/fmt,4279,commented +1756.0 h
+T08,info,fmtlib/fmt,4279,commented +1810.5 h
+T08,info,fmtlib/fmt,4281,labeled +0.0 h
+T08,info,fmtlib/fmt,4281,commented +22.0 h
+T08,info,fmtlib/fmt,4281,commented +74.7 h
+T08,info,rust-lang/rust,119678,referenced +1.0 h
+T08,info,rust-lang/rust,119678,unsubscribed +1.9 h
+T08,info,rust-lang/rust,119678,referenced +7.3 h
+T08,info,rust-lang/rust,119678,closed +231.5 h
+T08,info,rust-lang/rust,119678,unlabeled +231.5 h
+T08,info,rust-lang/rust,119678,closed +237.7 h
+T08,info,rust-lang/rust,119682,commented +5788.7 h
+T08,info,rust-lang/rust,119682,subscribed +6057.3 h
+T08,info,rust-lang/rust,119682,commented +6747.4 h
+T08,info,rust-lang/rust,119682,mentioned +6747.4 h
+T08,info,rust-lang/rust,119682,subscribed +6747.4 h
+T08,info,rust-lang/rust,119933,unlabeled +0.0 h
+T08,info,rust-lang/rust,119933,unsubscribed +18.8 h
+T08,info,rust-lang/rust,120081,unlabeled +113.0 h
+T08,info,rust-lang/rust,120081,unlabeled +113.0 h
+T08,info,rust-lang/rust,120081,closed +113.0 h
+T08,info,rust-lang/rust,120208,closed +0.0 h
+T08,info,rust-lang/rust,120208,referenced +0.0 h
+T08,info,rust-lang/rust,120224,unsubscribed +0.7 h
+T08,info,rust-lang/rust,120224,unlabeled +14.2 h
+T08,info,rust-lang/rust,120446,unsubscribed +0.2 h
+T08,info,rust-lang/rust,120554,unlabeled +0.0 h
+T08,info,rust-lang/rust,120785,referenced +0.0 h
+T08,info,rust-lang/rust,120940,referenced +0.0 h
+T08,info,rust-lang/rust,120957,mentioned +0.0 h
+T08,info,rust-lang/rust,120957,subscribed +0.0 h
+T08,info,rust-lang/rust,121180,unsubscribed +0.6 h
+T08,info,rust-lang/rust,121463,referenced +0.0 h
+T08,info,rust-lang/rust,121503,closed +0.0 h
+T08,info,rust-lang/rust,121503,unlabeled +81.8 h
+T08,info,rust-lang/rust,121537,referenced +0.0 h
+T08,info,rust-lang/rust,121610,closed +0.0 h
+T08,info,rust-lang/rust,121610,referenced +29.3 h
+T08,info,rust-lang/rust,121610,referenced +12154.6 h
+T08,info,rust-lang/rust,121812,referenced +0.0 h
+T08,info,rust-lang/rust,122146,unlabeled +0.3 h
+T08,info,rust-lang/rust,122146,unlabeled +0.3 h
+T08,info,rust-lang/rust,122398,referenced +24.7 h
+T08,info,rust-lang/rust,122692,unlabeled +0.6 h
+T08,info,rust-lang/rust,122722,referenced +0.0 h
+T08,info,rust-lang/rust,122722,referenced +28.7 h
+T08,info,rust-lang/rust,122722,referenced +692.6 h
+T08,info,rust-lang/rust,122722,referenced +692.6 h
+T08,info,rust-lang/rust,122722,referenced +714.1 h
+T08,info,rust-lang/rust,122722,referenced +714.2 h
+T08,info,rust-lang/rust,122722,referenced +874.8 h
+T08,info,rust-lang/rust,122722,referenced +886.8 h
+T08,info,rust-lang/rust,122722,referenced +886.8 h
+T08,info,rust-lang/rust,122722,referenced +903.8 h
+T08,info,rust-lang/rust,122722,referenced +910.8 h
+T08,info,rust-lang/rust,122722,referenced +910.8 h
+T08,info,rust-lang/rust,122722,referenced +910.8 h
+T08,info,rust-lang/rust,122722,referenced +946.5 h
+T08,info,rust-lang/rust,122722,referenced +946.5 h
+T08,info,rust-lang/rust,122722,referenced +958.8 h
+T08,info,rust-lang/rust,122722,referenced +958.8 h
+T08,info,rust-lang/rust,122722,referenced +1012.7 h
+T08,info,rust-lang/rust,122722,referenced +1053.9 h
+T08,info,rust-lang/rust,122722,referenced +1093.4 h
+T08,info,rust-lang/rust,122722,referenced +2235.4 h
+T08,info,rust-lang/rust,122722,referenced +2391.4 h
+T08,info,rust-lang/rust,122722,referenced +8202.7 h
+T08,info,rust-lang/rust,122722,referenced +8202.7 h
+T08,info,rust-lang/rust,122722,referenced +21857.4 h
+T08,info,rust-lang/rust,122856,closed +0.0 h
+T08,info,rust-lang/rust,122856,referenced +0.0 h
+T08,info,rust-lang/rust,122856,referenced +898.9 h
+T08,info,rust-lang/rust,122871,commented +0.0 h
+T08,info,rust-lang/rust,122871,closed +0.0 h
+T08,info,rust-lang/rust,122871,commented +0.2 h
+T08,info,rust-lang/rust,122871,mentioned +0.2 h
+T08,info,rust-lang/rust,122871,subscribed +0.2 h
+T08,info,rust-lang/rust,122871,commented +0.6 h
+T08,info,rust-lang/rust,122871,commented +23.2 h
+T08,info,rust-lang/rust,123028,closed +0.0 h
+T08,info,rust-lang/rust,123028,referenced +0.0 h
+T08,info,rust-lang/rust,123073,commented +1.0 h
+T08,info,rust-lang/rust,123073,unlabeled +1.0 h
+T08,info,rust-lang/rust,123073,labeled +1.0 h
+T08,info,rust-lang/rust,123073,commented +1.1 h
+T08,info,rust-lang/rust,123151,subscribed +4.5 h
+T08,info,rust-lang/rust,123195,closed +0.1 h
+T08,info,rust-lang/rust,123195,unlabeled +4.0 h
+T08,info,rust-lang/rust,123195,unlabeled +4.0 h
+T08,info,rust-lang/rust,123195,unlabeled +4.0 h
+T08,info,rust-lang/rust,123195,unlabeled +4.0 h
+T08,info,rust-lang/rust,123195,labeled +4.0 h
+T08,info,rust-lang/rust,123195,labeled +4.0 h
+T08,info,rust-lang/rust,123234,referenced +0.0 h
+T08,info,rust-lang/rust,123269,unlabeled +0.0 h
+T08,info,rust-lang/rust,123269,unlabeled +0.0 h
+T08,info,rust-lang/rust,123269,labeled +0.0 h
+T08,info,rust-lang/rust,123418,unsubscribed +0.2 h
+T08,info,rust-lang/rust,123650,closed +0.0 h
+T08,info,rust-lang/rust,123650,referenced +0.0 h
+T08,info,rust-lang/rust,123832,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,123950,unlabeled +10.2 h
+T08,info,rust-lang/rust,123965,referenced +50.0 h
+T08,info,rust-lang/rust,123965,referenced +152.2 h
+T08,info,rust-lang/rust,124054,referenced +0.0 h
+T08,info,rust-lang/rust,124054,referenced +0.1 h
+T08,info,rust-lang/rust,124054,unlabeled +17.3 h
+T08,info,rust-lang/rust,124070,commented +0.3 h
+T08,info,rust-lang/rust,124121,unlabeled +12.4 h
+T08,info,rust-lang/rust,124216,closed +0.0 h
+T08,info,rust-lang/rust,124216,referenced +428.7 h
+T08,info,rust-lang/rust,124216,referenced +446.3 h
+T08,info,rust-lang/rust,124216,referenced +452.2 h
+T08,info,rust-lang/rust,124216,referenced +456.9 h
+T08,info,rust-lang/rust,124216,referenced +466.7 h
+T08,info,rust-lang/rust,124216,referenced +709.7 h
+T08,info,rust-lang/rust,124422,referenced +0.0 h
+T08,info,rust-lang/rust,124513,unlabeled +3.1 h
+T08,info,rust-lang/rust,124651,referenced +117.7 h
+T08,info,rust-lang/rust,124651,referenced +117.8 h
+T08,info,rust-lang/rust,124651,referenced +205.2 h
+T08,info,rust-lang/rust,124651,referenced +205.2 h
+T08,info,rust-lang/rust,125115,commented +7137.1 h
+T08,info,rust-lang/rust,125115,commented +7138.2 h
+T08,info,rust-lang/rust,125115,commented +7144.9 h
+T08,info,rust-lang/rust,125115,commented +7145.2 h
+T08,info,rust-lang/rust,125115,commented +7145.8 h
+T08,info,rust-lang/rust,125295,closed +0.0 h
+T08,info,rust-lang/rust,125299,commented +0.3 h
+T08,info,rust-lang/rust,125299,commented +1.9 h
+T08,info,rust-lang/rust,125299,commented +13.0 h
+T08,info,rust-lang/rust,125299,mentioned +13.0 h
+T08,info,rust-lang/rust,125299,subscribed +13.0 h
+T08,info,rust-lang/rust,125299,subscribed +5802.3 h
+T08,info,rust-lang/rust,125449,closed +0.0 h
+T08,info,rust-lang/rust,125449,commented +0.1 h
+T08,info,rust-lang/rust,125449,commented +0.1 h
+T08,info,rust-lang/rust,125449,unlabeled +26.2 h
+T08,info,rust-lang/rust,125449,labeled +26.2 h
+T08,info,rust-lang/rust,125718,closed +0.0 h
+T08,info,rust-lang/rust,125728,closed +0.0 h
+T08,info,rust-lang/rust,125728,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,125728,referenced +35.0 h
+T08,info,rust-lang/rust,125873,closed +0.0 h
+T08,info,rust-lang/rust,125873,referenced +0.0 h
+T08,info,rust-lang/rust,125977,unlabeled +0.0 h
+T08,info,rust-lang/rust,125977,labeled +0.0 h
+T08,info,rust-lang/rust,125977,labeled +0.0 h
+T08,info,rust-lang/rust,125983,unlabeled +0.0 h
+T08,info,rust-lang/rust,125983,unlabeled +0.0 h
+T08,info,rust-lang/rust,126071,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,126071,referenced +0.0 h
+T08,info,rust-lang/rust,126071,referenced +13.3 h
+T08,info,rust-lang/rust,126071,referenced +14.2 h
+T08,info,rust-lang/rust,126071,referenced +17.7 h
+T08,info,rust-lang/rust,126071,referenced +22.1 h
+T08,info,rust-lang/rust,126233,referenced +0.0 h
+T08,info,rust-lang/rust,126331,closed +0.0 h
+T08,info,rust-lang/rust,126331,commented +0.0 h
+T08,info,rust-lang/rust,126331,unlabeled +12.4 h
+T08,info,rust-lang/rust,126349,closed +0.0 h
+T08,info,rust-lang/rust,126695,referenced +0.0 h
+T08,info,rust-lang/rust,126695,unsubscribed +0.6 h
+T08,info,rust-lang/rust,126695,referenced +239.9 h
+T08,info,rust-lang/rust,126695,milestoned +611.4 h
+T08,info,rust-lang/rust,126751,closed +0.0 h
+T08,info,rust-lang/rust,126889,referenced +0.0 h
+T08,info,rust-lang/rust,127469,unlabeled +6.7 h
+T08,info,rust-lang/rust,127610,commented +1.5 h
+T08,info,rust-lang/rust,127610,commented +1.9 h
+T08,info,rust-lang/rust,127920,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,127920,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,127920,referenced +0.0 h
+T08,info,rust-lang/rust,128199,referenced +0.0 h
+T08,info,rust-lang/rust,128249,referenced +0.0 h
+T08,info,rust-lang/rust,128381,referenced +0.0 h
+T08,info,rust-lang/rust,128381,referenced +1.3 h
+T08,info,rust-lang/rust,128381,referenced +68.3 h
+T08,info,rust-lang/rust,128381,referenced +554.5 h
+T08,info,rust-lang/rust,128676,closed +0.0 h
+T08,info,rust-lang/rust,128676,referenced +0.0 h
+T08,info,rust-lang/rust,128690,closed +0.0 h
+T08,info,rust-lang/rust,128690,referenced +0.0 h
+T08,info,rust-lang/rust,128839,referenced +0.0 h
+T08,info,rust-lang/rust,128839,referenced +20.1 h
+T08,info,rust-lang/rust,128840,unlabeled +0.5 h
+T08,info,rust-lang/rust,128840,unlabeled +0.5 h
+T08,info,rust-lang/rust,128840,unlabeled +0.5 h
+T08,info,rust-lang/rust,128860,unlabeled +8.4 h
+T08,info,rust-lang/rust,128899,commented +0.1 h
+T08,info,rust-lang/rust,128899,unlabeled +10.2 h
+T08,info,rust-lang/rust,128899,referenced +302.9 h
+T08,info,rust-lang/rust,128899,referenced +1171.3 h
+T08,info,rust-lang/rust,128899,referenced +1175.0 h
+T08,info,rust-lang/rust,128940,closed +0.0 h
+T08,info,rust-lang/rust,128940,unlabeled +10.4 h
+T08,info,rust-lang/rust,128940,unlabeled +10.4 h
+T08,info,rust-lang/rust,128940,unlabeled +10.4 h
+T08,info,rust-lang/rust,128940,commented +12.0 h
+T08,info,rust-lang/rust,128940,mentioned +12.0 h
+T08,info,rust-lang/rust,128940,subscribed +12.0 h
+T08,info,rust-lang/rust,128940,commented +13.2 h
+T08,info,rust-lang/rust,128940,commented +13.2 h
+T08,info,rust-lang/rust,128940,commented +13.4 h
+T08,info,rust-lang/rust,129004,mentioned +0.0 h
+T08,info,rust-lang/rust,129004,subscribed +0.0 h
+T08,info,rust-lang/rust,129004,unlabeled +1.6 h
+T08,info,rust-lang/rust,129004,labeled +1.6 h
+T08,info,rust-lang/rust,129004,labeled +1.6 h
+T08,info,rust-lang/rust,129159,unsubscribed +0.0 h
+T08,info,rust-lang/rust,129159,unlabeled +46.9 h
+T08,info,rust-lang/rust,129159,closed +47.4 h
+T08,info,rust-lang/rust,129159,renamed +278.2 h
+T08,info,rust-lang/rust,129159,renamed +278.2 h
+T08,info,rust-lang/rust,129159,renamed +316.7 h
+T08,info,rust-lang/rust,129306,commented +6011.6 h
+T08,info,rust-lang/rust,129306,unsubscribed +6019.1 h
+T08,info,rust-lang/rust,129436,referenced +0.0 h
+T08,info,rust-lang/rust,129436,referenced +27.0 h
+T08,info,rust-lang/rust,129436,referenced +658.9 h
+T08,info,rust-lang/rust,129552,referenced +0.0 h
+T08,info,rust-lang/rust,129552,commented +1.1 h
+T08,info,rust-lang/rust,129552,referenced +8.8 h
+T08,info,rust-lang/rust,129602,unlabeled +3.9 h
+T08,info,rust-lang/rust,129882,referenced +0.0 h
+T08,info,rust-lang/rust,129882,referenced +63.6 h
+T08,info,rust-lang/rust,129882,referenced +63.6 h
+T08,info,rust-lang/rust,129945,closed +0.0 h
+T08,info,rust-lang/rust,129945,referenced +0.0 h
+T08,info,rust-lang/rust,129945,labeled +135.4 h
+T08,info,rust-lang/rust,129945,labeled +135.4 h
+T08,info,rust-lang/rust,129945,subscribed +254.4 h
+T08,info,rust-lang/rust,129945,referenced +1115.7 h
+T08,info,rust-lang/rust,129945,referenced +1132.5 h
+T08,info,rust-lang/rust,129945,referenced +1158.1 h
+T08,info,rust-lang/rust,129945,referenced +1188.0 h
+T08,info,rust-lang/rust,129945,referenced +1199.3 h
+T08,info,rust-lang/rust,129945,subscribed +1326.5 h
+T08,info,rust-lang/rust,129945,referenced +1694.0 h
+T08,info,rust-lang/rust,129945,referenced +1694.6 h
+T08,info,rust-lang/rust,129945,referenced +1697.5 h
+T08,info,rust-lang/rust,129945,referenced +1704.3 h
+T08,info,rust-lang/rust,129945,referenced +1722.9 h
+T08,info,rust-lang/rust,129945,referenced +1723.9 h
+T08,info,rust-lang/rust,129945,referenced +1744.3 h
+T08,info,rust-lang/rust,129945,referenced +1744.4 h
+T08,info,rust-lang/rust,129945,referenced +1744.4 h
+T08,info,rust-lang/rust,129945,referenced +1744.5 h
+T08,info,rust-lang/rust,129945,referenced +1966.6 h
+T08,info,rust-lang/rust,129945,referenced +1973.9 h
+T08,info,rust-lang/rust,129945,referenced +1974.8 h
+T08,info,rust-lang/rust,129945,referenced +1984.5 h
+T08,info,rust-lang/rust,129945,referenced +2032.4 h
+T08,info,rust-lang/rust,129945,referenced +2032.5 h
+T08,info,rust-lang/rust,129945,referenced +2148.0 h
+T08,info,rust-lang/rust,129945,referenced +2148.0 h
+T08,info,rust-lang/rust,130583,referenced +0.0 h
+T08,info,rust-lang/rust,130583,referenced +52.6 h
+T08,info,rust-lang/rust,130583,referenced +1994.1 h
+T08,info,rust-lang/rust,130583,referenced +2186.6 h
+T08,info,rust-lang/rust,130583,referenced +2891.8 h
+T08,info,rust-lang/rust,130583,referenced +2891.8 h
+T08,info,rust-lang/rust,130698,referenced +0.0 h
+T08,info,rust-lang/rust,130698,unlabeled +54.5 h
+T08,info,rust-lang/rust,130774,referenced +2.3 h
+T08,info,rust-lang/rust,130774,referenced +5.7 h
+T08,info,rust-lang/rust,130774,unlabeled +16.8 h
+T08,info,rust-lang/rust,130774,referenced +20.1 h
+T08,info,rust-lang/rust,130774,referenced +11929.2 h
+T08,info,rust-lang/rust,130796,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,130796,referenced +0.0 h
+T08,info,rust-lang/rust,130796,referenced +38.9 h
+T08,info,rust-lang/rust,130974,closed +0.0 h
+T08,info,rust-lang/rust,130974,connected +0.1 h
+T08,info,rust-lang/rust,131064,closed +0.0 h
+T08,info,rust-lang/rust,131064,unlabeled +74.2 h
+T08,info,rust-lang/rust,131064,referenced +179.7 h
+T08,info,rust-lang/rust,131175,unsubscribed +1.2 h
+T08,info,rust-lang/rust,131175,unsubscribed +2.5 h
+T08,info,rust-lang/rust,131254,closed +0.0 h
+T08,info,rust-lang/rust,131283,referenced +0.0 h
+T08,info,rust-lang/rust,131283,referenced +25.7 h
+T08,info,rust-lang/rust,131283,referenced +90.1 h
+T08,info,rust-lang/rust,131295,closed +0.0 h
+T08,info,rust-lang/rust,131295,referenced +0.0 h
+T08,info,rust-lang/rust,131295,referenced +9.4 h
+T08,info,rust-lang/rust,131603,closed +0.0 h
+T08,info,rust-lang/rust,131836,referenced +0.0 h
+T08,info,rust-lang/rust,132117,mentioned +0.0 h
+T08,info,rust-lang/rust,132117,subscribed +0.0 h
+T08,info,rust-lang/rust,132117,unlabeled +0.1 h
+T08,info,rust-lang/rust,132117,unlabeled +0.1 h
+T08,info,rust-lang/rust,132117,unlabeled +0.1 h
+T08,info,rust-lang/rust,132117,unlabeled +0.1 h
+T08,info,rust-lang/rust,132117,labeled +0.1 h
+T08,info,rust-lang/rust,132117,subscribed +2023.7 h
+T08,info,rust-lang/rust,132208,closed +0.0 h
+T08,info,rust-lang/rust,132208,referenced +0.0 h
+T08,info,rust-lang/rust,132305,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,132305,referenced +0.0 h
+T08,info,rust-lang/rust,132585,closed +0.0 h
+T08,info,rust-lang/rust,132585,referenced +0.0 h
+T08,info,rust-lang/rust,132585,referenced +57.4 h
+T08,info,rust-lang/rust,132688,closed +0.4 h
+T08,info,rust-lang/rust,132802,closed +0.0 h
+T08,info,rust-lang/rust,132802,referenced +0.0 h
+T08,info,rust-lang/rust,132802,referenced +75.1 h
+T08,info,rust-lang/rust,132802,referenced +76.3 h
+T08,info,rust-lang/rust,132802,referenced +76.4 h
+T08,info,rust-lang/rust,132802,referenced +77.3 h
+T08,info,rust-lang/rust,132802,referenced +78.6 h
+T08,info,rust-lang/rust,132802,referenced +815.7 h
+T08,info,rust-lang/rust,132802,referenced +1149.5 h
+T08,info,rust-lang/rust,132946,unsubscribed +4.3 h
+T08,info,rust-lang/rust,132959,unlabeled +0.0 h
+T08,info,rust-lang/rust,133009,project_v2_item_status_changed +0.0 h
+T08,info,rust-lang/rust,133009,referenced +0.0 h
+T08,info,rust-lang/rust,133009,unassigned +0.1 h
+T08,info,rust-lang/rust,133139,referenced +248.8 h
+T08,info,rust-lang/rust,133347,referenced +568.5 h
+T08,info,rust-lang/rust,133421,referenced +0.0 h
+T08,info,rust-lang/rust,133421,commented +981.1 h
+T08,info,rust-lang/rust,133421,mentioned +981.1 h
+T08,info,rust-lang/rust,133421,subscribed +981.1 h
+T08,info,rust-lang/rust,133421,labeled +981.1 h
+T08,info,rust-lang/rust,133421,commented +981.2 h
+T08,info,rust-lang/rust,133421,referenced +2505.1 h
+T08,info,rust-lang/rust,133616,unsubscribed +1.9 h
+T08,info,rust-lang/rust,133616,commented +23.8 h
+T08,info,rust-lang/rust,133616,subscribed +145.0 h
+T08,info,rust-lang/rust,133835,unlabeled +0.0 h
+T08,info,rust-lang/rust,133835,labeled +0.0 h
+T08,info,rust-lang/rust,134088,referenced +0.0 h
+T08,info,rust-lang/rust,134088,referenced +24.3 h
+T08,info,rust-lang/rust,134167,closed +0.0 h
+T08,info,rust-lang/rust,134167,subscribed +7110.3 h
+T08,info,rust-lang/rust,134217,referenced +0.0 h
+T08,info,rust-lang/rust,134217,referenced +1.3 h
+T08,info,rust-lang/rust,134298,referenced +0.0 h
+T08,info,rust-lang/rust,134466,referenced +0.0 h
+T08,info,rust-lang/rust,134485,referenced +0.0 h
+T08,info,rust-lang/rust,134485,referenced +46.9 h
+T08,info,rust-lang/rust,134596,unlabeled +0.9 h
+T08,info,rust-lang/rust,134596,unlabeled +0.9 h
+T08,info,rust-lang/rust,134596,unlabeled +0.9 h
+T08,info,rust-lang/rust,134596,unlabeled +0.9 h
+T08,info,rust-lang/rust,134596,unlabeled +0.9 h
+T08,info,rust-lang/rust,134596,labeled +2.8 h
+T09,warning,rust-lang/rust,119678,+855718 s
+T09,warning,rust-lang/rust,120081,+406763 s
+T09,warning,rust-lang/rust,123195,+497 s
+T09,warning,rust-lang/rust,125449,+15 s
+T09,warning,rust-lang/rust,129159,+170586 s
+T09,warning,rust-lang/rust,132688,+1404 s
+T09,warning,rust-lang/rust,134167,+77 s
+T11,warning,rust-lang/rust,119678,"closed=3, reopened=0"
+T11,warning,rust-lang/rust,120081,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,120208,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,123195,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,124054,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,125449,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,129159,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,132688,"closed=2, reopened=0"
+T11,warning,rust-lang/rust,134167,"closed=2, reopened=0"
+T15,info,fmtlib/fmt,3788,2024-01-04T18:35:56Z
+T15,info,fmtlib/fmt,3795,2024-01-10T17:15:40Z
+T15,info,fmtlib/fmt,3796,2024-01-11T00:18:12Z
+T15,info,fmtlib/fmt,3796,2024-01-12T14:57:47Z
+T15,info,fmtlib/fmt,3799,2024-01-10T18:37:55Z
+T15,info,fmtlib/fmt,3802,2024-01-10T20:23:37Z
+T15,info,fmtlib/fmt,3802,2024-05-06T14:52:20Z
+T15,info,fmtlib/fmt,3803,2024-01-11T10:44:01Z
+T15,info,fmtlib/fmt,3803,2024-01-12T15:32:07Z
+T15,info,fmtlib/fmt,3811,2024-01-16T21:54:37Z
+T15,info,fmtlib/fmt,3815,2025-04-12T15:59:47Z
+T15,info,fmtlib/fmt,3816,2024-01-18T13:20:42Z
+T15,info,fmtlib/fmt,3817,2024-01-20T00:21:43Z
+T15,info,fmtlib/fmt,3818,2024-01-19T16:14:49Z
+T15,info,fmtlib/fmt,3823,2024-01-23T16:28:49Z
+T15,info,fmtlib/fmt,3827,2024-01-25T19:45:59Z
+T15,info,fmtlib/fmt,3829,2024-01-27T16:00:17Z
+T15,info,fmtlib/fmt,3830,2024-01-29T16:00:20Z
+T15,info,fmtlib/fmt,3835,2024-02-10T00:09:13Z
+T15,info,fmtlib/fmt,3838,2024-02-01T20:28:07Z
+T15,info,fmtlib/fmt,3839,2024-02-02T23:37:06Z
+T15,info,fmtlib/fmt,3839,2024-05-21T18:49:25Z
+T15,info,fmtlib/fmt,3840,2024-02-05T02:58:45Z
+T15,info,fmtlib/fmt,3842,2024-02-07T16:27:08Z
+T15,info,fmtlib/fmt,3847,2024-02-10T16:30:19Z
+T15,info,fmtlib/fmt,3848,2024-02-10T14:54:59Z
+T15,info,fmtlib/fmt,3849,2024-02-12T14:25:23Z
+T15,info,fmtlib/fmt,3851,2024-02-12T14:24:22Z
+T15,info,fmtlib/fmt,3854,2024-02-19T18:19:58Z
+T15,info,fmtlib/fmt,3855,2024-02-17T23:12:45Z
+T15,info,fmtlib/fmt,3857,2024-03-07T18:51:47Z
+T15,info,fmtlib/fmt,3858,2024-02-25T15:09:35Z
+T15,info,fmtlib/fmt,3860,2026-09-02T17:54:24Z
+T15,info,fmtlib/fmt,3861,2024-02-21T14:04:57Z
+T15,info,fmtlib/fmt,3862,2024-02-23T14:23:29Z
+T15,info,fmtlib/fmt,3869,2024-02-27T14:07:42Z
+T15,info,fmtlib/fmt,3870,2024-02-27T14:09:38Z
+T15,info,fmtlib/fmt,3871,2024-02-28T15:18:29Z
+T15,info,fmtlib/fmt,3872,2024-02-27T21:11:06Z
+T15,info,fmtlib/fmt,3874,2024-02-29T18:52:15Z
+T15,info,fmtlib/fmt,3877,2024-03-02T02:38:01Z
+T15,info,fmtlib/fmt,3879,2024-03-04T14:14:29Z
+T15,info,fmtlib/fmt,3881,2024-03-20T00:56:24Z
+T15,info,fmtlib/fmt,3884,2024-03-10T17:39:17Z
+T15,info,fmtlib/fmt,3885,2024-04-03T23:17:54Z
+T15,info,fmtlib/fmt,3886,2024-03-17T22:26:58Z
+T15,info,fmtlib/fmt,3888,2024-03-13T17:49:17Z
+T15,info,fmtlib/fmt,3889,2024-03-13T23:06:07Z
+T15,info,fmtlib/fmt,3893,2024-03-13T17:48:19Z
+T15,info,fmtlib/fmt,3898,2024-03-16T22:47:11Z
+T15,info,fmtlib/fmt,3898,2024-03-18T00:20:23Z
+T15,info,fmtlib/fmt,3903,2024-03-21T20:46:30Z
+T15,info,fmtlib/fmt,3904,2024-03-22T21:07:05Z
+T15,info,fmtlib/fmt,3908,2024-03-27T14:05:53Z
+T15,info,fmtlib/fmt,3914,2024-08-28T14:15:23Z
+T15,info,fmtlib/fmt,3919,2024-04-03T22:18:04Z
+T15,info,fmtlib/fmt,3921,2024-04-10T18:50:41Z
+T15,info,fmtlib/fmt,3922,2024-04-06T18:42:45Z
+T15,info,fmtlib/fmt,3925,2024-04-17T15:32:03Z
+T15,info,fmtlib/fmt,3926,2024-04-19T16:33:17Z
+T15,info,fmtlib/fmt,3929,2024-04-10T15:48:52Z
+T15,info,fmtlib/fmt,3932,2024-04-15T16:04:21Z
+T15,info,fmtlib/fmt,3934,2024-04-19T16:44:08Z
+T15,info,fmtlib/fmt,3935,2024-04-16T20:30:17Z
+T15,info,fmtlib/fmt,3936,2024-04-16T13:24:20Z
+T15,info,fmtlib/fmt,3939,2024-04-19T16:04:53Z
+T15,info,fmtlib/fmt,3940,2024-04-19T14:50:18Z
+T15,info,fmtlib/fmt,3942,2024-04-22T20:41:16Z
+T15,info,fmtlib/fmt,3947,2024-05-07T15:36:55Z
+T15,info,fmtlib/fmt,3948,2024-05-02T16:36:22Z
+T15,info,fmtlib/fmt,3952,2024-05-09T13:26:36Z
+T15,info,fmtlib/fmt,3953,2024-05-08T19:28:16Z
+T15,info,fmtlib/fmt,3954,2024-05-11T14:03:23Z
+T15,info,fmtlib/fmt,3956,2024-05-12T16:05:37Z
+T15,info,fmtlib/fmt,3957,2024-05-13T13:36:22Z
+T15,info,fmtlib/fmt,3959,2024-05-14T23:12:50Z
+T15,info,fmtlib/fmt,3969,2024-05-22T07:41:16Z
+T15,info,fmtlib/fmt,3977,2024-05-25T15:48:37Z
+T15,info,fmtlib/fmt,3987,2024-06-02T16:03:28Z
+T15,info,fmtlib/fmt,3989,2024-06-03T06:57:31Z
+T15,info,fmtlib/fmt,3990,2024-06-06T04:01:43Z
+T15,info,fmtlib/fmt,3992,2024-06-22T14:44:50Z
+T15,info,fmtlib/fmt,3993,2024-06-07T13:25:08Z
+T15,info,fmtlib/fmt,4000,2024-06-09T13:43:40Z
+T15,info,fmtlib/fmt,4003,2024-06-09T13:40:32Z
+T15,info,fmtlib/fmt,4007,2024-08-29T02:00:14Z
+T15,info,fmtlib/fmt,4011,2024-06-13T19:17:47Z
+T15,info,fmtlib/fmt,4014,2024-06-13T19:16:00Z
+T15,info,fmtlib/fmt,4014,2024-07-03T20:44:18Z
+T15,info,fmtlib/fmt,4026,2024-06-18T18:55:15Z
+T15,info,fmtlib/fmt,4028,2024-06-19T14:47:50Z
+T15,info,fmtlib/fmt,4030,2024-08-18T13:48:14Z
+T15,info,fmtlib/fmt,4031,2024-06-23T13:30:49Z
+T15,info,fmtlib/fmt,4033,2024-07-22T21:13:45Z
+T15,info,fmtlib/fmt,4035,2024-06-26T13:35:59Z
+T15,info,fmtlib/fmt,4036,2024-07-14T16:51:50Z
+T15,info,fmtlib/fmt,4037,2024-06-27T13:40:21Z
+T15,info,fmtlib/fmt,4044,2024-07-04T15:58:31Z
+T15,info,fmtlib/fmt,4045,2024-07-01T18:38:44Z
+T15,info,fmtlib/fmt,4046,2024-07-01T21:37:04Z
+T15,info,fmtlib/fmt,4049,2024-07-10T15:35:07Z
+T15,info,fmtlib/fmt,4051,2024-07-05T03:04:49Z
+T15,info,fmtlib/fmt,4052,2024-07-06T13:03:28Z
+T15,info,fmtlib/fmt,4052,2024-07-06T21:48:39Z
+T15,info,fmtlib/fmt,4054,2024-07-08T21:25:25Z
+T15,info,fmtlib/fmt,4058,2024-07-08T02:53:14Z
+T15,info,fmtlib/fmt,4059,2024-07-08T13:26:17Z
+T15,info,fmtlib/fmt,4064,2024-07-09T15:24:44Z
+T15,info,fmtlib/fmt,4067,2024-07-12T17:22:15Z
+T15,info,fmtlib/fmt,4068,2024-07-11T15:58:26Z
+T15,info,fmtlib/fmt,4070,2024-07-14T20:21:41Z
+T15,info,fmtlib/fmt,4071,2024-07-13T13:44:49Z
+T15,info,fmtlib/fmt,4073,2024-07-17T17:26:06Z
+T15,info,fmtlib/fmt,4075,2024-07-17T13:39:13Z
+T15,info,fmtlib/fmt,4076,2024-07-17T13:40:08Z
+T15,info,fmtlib/fmt,4078,2024-07-18T23:07:39Z
+T15,info,fmtlib/fmt,4080,2024-07-20T14:07:39Z
+T15,info,fmtlib/fmt,4085,2024-07-24T13:36:04Z
+T15,info,fmtlib/fmt,4088,2024-08-01T17:32:22Z
+T15,info,fmtlib/fmt,4091,2024-07-29T23:08:26Z
+T15,info,fmtlib/fmt,4092,2024-07-29T16:18:32Z
+T15,info,fmtlib/fmt,4094,2024-07-30T14:27:29Z
+T15,info,fmtlib/fmt,4101,2024-08-01T23:28:26Z
+T15,info,fmtlib/fmt,4102,2024-08-03T14:13:53Z
+T15,info,fmtlib/fmt,4105,2024-08-03T13:24:10Z
+T15,info,fmtlib/fmt,4106,2024-08-03T14:18:53Z
+T15,info,fmtlib/fmt,4108,2025-01-15T02:49:23Z
+T15,info,fmtlib/fmt,4111,2024-08-07T17:53:54Z
+T15,info,fmtlib/fmt,4112,2024-08-08T13:32:23Z
+T15,info,fmtlib/fmt,4113,2024-08-09T16:35:36Z
+T15,info,fmtlib/fmt,4114,2024-08-09T13:40:33Z
+T15,info,fmtlib/fmt,4119,2024-08-14T13:51:41Z
+T15,info,fmtlib/fmt,4120,2024-08-15T03:12:09Z
+T15,info,fmtlib/fmt,4121,2024-08-15T13:21:40Z
+T15,info,fmtlib/fmt,4122,2024-08-15T13:25:56Z
+T15,info,fmtlib/fmt,4123,2026-01-30T14:39:01Z
+T15,info,fmtlib/fmt,4124,2026-01-05T00:22:08Z
+T15,info,fmtlib/fmt,4125,2024-08-24T15:03:52Z
+T15,info,fmtlib/fmt,4128,2024-08-23T17:09:39Z
+T15,info,fmtlib/fmt,4129,2024-08-28T18:25:48Z
+T15,info,fmtlib/fmt,4134,2024-08-29T13:59:44Z
+T15,info,fmtlib/fmt,4135,2024-08-29T14:10:37Z
+T15,info,fmtlib/fmt,4136,2024-08-29T14:15:27Z
+T15,info,fmtlib/fmt,4137,2024-08-29T14:17:07Z
+T15,info,fmtlib/fmt,4139,2024-08-30T17:23:32Z
+T15,info,fmtlib/fmt,4144,2024-09-03T23:32:07Z
+T15,info,fmtlib/fmt,4144,2024-09-04T13:50:21Z
+T15,info,fmtlib/fmt,4146,2024-09-03T17:41:16Z
+T15,info,fmtlib/fmt,4147,2024-09-04T01:33:23Z
+T15,info,fmtlib/fmt,4147,2024-09-04T14:44:21Z
+T15,info,fmtlib/fmt,4149,2024-11-14T16:14:12Z
+T15,info,fmtlib/fmt,4150,2024-09-04T15:53:51Z
+T15,info,fmtlib/fmt,4150,2024-09-04T18:57:50Z
+T15,info,fmtlib/fmt,4153,2024-09-05T16:44:52Z
+T15,info,fmtlib/fmt,4157,2024-09-09T14:35:01Z
+T15,info,fmtlib/fmt,4158,2024-09-11T15:21:09Z
+T15,info,fmtlib/fmt,4160,2024-09-14T14:55:58Z
+T15,info,fmtlib/fmt,4162,2024-09-15T16:00:35Z
+T15,info,fmtlib/fmt,4165,2024-09-19T02:04:45Z
+T15,info,fmtlib/fmt,4172,2024-09-22T11:30:10Z
+T15,info,fmtlib/fmt,4174,2024-09-22T15:04:21Z
+T15,info,fmtlib/fmt,4175,2024-09-25T14:21:50Z
+T15,info,fmtlib/fmt,4177,2024-09-28T15:11:13Z
+T15,info,fmtlib/fmt,4178,2024-09-29T17:25:48Z
+T15,info,fmtlib/fmt,4180,2024-10-01T03:06:13Z
+T15,info,fmtlib/fmt,4181,2024-10-02T13:51:33Z
+T15,info,fmtlib/fmt,4190,2024-11-15T21:02:00Z
+T15,info,fmtlib/fmt,4191,2024-10-06T17:28:29Z
+T15,info,fmtlib/fmt,4192,2024-10-08T13:33:39Z
+T15,info,fmtlib/fmt,4193,2024-10-09T15:23:41Z
+T15,info,fmtlib/fmt,4195,2024-10-13T01:03:00Z
+T15,info,fmtlib/fmt,4195,2024-10-13T10:56:31Z
+T15,info,fmtlib/fmt,4196,2024-10-13T13:47:56Z
+T15,info,fmtlib/fmt,4201,2024-10-19T15:40:21Z
+T15,info,fmtlib/fmt,4202,2024-10-16T17:01:33Z
+T15,info,fmtlib/fmt,4203,2024-10-20T17:28:01Z
+T15,info,fmtlib/fmt,4204,2024-10-19T14:33:44Z
+T15,info,fmtlib/fmt,4205,2024-10-20T16:20:52Z
+T15,info,fmtlib/fmt,4206,2024-10-26T16:24:33Z
+T15,info,fmtlib/fmt,4207,2024-10-20T13:47:54Z
+T15,info,fmtlib/fmt,4207,2024-10-23T17:43:57Z
+T15,info,fmtlib/fmt,4209,2024-10-21T15:44:30Z
+T15,info,fmtlib/fmt,4212,2024-10-22T13:38:35Z
+T15,info,fmtlib/fmt,4214,2024-10-24T13:19:03Z
+T15,info,fmtlib/fmt,4216,2024-10-26T16:22:17Z
+T15,info,fmtlib/fmt,4217,2024-10-27T13:55:44Z
+T15,info,fmtlib/fmt,4218,2024-10-29T10:09:00Z
+T15,info,fmtlib/fmt,4219,2024-10-29T15:25:25Z
+T15,info,fmtlib/fmt,4220,2024-11-09T15:45:21Z
+T15,info,fmtlib/fmt,4227,2024-11-04T14:52:56Z
+T15,info,fmtlib/fmt,4229,2024-11-09T19:19:26Z
+T15,info,fmtlib/fmt,4234,2024-11-10T17:18:34Z
+T15,info,fmtlib/fmt,4237,2026-08-30T17:17:02Z
+T15,info,fmtlib/fmt,4240,2024-11-19T08:22:55Z
+T15,info,fmtlib/fmt,4242,2024-11-21T17:03:14Z
+T15,info,fmtlib/fmt,4245,2024-11-29T09:25:36Z
+T15,info,fmtlib/fmt,4247,2024-11-30T10:29:10Z
+T15,info,fmtlib/fmt,4249,2024-12-02T16:26:42Z
+T15,info,fmtlib/fmt,4252,2024-12-04T15:08:35Z
+T15,info,fmtlib/fmt,4255,2026-03-03T02:42:50Z
+T15,info,fmtlib/fmt,4257,2024-12-07T14:46:26Z
+T15,info,fmtlib/fmt,4263,2024-12-21T16:32:54Z
+T15,info,fmtlib/fmt,4264,2024-12-12T16:46:05Z
+T15,info,fmtlib/fmt,4265,2024-12-22T18:34:50Z
+T15,info,fmtlib/fmt,4268,2026-01-30T18:33:40Z
+T15,info,fmtlib/fmt,4269,2024-12-18T22:16:08Z
+T15,info,fmtlib/fmt,4272,2025-05-25T15:42:48Z
+T15,info,fmtlib/fmt,4273,2024-12-26T03:37:47Z
+T15,info,fmtlib/fmt,4274,2024-12-26T02:13:47Z
+T15,info,fmtlib/fmt,4277,2024-12-27T16:56:15Z
+T15,info,fmtlib/fmt,4279,2025-12-06T10:23:19Z
+T15,info,fmtlib/fmt,4281,2024-12-30T17:27:47Z
+T15,info,rust-lang/rust,119520,2024-03-08T09:33:01Z
+T15,info,rust-lang/rust,119678,2024-01-07T01:51:34Z
+T15,info,rust-lang/rust,119678,2024-01-16T23:33:32Z
+T15,info,rust-lang/rust,119682,2024-04-05T05:38:22Z
+T15,info,rust-lang/rust,120049,2024-01-17T13:21:45Z
+T15,info,rust-lang/rust,120081,2024-01-18T02:57:24Z
+T15,info,rust-lang/rust,120208,2024-01-22T18:22:01Z
+T15,info,rust-lang/rust,120208,2024-01-22T18:22:02Z
+T15,info,rust-lang/rust,120554,2024-03-27T13:51:24Z
+T15,info,rust-lang/rust,120581,2026-08-19T21:09:24Z
+T15,info,rust-lang/rust,120785,2024-03-01T21:34:03Z
+T15,info,rust-lang/rust,120940,2024-02-12T19:44:07Z
+T15,info,rust-lang/rust,121094,2024-02-15T23:26:27Z
+T15,info,rust-lang/rust,121180,2024-03-02T00:05:42Z
+T15,info,rust-lang/rust,121245,2024-04-07T05:41:03Z
+T15,info,rust-lang/rust,121463,2024-04-22T12:04:33Z
+T15,info,rust-lang/rust,121503,2024-02-26T12:06:14Z
+T15,info,rust-lang/rust,121537,2024-03-17T02:26:52Z
+T15,info,rust-lang/rust,121610,2024-03-17T16:45:20Z
+T15,info,rust-lang/rust,121610,2024-09-14T23:46:55Z
+T15,info,rust-lang/rust,121812,2024-03-01T21:34:04Z
+T15,info,rust-lang/rust,121986,2024-03-05T15:28:28Z
+T15,info,rust-lang/rust,122009,2024-03-05T10:47:07Z
+T15,info,rust-lang/rust,122146,2024-04-15T04:27:48Z
+T15,info,rust-lang/rust,122398,2024-04-18T04:34:25Z
+T15,info,rust-lang/rust,122722,2024-03-24T04:30:38Z
+T15,info,rust-lang/rust,122856,2025-02-01T22:52:34Z
+T15,info,rust-lang/rust,122871,2024-09-08T21:52:01Z
+T15,info,rust-lang/rust,123028,2024-03-27T00:26:30Z
+T15,info,rust-lang/rust,123073,2024-03-26T03:22:11Z
+T15,info,rust-lang/rust,123151,2025-06-13T06:32:21Z
+T15,info,rust-lang/rust,123195,2024-03-29T18:44:22Z
+T15,info,rust-lang/rust,123234,2024-04-16T21:58:33Z
+T15,info,rust-lang/rust,123273,2024-04-23T18:51:55Z
+T15,info,rust-lang/rust,123304,2024-05-01T00:31:15Z
+T15,info,rust-lang/rust,123650,2024-04-09T14:14:08Z
+T15,info,rust-lang/rust,123832,2024-10-09T06:49:28Z
+T15,info,rust-lang/rust,123950,2024-04-15T03:08:58Z
+T15,info,rust-lang/rust,123965,2024-04-21T03:07:45Z
+T15,info,rust-lang/rust,124054,2024-04-17T18:30:06Z
+T15,info,rust-lang/rust,124054,2024-04-17T18:30:06Z
+T15,info,rust-lang/rust,124121,2024-04-18T15:33:25Z
+T15,info,rust-lang/rust,124216,2026-10-10T21:59:19Z
+T15,info,rust-lang/rust,124422,2024-05-01T20:09:26Z
+T15,info,rust-lang/rust,124651,2024-05-08T03:00:20Z
+T15,info,rust-lang/rust,125115,2024-05-15T02:26:32Z
+T15,info,rust-lang/rust,125190,2024-06-17T16:05:14Z
+T15,info,rust-lang/rust,125299,2024-05-20T12:55:23Z
+T15,info,rust-lang/rust,125449,2024-05-23T16:06:08Z
+T15,info,rust-lang/rust,125578,2024-07-03T18:50:59Z
+T15,info,rust-lang/rust,125718,2025-01-13T13:04:48Z
+T15,info,rust-lang/rust,125728,2024-06-11T18:15:14Z
+T15,info,rust-lang/rust,125873,2024-08-08T21:49:42Z
+T15,info,rust-lang/rust,125888,2024-07-11T14:07:54Z
+T15,info,rust-lang/rust,126071,2024-06-07T00:35:06Z
+T15,info,rust-lang/rust,126181,2026-08-14T14:26:12Z
+T15,info,rust-lang/rust,126233,2024-06-14T04:53:58Z
+T15,info,rust-lang/rust,126349,2024-11-09T21:35:28Z
+T15,info,rust-lang/rust,126695,2025-08-30T14:16:04Z
+T15,info,rust-lang/rust,126751,2024-11-18T23:35:33Z
+T15,info,rust-lang/rust,126889,2024-07-26T03:35:29Z
+T15,info,rust-lang/rust,127080,2024-07-31T16:20:08Z
+T15,info,rust-lang/rust,127218,2025-02-28T16:04:07Z
+T15,info,rust-lang/rust,127469,2024-07-07T20:46:02Z
+T15,info,rust-lang/rust,127610,2024-07-12T15:01:28Z
+T15,info,rust-lang/rust,127920,2024-07-21T03:01:55Z
+T15,info,rust-lang/rust,128199,2024-08-25T08:11:13Z
+T15,info,rust-lang/rust,128249,2024-08-07T00:45:01Z
+T15,info,rust-lang/rust,128381,2025-11-28T08:16:28Z
+T15,info,rust-lang/rust,128676,2024-08-07T00:45:01Z
+T15,info,rust-lang/rust,128690,2024-08-14T06:42:22Z
+T15,info,rust-lang/rust,128839,2025-05-30T08:54:15Z
+T15,info,rust-lang/rust,128899,2024-08-11T23:00:52Z
+T15,info,rust-lang/rust,129004,2024-08-12T13:47:08Z
+T15,info,rust-lang/rust,129159,2024-08-18T03:39:40Z
+T15,info,rust-lang/rust,129436,2026-07-11T08:28:36Z
+T15,info,rust-lang/rust,129552,2024-08-28T20:17:23Z
+T15,info,rust-lang/rust,129602,2024-08-30T07:29:19Z
+T15,info,rust-lang/rust,129682,2024-10-19T00:37:57Z
+T15,info,rust-lang/rust,129882,2025-07-29T13:36:53Z
+T15,info,rust-lang/rust,129945,2024-12-11T21:48:57Z
+T15,info,rust-lang/rust,130449,2024-09-27T20:13:14Z
+T15,info,rust-lang/rust,130583,2025-09-29T08:42:46Z
+T15,info,rust-lang/rust,130698,2024-10-15T07:35:36Z
+T15,info,rust-lang/rust,130796,2024-10-15T14:20:31Z
+T15,info,rust-lang/rust,130974,2026-10-19T16:17:14Z
+T15,info,rust-lang/rust,131064,2024-10-07T03:20:59Z
+T15,info,rust-lang/rust,131175,2024-10-02T21:33:58Z
+T15,info,rust-lang/rust,131248,2025-01-20T21:51:12Z
+T15,info,rust-lang/rust,131251,2025-01-20T21:48:24Z
+T15,info,rust-lang/rust,131254,2025-01-20T21:47:49Z
+T15,info,rust-lang/rust,131283,2025-03-30T02:19:37Z
+T15,info,rust-lang/rust,131295,2025-11-02T19:42:25Z
+T15,info,rust-lang/rust,131450,2024-10-09T14:11:16Z
+T15,info,rust-lang/rust,131554,2025-01-20T21:45:33Z
+T15,info,rust-lang/rust,131836,2024-10-19T19:57:53Z
+T15,info,rust-lang/rust,132208,2024-12-19T14:24:10Z
+T15,info,rust-lang/rust,132305,2024-11-14T14:13:36Z
+T15,info,rust-lang/rust,132585,2024-11-09T14:52:52Z
+T15,info,rust-lang/rust,132688,2024-11-06T15:44:09Z
+T15,info,rust-lang/rust,132802,2026-06-30T08:39:50Z
+T15,info,rust-lang/rust,132834,2025-06-21T23:02:33Z
+T15,info,rust-lang/rust,132946,2025-01-20T21:29:25Z
+T15,info,rust-lang/rust,133009,2024-11-14T14:13:35Z
+T15,info,rust-lang/rust,133333,2025-08-22T11:27:57Z
+T15,info,rust-lang/rust,133347,2025-02-15T17:15:40Z
+T15,info,rust-lang/rust,133421,2024-11-27T00:41:33Z
+T15,info,rust-lang/rust,133616,2024-12-02T18:28:25Z
+T15,info,rust-lang/rust,133740,2025-04-21T19:02:37Z
+T15,info,rust-lang/rust,134088,2025-08-25T13:49:29Z
+T15,info,rust-lang/rust,134217,2025-06-26T02:49:49Z
+T15,info,rust-lang/rust,134298,2024-12-16T11:05:04Z
+T15,info,rust-lang/rust,134466,2025-04-02T00:34:59Z
+T15,info,rust-lang/rust,134485,2024-12-26T23:44:01Z
+T15,info,rust-lang/rust,134596,2024-12-30T14:42:31Z
+T15,info,rust-lang/rust,134596,2025-01-01T00:03:27Z

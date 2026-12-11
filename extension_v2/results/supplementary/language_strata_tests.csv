@@ -1,0 +1,4 @@
+metric (repository-level),repositories,strata,H,p,epsilon_squared,note,p_holm
+median_lifetime_closed_h,24,6,3.530000000000001,0.6188531881837624,0.0,exploratory; n = 4 repositories per stratum,1.0
+median_event_count_closed,24,6,2.545040035587186,0.7696972007139283,0.0,exploratory; n = 4 repositories per stratum,1.0
+share_not_planned,24,6,7.090582862113968,0.21399024970387426,0.1161434923396649,exploratory; n = 4 repositories per stratum,0.6419707491116228

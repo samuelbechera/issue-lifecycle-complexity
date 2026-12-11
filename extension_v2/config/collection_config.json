@@ -1,0 +1,20 @@
+{
+  "config_version": 2,
+  "criteria_version": "selection_criteria_v2.md",
+  "cohort_start_utc": "2024-01-01T00:00:00Z",
+  "cohort_end_utc": "2024-12-31T23:59:59Z",
+  "max_issues_per_repository": 200,
+  "random_seed": 20261112,
+  "api_base": "https://api.github.com",
+  "api_version": "2022-11-28",
+  "per_page": 100,
+  "search_max_results_per_query": 1000,
+  "min_interval_seconds": {"core": 0.75, "search": 3.0},
+  "max_attempts": 8,
+  "backoff_base_seconds": 2.0,
+  "backoff_cap_seconds": 300.0,
+  "rate_limit_safety_margin": 5,
+  "request_timeout_seconds": 30,
+  "known_bot_logins": ["bors", "rustbot", "rust-highfive", "rust-timer", "rfcbot", "rust-rfcbot", "rust-log-analyzer", "triagebot", "gopherbot", "typescript-bot", "angular-robot", "spring-projects-issues", "elasticsearchmachine", "elasticmachine", "dependabot", "renovate", "codecov", "stale", "github-actions"],
+  "bot_login_patterns": ["\\[bot\\]$"]
+}

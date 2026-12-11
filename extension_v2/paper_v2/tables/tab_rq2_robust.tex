@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\caption{Effect of issue type on lifecycle complexity under alternative classifications (closed issues, types with $n\geq20$)}
+\label{tab:rq2robust}
+\centering
+\footnotesize
+\begin{tabular}{|l|r|r|r|r|c|c|c|}
+\hline
+\textbf{Classification} & \textbf{$n$} & \textbf{$\eta^2_H$} & \textbf{$\eta^2_H$ no-lab.} & \textbf{Part.\ $\eta^2$} & \textbf{RR Question/Bug} & \textbf{RR Feature/Bug} & \textbf{RR Feature/Bug, no-lab.} \\
+\hline
+Consensus A$=$B, F/E merged$^{\ast}$ & 2\,542 & 0.057 & 0.013 & 0.010 & 0.85 (0.75-0.95)$^{\dagger}$ & 0.83 (0.71-0.97)$^{\dagger}$ & 0.81 (0.72-0.92)$^{\dagger}$ \\
+Classifier A, F/E merged & 2\,706 & 0.060 & 0.013 & 0.010 & 0.83 (0.73-0.94)$^{\dagger}$ & 0.79 (0.61-1.02) & 0.79 (0.68-0.92)$^{\dagger}$ \\
+Classifier B, F/E merged & 2\,835 & 0.057 & 0.011 & 0.011 & 0.81 (0.72-0.92)$^{\dagger}$ & 0.90 (0.76-1.06) & 0.96 (0.79-1.16) \\
+Classifier A, fine types & 2\,706 & 0.062 & 0.013 & 0.010 & 0.83 (0.73-0.94)$^{\dagger}$ & 0.79 (0.62-1.00)$^{\dagger}$ & 0.78 (0.62-0.98)$^{\dagger}$ \\
+Classifier B, fine types & 2\,835 & 0.058 & 0.011 & 0.012 & 0.81 (0.72-0.92)$^{\dagger}$ & 0.92 (0.77-1.10) & 1.03 (0.80-1.32) \\
+Consensus A$=$B, fine types & 2\,538 & 0.060 & 0.014 & 0.010 & 0.85 (0.75-0.95)$^{\dagger}$ & 0.81 (0.66-0.99)$^{\dagger}$ & 0.79 (0.62-1.01) \\
+\hline
+\multicolumn{8}{p{0.9\textwidth}}{\scriptsize $^{\ast}$Primary classification. $\eta^2_H$: Kruskal-Wallis effect size ignoring repositories; Part.\ $\eta^2$: share of rank variance explained by type within repositories (stratified test), both for \textit{event\_count}; no-lab.: \textit{event\_count} without label events. RR: rate ratio of \textit{event\_count} from a Poisson GEE clustered by repository and adjusted for $\log(1+\mathrm{lifetime})$, with 95\% robust CI; $^{\dagger}$CI excludes 1. Feature: Feature/Enhancement in the merged rows, Feature alone in the fine-type rows.}
+\end{tabular}
+\end{table*}

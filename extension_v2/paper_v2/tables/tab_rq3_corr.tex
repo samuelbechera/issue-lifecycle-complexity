@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\caption{Spearman correlation of complexity with lifetime (closed issues, $n=4\,827$)}
+\label{tab:rq3corr}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|l|r|c|c|}
+\hline
+\textbf{Metric} & \textbf{$\rho$} & \textbf{Repo.\ boot.\ CI} & \textbf{Random-eff.\ $\rho$ (CI)} \\
+\hline
+Event count & 0.53 & 0.47-0.58 & 0.51 (0.43-0.57) \\
+Distinct event types & 0.38 & 0.30-0.45 & 0.36 (0.28-0.43) \\
+Event count, no label events & 0.48 & 0.41-0.54 & n/a \\
+Event count, no bot events & 0.49 & 0.44-0.54 & n/a \\
+Comment count & 0.45 & 0.38-0.52 & n/a \\
+\hline
+\multicolumn{4}{p{0.92\columnwidth}}{\scriptsize Repo.\ boot.\ CI: 95\% repository-cluster bootstrap. Random-eff.: random-effects pooling of the 30 per-repository coefficients (one repository with nine issues has too few closed issues and is omitted). All Holm-adjusted $p<10^{-15}$.}
+\end{tabular}
+\end{table}

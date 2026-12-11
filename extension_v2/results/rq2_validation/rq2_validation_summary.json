@@ -1,0 +1,83 @@
+{
+ "agreement": [
+  {
+   "comparison": "A (extended) vs B (all issues, incl. Unknown)",
+   "n": 5682,
+   "percent_agreement": 0.9063709961281239,
+   "cohen_kappa": 0.8679577132561226,
+   "kappa_ci95_repo_bootstrap": "0.813\u20130.910"
+  },
+  {
+   "comparison": "A vs B, both assigned",
+   "n": 3101,
+   "percent_agreement": 0.9732344405030635,
+   "cohen_kappa": 0.957565867514658,
+   "kappa_ci95_repo_bootstrap": "0.922\u20130.985"
+  },
+  {
+   "comparison": "A without native step vs B",
+   "n": 5682,
+   "percent_agreement": 0.9202745512143612,
+   "cohen_kappa": 0.8872522849193658,
+   "kappa_ci95_repo_bootstrap": "0.834\u20130.924"
+  },
+  {
+   "comparison": "A (extended) vs B (label/prefix evidence only)",
+   "n": 5682,
+   "percent_agreement": 0.91939457937346,
+   "cohen_kappa": 0.8856592962005063,
+   "kappa_ci95_repo_bootstrap": "0.829\u20130.929"
+  },
+  {
+   "comparison": "A: label type vs title-prefix type (maintainer vs reporter)",
+   "n": 655,
+   "percent_agreement": 0.9312977099236641,
+   "cohen_kappa": 0.8833255484391948,
+   "kappa_ci95_repo_bootstrap": "0.730\u20130.933"
+  }
+ ],
+ "native_reference": [
+  {
+   "classifier": "A (labels > title, native step removed)",
+   "reference_issues": 143,
+   "assigned": 72,
+   "coverage": 0.5034965034965035,
+   "agreement_with_native_among_assigned": 0.6666666666666666,
+   "agreement_merged_feature_enhancement": 1.0,
+   "repositories": 8,
+   "largest_repo_share": 0.3776223776223776
+  },
+  {
+   "classifier": "B (alternative)",
+   "reference_issues": 143,
+   "assigned": 87,
+   "coverage": 0.6083916083916084,
+   "agreement_with_native_among_assigned": 0.6436781609195402,
+   "agreement_merged_feature_enhancement": 0.9195402298850575,
+   "repositories": 8,
+   "largest_repo_share": 0.3776223776223776
+  },
+  {
+   "classifier": "A labels only",
+   "reference_issues": 143,
+   "assigned": 66,
+   "coverage": 0.46153846153846156,
+   "agreement_with_native_among_assigned": 0.6666666666666666,
+   "agreement_merged_feature_enhancement": 1.0,
+   "repositories": 8,
+   "largest_repo_share": 0.3776223776223776
+  }
+ ],
+ "B_status_all": {
+  "assigned": 3402,
+  "missing": 1367,
+  "ambiguous": 913
+ },
+ "B_strength_all": {
+  "label": 3099,
+  "NaN": 2280,
+  "prefix": 222,
+  "words_only": 81
+ },
+ "note": "A and B are automatic; agreement is not accuracy. Native types are a sparse maintainer-assigned reference, not ground truth."
+}

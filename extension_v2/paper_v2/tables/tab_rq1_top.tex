@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\caption{The eight most frequent lifecycle patterns of closed issues ($n=4\,827$)}
+\label{tab:rq1top}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{|r|l|r|r|c|r|}
+\hline
+\textbf{\#} & \textbf{Pattern (\textsc{create}$\rightarrow\dots\rightarrow$\textsc{close})} & \textbf{$n$} & \textbf{\%} & \textbf{95\% CI} & \textbf{Rep.} \\
+\hline
+1 & \textsc{comment} & 382 & 7.9 & 4.3-12.1 & 22 \\
+2 & \textsc{label}$\rightarrow$\textsc{label}$\rightarrow$\textsc{comment} & 200 & 4.1 & 1.5-7.6 & 16 \\
+3 & \textsc{label}$\rightarrow$\textsc{comment} & 174 & 3.6 & 1.7-5.6 & 15 \\
+4 & \textsc{comment}$\rightarrow$\textsc{comment} & 100 & 2.1 & 1.0-3.1 & 17 \\
+5 & (no event) & 80 & 1.7 & 1.0-2.4 & 20 \\
+6 & \textsc{label}$\rightarrow$\textsc{comment}$\rightarrow$\textsc{comment} & 67 & 1.4 & 0.5-2.4 & 15 \\
+7 & \textsc{label}$\rightarrow$\textsc{label}$\rightarrow$\textsc{comment}$\rightarrow$\textsc{comment} & 50 & 1.0 & 0.4-2.0 & 13 \\
+8 & \textsc{label} & 42 & 0.9 & 0.3-1.5 & 10 \\
+\hline
+\multicolumn{6}{p{0.92\columnwidth}}{\scriptsize Patterns are shown without the leading \textsc{create} and the trailing \textsc{close}. CI: repository-cluster bootstrap (2\,000 resamples). Rep.: number of the 31 repositories in which the pattern occurs.}
+\end{tabular}
+\end{table}

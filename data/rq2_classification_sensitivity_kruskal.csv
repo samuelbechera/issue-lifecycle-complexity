@@ -1,0 +1,9 @@
+variant,variant_label,metric,groups_included,total_observations,kruskal_h,p_value,holm_adjusted_p,significant,epsilon_squared,reference_result
+type_v0,"V0 original (labels, existing mapping)",event_count,Bug=78; Documentation=11; Enhancement=5; Question=8; Feature=13,115,14.44329639014103,0.006006713637285719,0.012013427274571439,True,0.09493905809219119,True
+type_v0,"V0 original (labels, existing mapping)",distinct_event_types,Bug=78; Documentation=11; Enhancement=5; Question=8; Feature=13,115,8.233247222818155,0.08339817596434625,0.08339817596434625,False,0.03848406566198323,True
+type_v1,V1 experimental (labels incl. type: docs),event_count,Bug=78; Documentation=12; Enhancement=5; Question=8; Feature=13,116,14.987050093144058,0.004728151611848852,0.009456303223697704,True,0.09898243327156808,False
+type_v1,V1 experimental (labels incl. type: docs),distinct_event_types,Bug=78; Documentation=12; Enhancement=5; Question=8; Feature=13,116,8.578787782570181,0.07253469874067671,0.07253469874067671,False,0.04125034038351515,False
+type_v2,V2 experimental (labels and title prefixes),event_count,Bug=124; Documentation=19; Enhancement=5; Feature=16; Question=8,172,0.7219674871637628,0.9485925071224727,1.0,False,0.0,False
+type_v2,V2 experimental (labels and title prefixes),distinct_event_types,Bug=124; Documentation=19; Enhancement=5; Feature=16; Question=8,172,1.490181968573072,0.8283791738397848,1.0,False,0.0,False
+type_v3,V3 experimental (V2 without unconfirmed reports),event_count,Bug=92; Documentation=19; Enhancement=5; Feature=16; Question=8,140,5.770567343651827,0.2169501504042964,0.4339003008085928,False,0.013115313656680198,False
+type_v3,V3 experimental (V2 without unconfirmed reports),distinct_event_types,Bug=92; Documentation=19; Enhancement=5; Feature=16; Question=8,140,3.3140065499383655,0.5067161086997931,0.5067161086997931,False,0.0,False

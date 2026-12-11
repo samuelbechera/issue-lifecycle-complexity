@@ -1,0 +1,130 @@
+{
+ "anomalies": {
+  "duplicates": 0,
+  "outside_window": [],
+  "pull_requests": 0
+ },
+ "cohort_end_utc": "2024-12-31T23:59:59Z",
+ "cohort_start_utc": "2024-01-01T00:00:00Z",
+ "finished_at": "2026-11-12T22:22:48.125182Z",
+ "frame_numbers_sha256": "f4ffd22544d0d7c032bd21ba8d53a438e2a4eddc59464b699d617b0c3da63332",
+ "frame_sha256": "553191f992bbeafb6ee1c0f3c92e4a6a0cab229c92133f63a846bed3a86ac569",
+ "frame_size": 4339,
+ "full_name": "astral-sh/uv",
+ "items_returned": 4339,
+ "repository_id": 699532645,
+ "run_id": "20261112T215201Z_dc0023",
+ "search_total_count_sum": 4339,
+ "slices": [
+  {
+   "action": "collected",
+   "from": "2024-01-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:20:26.295037Z",
+   "returned": 104,
+   "to": "2024-01-31T23:59:59+00:00",
+   "total_count": 104
+  },
+  {
+   "action": "collected",
+   "from": "2024-02-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:20:42.225634Z",
+   "returned": 499,
+   "to": "2024-02-29T23:59:59+00:00",
+   "total_count": 499
+  },
+  {
+   "action": "collected",
+   "from": "2024-03-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:20:51.402445Z",
+   "returned": 294,
+   "to": "2024-03-31T23:59:59+00:00",
+   "total_count": 294
+  },
+  {
+   "action": "collected",
+   "from": "2024-04-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:20:57.073717Z",
+   "returned": 181,
+   "to": "2024-04-30T23:59:59+00:00",
+   "total_count": 181
+  },
+  {
+   "action": "collected",
+   "from": "2024-05-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:21:05.573104Z",
+   "returned": 237,
+   "to": "2024-05-31T23:59:59+00:00",
+   "total_count": 237
+  },
+  {
+   "action": "collected",
+   "from": "2024-06-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:21:14.959195Z",
+   "returned": 268,
+   "to": "2024-06-30T23:59:59+00:00",
+   "total_count": 268
+  },
+  {
+   "action": "collected",
+   "from": "2024-07-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:21:29.460069Z",
+   "returned": 405,
+   "to": "2024-07-31T23:59:59+00:00",
+   "total_count": 405
+  },
+  {
+   "action": "collected",
+   "from": "2024-08-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:21:48.346194Z",
+   "returned": 573,
+   "to": "2024-08-31T23:59:59+00:00",
+   "total_count": 573
+  },
+  {
+   "action": "collected",
+   "from": "2024-09-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:22:05.226006Z",
+   "returned": 504,
+   "to": "2024-09-30T23:59:59+00:00",
+   "total_count": 504
+  },
+  {
+   "action": "collected",
+   "from": "2024-10-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:22:21.415220Z",
+   "returned": 479,
+   "to": "2024-10-31T23:59:59+00:00",
+   "total_count": 479
+  },
+  {
+   "action": "collected",
+   "from": "2024-11-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:22:35.588490Z",
+   "returned": 426,
+   "to": "2024-11-30T23:59:59+00:00",
+   "total_count": 426
+  },
+  {
+   "action": "collected",
+   "from": "2024-12-01T00:00:00+00:00",
+   "incomplete_results": false,
+   "queried_at": "2026-11-12T22:22:48.087508Z",
+   "returned": 369,
+   "to": "2024-12-31T23:59:59+00:00",
+   "total_count": 369
+  }
+ ],
+ "started_at": "2026-11-12T22:20:22.720166Z",
+ "status": "complete"
+}

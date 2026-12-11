@@ -1,0 +1,9 @@
+,A_original_extended,A_labels_only,B_alternative,B_strong_evidence,consensus_A_and_B,consensus_merged_FE,A_original_merged_FE,B_alternative_merged_FE,native_types_only,unambiguous_labels_A_and_B
+Bug,1578,1432,1529,1506,1492,1492,1578,1529,44,1346
+Feature,158,137,230,212,140,0,0,0,7,122
+Enhancement,264,250,243,243,228,0,0,0,10,219
+Feature/Enhancement,0,0,0,0,0,372,422,473,0,0
+Documentation,177,164,197,194,172,172,177,197,0,160
+Question,238,232,257,226,221,221,238,257,0,232
+Other,291,258,379,378,285,285,291,379,6,255
+Unknown,2121,2354,1992,2068,2289,2285,2121,1992,4760,2493

@@ -1,0 +1,4 @@
+classifier,reference_issues,assigned,coverage,agreement_with_native_among_assigned,agreement_merged_feature_enhancement,repositories,largest_repo_share
+"A (labels > title, native step removed)",143,72,0.5034965034965035,0.6666666666666666,1.0,8,0.3776223776223776
+B (alternative),143,87,0.6083916083916084,0.6436781609195402,0.9195402298850575,8,0.3776223776223776
+A labels only,143,66,0.46153846153846156,0.6666666666666666,1.0,8,0.3776223776223776

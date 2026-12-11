@@ -1,0 +1,19 @@
+analysis,repositories,issues,statistic,degrees_of_freedom,chi2_p,permutation_p,effect_size,effect_size_type
+"original_kruskal_wallis (groups, ignoring repository)",7,681,171.42603115000776,5,3.620946603776439e-35,,0.24655708318519667,epsilon_squared
+"repository_effect_kruskal_wallis (repositories, ignoring groups)",7,681,125.12560732150142,6,1.363964827625259e-24,,0.17674422451261337,epsilon_squared
+"group_repository_association (chi-squared; descriptive, 17 of 42 expected counts are below 5)",7,681,333.9145866368347,30,5.072417723922232e-53,,0.313154846515714,cramers_v
+stratified_all_repositories,7,681,105.56611180452524,5,3.5399575662585696e-21,9.999000099990002e-05,0.15665660334348744,partial_eta_squared_of_within_repository_ranks
+stratified_without[encode/httpx],6,558,92.77984672559494,5,1.7501573504108735e-18,9.999000099990002e-05,0.16812361070728654,partial_eta_squared_of_within_repository_ranks
+unstratified_without[encode/httpx],6,558,159.26780003371394,5,1.4177573109101496e-32,,0.279470652234989,epsilon_squared
+stratified_without[facebook/react],6,597,82.4137860670876,5,2.621822779112183e-16,9.999000099990002e-05,0.13949437941959691,partial_eta_squared_of_within_repository_ranks
+unstratified_without[facebook/react],6,597,145.112579617055,5,1.4639532162556764e-29,,0.23707712287149746,epsilon_squared
+stratified_without[pallets/flask],6,536,66.1735502601817,5,6.397019102295078e-13,9.999000099990002e-05,0.12486461960899524,partial_eta_squared_of_within_repository_ranks
+unstratified_without[pallets/flask],6,536,111.6015035788908,5,1.8792585109465628e-22,,0.20113491241300152,epsilon_squared
+stratified_without[psf/requests],6,588,113.41790681730689,5,7.760535370138713e-23,9.999000099990002e-05,0.19493429646035335,partial_eta_squared_of_within_repository_ranks
+unstratified_without[psf/requests],6,588,154.96743156112242,5,1.1689858731968069e-31,,0.25767599924591483,epsilon_squared
+stratified_without[pydantic/pydantic],6,599,104.5203413511276,5,5.884654154732589e-21,9.999000099990002e-05,0.17627272378033515,partial_eta_squared_of_within_repository_ranks
+unstratified_without[pydantic/pydantic],6,599,160.48903851497647,5,7.786236071393919e-33,,0.2622074848481897,epsilon_squared
+stratified_without[pytest-dev/pluggy],6,602,96.03788297132064,5,3.610902037734958e-19,9.999000099990002e-05,0.1611552430653255,partial_eta_squared_of_within_repository_ranks
+unstratified_without[pytest-dev/pluggy],6,602,147.99501335863667,5,3.566597007930882e-30,,0.2399245190581152,epsilon_squared
+stratified_without[pytest-dev/pytest],6,606,84.82122397807045,5,8.206324312168188e-17,9.999000099990002e-05,0.14139102392931255,partial_eta_squared_of_within_repository_ranks
+unstratified_without[pytest-dev/pytest],6,606,143.53370040930878,5,3.1721064711964354e-29,,0.2308895006821813,epsilon_squared

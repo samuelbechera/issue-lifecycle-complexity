@@ -1,0 +1,32 @@
+{
+ "requests_authenticated": false,
+ "cutoff": "2026-11-12T00:00:00Z",
+ "random": {
+  "n": 80,
+  "with_crossref_before_close": 39,
+  "share": 0.4875,
+  "share_ci95_wilson": [
+   0.3810787946071228,
+   0.5950666586485077
+  ],
+  "crossrefs_before_close": 96,
+  "other_events_match": 80,
+  "affected_already_unique": 30,
+  "not_unique": 38,
+  "not_unique_affected": 9
+ },
+ "top5": {
+  "n": 40,
+  "with_crossref_before_close": 2,
+  "share": 0.05,
+  "share_ci95_wilson": [
+   0.01382066726155863,
+   0.16503877495105868
+  ],
+  "crossrefs_before_close": 2,
+  "other_events_match": 40,
+  "affected_already_unique": 0,
+  "not_unique": 40,
+  "not_unique_affected": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "closed_issues": 4827,
+ "manual_validation": {
+  "status": "not available - manual review not performed yet"
+ },
+ "extended_closed_type_counts": {
+  "Unknown": 2121,
+  "Bug": 1578,
+  "Other": 291,
+  "Enhancement": 264,
+  "Question": 238,
+  "Documentation": 177,
+  "Feature": 158
+ },
+ "extended_closed_source_counts": {
+  "label": 2557,
+  "none": 2012,
+  "title": 191,
+  "native": 67
+ },
+ "native_closed_type_counts": {
+  "Bug": 44,
+  "Enhancement": 10,
+  "Feature": 7,
+  "Other": 6
+ },
+ "label_closed_type_counts": {
+  "Bug": 1432,
+  "Other": 258,
+  "Enhancement": 250,
+  "Question": 232,
+  "Documentation": 164,
+  "Feature": 137
+ },
+ "validation_sample_size": 300,
+ "classification_status": "automatic, preliminary"
+}

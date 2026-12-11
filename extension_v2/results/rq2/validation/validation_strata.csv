@@ -1,0 +1,11 @@
+stratum,population,sampled
+S1 native type,67,40
+S2 label: Bug,1420,40
+S2 label: Feature,136,20
+S2 label: Enhancement,247,20
+S2 label: Documentation,164,20
+S2 label: Question,232,20
+S2 label: Other,256,20
+S3 title prefix,191,40
+S4 ambiguous,109,30
+S5 no signal,2012,50

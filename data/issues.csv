@@ -1,0 +1,683 @@
+repository,issue_number,title,issue_type,created_at,closed_at,comments,labels
+facebook/react,37824,Test from the MCP demo,Unknown,2026-10-13T11:12:12Z,2026-10-13T11:13:37Z,1,
+facebook/react,37813,Bug: Hiding a dehydrated Activity hides every sibling after it,Unknown,2026-10-12T06:46:26Z,2026-10-12T13:55:56Z,0,
+facebook/react,37811,Bug:,Unknown,2026-10-11T16:44:09Z,2026-10-12T07:51:41Z,0,Status: Unconfirmed
+facebook/react,37795,Bug: use() crashes in DEV with `TypeError: Cannot add property _debugInfo` when the thenable is frozen/non-extensible,Unknown,2026-10-08T17:11:43Z,2026-10-12T10:25:20Z,0,
+facebook/react,37787,"[DevTools Bug] Cannot add child ""20185"" to parent ""19588"" because parent node was not found in the Store.",Bug,2026-10-08T01:40:08Z,2026-10-09T02:13:21Z,2,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37728,Bug: [Flight] Client throws `object null is not iterable` reviving an AggregateError whose inner errors have no stack frames,Unknown,2026-10-01T20:41:48Z,2026-10-06T13:42:49Z,0,
+facebook/react,37709,Bug: Resuming a prerender that was aborted while a retried task was rendering drops part of the boundary,Unknown,2026-09-29T07:41:59Z,2026-10-13T06:51:20Z,0,
+facebook/react,37681,[DevTools Bug]: Extension reloads on client-side navigation,Bug,2026-09-23T23:57:05Z,2026-10-07T17:38:07Z,6,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37628,Bug: dev-mode Component Performance Track prop diff re-walks aliased references; cost scales linearly with alias count,Unknown,2026-09-14T14:32:31Z,2026-09-16T14:18:55Z,3,
+facebook/react,37584,"Bug: hydration cursor is not rewound when a host fiber is replayed, so hydration fails on an identical tree",Unknown,2026-09-11T12:22:45Z,2026-09-14T06:50:57Z,4,Status: Unconfirmed
+facebook/react,37578,Bug: FragmentInstance.compareDocumentPosition(document) throws TypeError,Unknown,2026-09-11T00:22:20Z,2026-09-11T13:24:43Z,0,
+facebook/react,37577,[DevTools] inspectHooks throws on use(browser()) and blanks the Components tab,Unknown,2026-09-10T23:36:10Z,2026-09-10T23:40:48Z,0,
+facebook/react,37553,[eslint-plugin-react-hooks] purity rule misses new Date() during render,Unknown,2026-09-09T16:38:20Z,2026-09-15T10:41:28Z,1,
+facebook/react,37548,Bug:,Unknown,2026-09-09T00:37:35Z,2026-09-11T10:39:55Z,0,Status: Unconfirmed
+facebook/react,37544,Bug:,Unknown,2026-09-08T15:47:59Z,2026-09-11T10:39:52Z,0,Status: Unconfirmed
+facebook/react,37521,Bug: ESLint flags just refering (not calling) functions that use refs as accessing refs (react-hooks/refs),Unknown,2026-09-04T13:19:16Z,2026-10-12T11:59:33Z,0,Status: Unconfirmed
+facebook/react,37517,Bug:,Unknown,2026-09-03T17:12:27Z,2026-09-03T17:13:19Z,0,Status: Unconfirmed
+facebook/react,37508,"[DevTools Bug] Cannot remove node ""1708"" because no matching node was found in the Store.",Bug,2026-09-02T22:04:48Z,2026-09-11T11:35:13Z,4,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37490,"depois que eu fiz o login, a pagina carrega e depois aparece dizendo que ocorreu um erroBug:",Unknown,2026-09-02T11:35:41Z,2026-09-02T11:56:29Z,0,Status: Unconfirmed
+facebook/react,37460,Bug:,Unknown,2026-08-30T19:49:01Z,2026-08-31T07:14:29Z,0,Status: Unconfirmed
+facebook/react,37459,Bug:,Unknown,2026-08-30T17:48:18Z,2026-08-31T07:14:36Z,1,Status: Unconfirmed
+facebook/react,37458,Bug:,Unknown,2026-08-30T13:11:46Z,2026-08-31T07:14:32Z,6,Status: Unconfirmed
+facebook/react,37451,Fragment observers retain removed child elements,Unknown,2026-08-30T07:23:50Z,2026-08-31T17:13:27Z,0,
+facebook/react,37449,Fragment event listeners cannot be re-added after signal abort,Unknown,2026-08-30T07:21:55Z,2026-09-01T15:47:32Z,0,
+facebook/react,37404,Bug:,Unknown,2026-08-28T18:57:32Z,2026-08-31T14:46:08Z,0,Status: Unconfirmed
+facebook/react,37402,Bug:,Unknown,2026-08-28T16:04:37Z,2026-08-31T14:46:10Z,0,Status: Unconfirmed
+facebook/react,37396,Bug:,Unknown,2026-08-27T18:02:48Z,2026-09-01T15:42:05Z,0,Status: Unconfirmed
+facebook/react,37391,Bug:,Unknown,2026-08-26T23:49:20Z,2026-08-27T08:05:48Z,0,Status: Unconfirmed
+facebook/react,37390,Bug:,Unknown,2026-08-26T23:26:51Z,2026-08-27T08:05:51Z,0,Status: Unconfirmed
+facebook/react,37387,Bug: ToggleEvent is missing source property,Unknown,2026-08-26T11:39:10Z,2026-08-26T19:45:31Z,0,Status: Unconfirmed
+facebook/react,37377,"[DevTools Bug] Cannot remove node ""2450"" because no matching node was found in the Store.",Bug,2026-08-25T23:59:57Z,2026-09-11T11:35:37Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37361,"Bug: Flight client (DEV) freezes element props before late-resolving references are written into them → ""Cannot assign to read only property""",Unknown,2026-08-24T19:37:56Z,2026-09-08T11:31:43Z,4,
+facebook/react,37343,Bug: [Flight] Unbounded _debugInfo growth in transferReferencedDebugInfo throws RangeError: Invalid array length,Unknown,2026-08-22T00:37:49Z,2026-09-02T13:57:43Z,1,Status: Unconfirmed
+facebook/react,37320,"[DevTools Bug] Cannot add child ""271"" to parent ""259"" because parent node was not found in the Store.",Bug,2026-08-19T07:49:41Z,2026-09-11T11:35:56Z,4,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37319,"[DevTools Bug] Cannot reorder children for node ""2994"" because no matching node was found in the Store.",Bug,2026-08-19T02:43:55Z,2026-09-11T11:36:03Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37250,Add more interactive hooks examples in documentation,Unknown,2026-08-08T11:27:28Z,2026-08-08T15:38:58Z,3,
+facebook/react,37243,"[DevTools Bug] Cannot remove node ""5060"" because no matching node was found in the Store.",Bug,2026-08-07T22:23:42Z,2026-09-11T11:36:43Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37240,Bug: False-positive missing key warning when Flight outlines a static child,Unknown,2026-08-07T14:42:57Z,2026-08-10T14:18:49Z,0,Status: Unconfirmed
+facebook/react,37209,[Compiler Bug]: stale computed value,Bug,2026-08-05T12:46:57Z,2026-09-16T08:53:45Z,0,"Type: Bug, Status: Unconfirmed"
+facebook/react,37205,"[DevTools Bug] Cannot add child ""10146"" to parent ""5056"" because parent node was not found in the Store.",Bug,2026-08-04T20:48:49Z,2026-09-11T11:38:31Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37182,Bug:,Unknown,2026-08-02T14:39:42Z,2026-08-02T14:39:56Z,0,Status: Unconfirmed
+facebook/react,37136,[DevTools Bug]: React DevTools crash Chrome DevTools,Bug,2026-07-27T08:17:04Z,2026-07-27T08:20:06Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37124,Bug: Fragment ref blur() does not blur nested focused elements,Unknown,2026-07-25T19:57:01Z,2026-07-29T16:21:39Z,0,
+facebook/react,37116,[Flight] Performance track debug info is not recovered for plain object roots,Unknown,2026-07-25T02:39:28Z,2026-07-25T09:21:30Z,2,Status: Unconfirmed
+facebook/react,37103,Bug: Importing `react-dom/server` under Deno prevents the process from ever exiting.,Unknown,2026-07-23T10:56:41Z,2026-07-23T11:09:34Z,2,Status: Unconfirmed
+facebook/react,37074,[DevTools Bug]: Profiler tab position not remembered,Bug,2026-07-20T13:24:13Z,2026-09-11T11:44:10Z,3,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37073,Bug:,Unknown,2026-07-20T12:29:07Z,2026-07-22T09:51:56Z,0,Status: Unconfirmed
+facebook/react,37071,Bug:,Unknown,2026-07-20T06:08:32Z,2026-07-20T06:08:36Z,0,Status: Unconfirmed
+facebook/react,37007,"[DevTools Bug] Cannot reorder children for node ""2547"" because no matching node was found in the Store.",Bug,2026-07-14T05:26:31Z,2026-09-11T11:44:27Z,2,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,37003,[DevTools Bug]: confused on prerender pages and resulting in high-cpu usage loop,Bug,2026-07-13T13:31:27Z,2026-07-14T09:04:47Z,7,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,36999,Bug:,Unknown,2026-07-13T01:22:57Z,2026-07-13T01:23:08Z,0,Status: Unconfirmed
+facebook/react,36998,Test: Composio GitHub->Notion issue sync,Unknown,2026-07-12T21:24:25Z,2026-07-14T19:46:12Z,0,
+facebook/react,36997,Bug:,Unknown,2026-07-12T01:38:50Z,2026-07-14T19:51:27Z,0,Status: Unconfirmed
+facebook/react,36989,"[DevTools Bug] Cannot remove node ""243"" because no matching node was found in the Store.",Bug,2026-07-10T13:25:40Z,2026-09-11T11:44:38Z,3,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,36985,"Bug: [Fizz] Suspense completion instruction ($RC) emitted twice when a suspended fallback outlives completed content (19.2.x; fixed on main, needs backport)",Unknown,2026-07-09T14:54:17Z,2026-10-14T18:15:59Z,3,Resolution: Stale
+facebook/react,36954,Bug:,Unknown,2026-07-07T14:12:59Z,2026-07-07T22:26:56Z,0,Status: Unconfirmed
+facebook/react,36953,Bug:,Unknown,2026-07-07T11:52:04Z,2026-07-07T22:27:06Z,0,Status: Unconfirmed
+facebook/react,36934,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,2026-07-05T17:41:31Z,2026-10-13T06:26:19Z,10,Resolution: Stale
+facebook/react,36933,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,2026-07-05T17:33:57Z,2026-07-05T17:41:53Z,0,
+facebook/react,36932,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,2026-07-05T17:31:47Z,2026-07-05T17:35:51Z,0,
+facebook/react,36931,experimental_taintUniqueValue throws RangeError for large binary values,Unknown,2026-07-05T17:25:55Z,2026-07-05T17:31:55Z,0,
+facebook/react,36922,"Page hangs forever at 100% CPU inside the Fizz batched-reveal runtime (`$RV`) — `insertBefore` loop never terminates (React 19.2, reproduces in both Chrome and Safari)",Unknown,2026-07-02T23:54:39Z,2026-07-08T07:10:16Z,4,
+facebook/react,36919,Bug: SSR-streamed Suspense boundaries are never revealed while the document is hidden (first $RB flush waits on requestAnimationFrame; $~ opts the boundary out of client rendering),Unknown,2026-07-02T09:38:50Z,2026-07-02T10:54:42Z,1,
+facebook/react,36895,Bug: ViewTransition fails to animate shared elements inside RTL layouts,Unknown,2026-06-29T07:19:02Z,2026-10-07T15:22:51Z,3,"Status: Unconfirmed, Resolution: Stale"
+facebook/react,36890,Bug: onAllReady called after onShellError,Bug,2026-06-26T18:53:23Z,2026-07-01T10:07:33Z,6,"Type: Bug, Component: Server Rendering"
+facebook/react,36880,"[DevTools Bug] Cannot add child ""1179"" to parent ""1102"" because parent node was not found in the Store.",Bug,2026-06-25T05:07:54Z,2026-07-30T10:48:57Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,36869,Bug:,Unknown,2026-06-24T09:49:34Z,2026-06-24T09:50:10Z,0,Status: Unconfirmed
+facebook/react,36858,Vulnerability Report,Unknown,2026-06-23T17:13:14Z,2026-06-24T09:59:40Z,6,Status: Unconfirmed
+facebook/react,36845,Bug:,Unknown,2026-06-22T14:18:58Z,2026-06-22T15:20:02Z,0,Status: Unconfirmed
+facebook/react,36842,Dummy test issue,Unknown,2026-06-22T12:28:09Z,2026-06-22T12:28:37Z,0,
+facebook/react,36836,Bug: [DevMode] React Flight RSC dev async-debug tracking retains unbounded ancestry in pendingOperations under   long-lived async workloads,Unknown,2026-06-21T17:57:49Z,2026-09-26T18:14:29Z,2,"Status: Unconfirmed, Resolution: Stale"
+facebook/react,36834,Bug: `fetchPriority` is not available in `ReactDOM.preloadModule()`,Unknown,2026-06-21T07:39:49Z,2026-06-24T17:41:48Z,1,Status: Unconfirmed
+facebook/react,36798,Bug:,Unknown,2026-06-16T07:49:34Z,2026-06-16T07:56:37Z,0,Status: Unconfirmed
+facebook/react,36789,"Uncaught Error: Cannot add node ""24"" because a node with that id is already in the Store.[DevTools Bug] Cannot add node ""24"" because a node with that id is already in the Store.",Bug,2026-06-15T09:46:22Z,2026-09-11T11:44:44Z,1,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,36765,[spam],Unknown,2026-06-12T06:58:46Z,2026-06-12T08:30:08Z,8,
+facebook/react,36763,Bug: (react-dom): Memory leak in Fizz Server due to unremoved AbortSignal listeners in Web Streams,Bug,2026-06-12T06:22:37Z,2026-08-24T10:14:28Z,1,Type: Bug
+facebook/react,36749,[DevTools Bug] Cannot read properties of null (reading 'ownerDocument'),Bug,2026-06-11T08:11:28Z,2026-07-10T14:27:38Z,7,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+facebook/react,36722,Implement memory profiling system with automatic leak detection and optimization suggestions,Unknown,2026-06-09T04:27:53Z,2026-07-09T04:16:24Z,6,
+facebook/react,36721,Add comprehensive accessibility audit system with automated WCAG 2.1 AA compliance checking,Unknown,2026-06-09T04:27:32Z,2026-07-09T04:15:47Z,2,
+facebook/react,36720,Implement concurrent rendering with automatic priority scheduling for user interactions,Unknown,2026-06-09T04:27:19Z,2026-07-06T18:39:03Z,3,
+facebook/react,36719,Enhance error boundary with recovery suggestions and source map debugging,Unknown,2026-06-09T04:27:05Z,2026-07-09T04:16:23Z,4,
+facebook/react,36718,Implement lazy loading optimization for large component trees with automatic code splitting,Unknown,2026-06-09T04:26:37Z,2026-07-09T04:16:23Z,3,
+facebook/react,36717,Bug: Submission to https://bugbounty.meta.com/report/ is not possible due to a strict-origin-when-cross-origin error.,Unknown,2026-06-09T03:17:59Z,2026-07-07T05:05:01Z,4,Status: Unconfirmed
+facebook/react,36714,[DevTools Bug]: Brat Generator Text Rendering Problem on GitHub Deploymention,Bug,2026-06-08T16:41:43Z,2026-07-09T04:17:23Z,2,"Type: Bug, Status: Unconfirmed, Component: Developer Tools"
+pallets/flask,6170,[rejected AI] Document the Flask 3.2 app.query route shortcut,Unknown,2026-10-15T02:21:07Z,2026-10-15T03:29:51Z,1,rejected AI
+pallets/flask,6165,update docs for `MAX_CONTENT_LENGTH`,Documentation,2026-09-24T22:41:33Z,2026-09-24T22:56:18Z,3,docs
+pallets/flask,6163,spam,Unknown,2026-09-15T03:47:22Z,2026-09-15T04:06:57Z,1,rejected AI
+pallets/flask,6161,spam,Unknown,2026-09-12T13:55:12Z,2026-09-12T13:57:22Z,0,
+pallets/flask,6160,spam,Unknown,2026-09-12T13:52:04Z,2026-09-12T13:56:52Z,0,
+pallets/flask,6143,`add_url_rule` leaves a route registered even after an endpoint conflict,Unknown,2026-08-28T15:24:13Z,2026-08-28T17:13:03Z,2,
+pallets/flask,6139,AI junk,Unknown,2026-08-24T13:33:18Z,2026-08-24T13:37:22Z,2,
+pallets/flask,6126,AI junk,Unknown,2026-08-09T09:52:22Z,2026-08-09T09:53:43Z,1,
+pallets/flask,6123,`stream_with_context`: abandoned generator leaves the app context current on the worker thread; later requests skip `teardown_appcontext`,Unknown,2026-08-08T15:15:19Z,2026-08-11T15:44:33Z,10,
+pallets/flask,6122,Add async view pattern guide with Quart migration,Unknown,2026-08-08T14:46:13Z,2026-08-08T15:36:50Z,1,
+pallets/flask,6120,Update tests for Werkzeug deprecated header parsing helpers,Unknown,2026-08-05T20:18:08Z,2026-08-05T20:19:35Z,4,
+pallets/flask,6119,AI junk,Unknown,2026-08-04T10:04:59Z,2026-08-04T14:00:09Z,1,
+pallets/flask,6114,"jsonify emits NaN and Infinity, which are not valid JSON",Unknown,2026-08-01T05:42:39Z,2026-08-01T13:44:56Z,2,
+pallets/flask,6107,Confusing docstring in Flask.get_send_file_max_age and Flask.send_static_file,Unknown,2026-07-27T02:03:06Z,2026-07-27T03:07:11Z,0,
+pallets/flask,6093,"IPv6 addresses parsed incorrectly because of `.partition("":"")`?",Unknown,2026-07-13T22:07:38Z,2026-08-11T19:48:42Z,4,
+pallets/flask,6092,test_bad_environ_raises_bad_request fails with Werkzeug>=3.1.7,Unknown,2026-07-12T19:20:26Z,2026-07-12T19:38:17Z,1,
+pallets/flask,6071,Tests fail with pytest 9.1: _pytest.monkeypatch.notset removed,Unknown,2026-07-02T07:37:53Z,2026-07-30T17:05:18Z,7,
+pallets/flask,6068,Flask logging not working as expected,Unknown,2026-06-30T19:04:00Z,2026-06-30T20:00:36Z,1,
+pallets/flask,6065,Add a query() route shortcut and MethodView support for HTTP QUERY (RFC 10008),Unknown,2026-06-23T22:10:11Z,2026-08-11T20:18:12Z,0,
+pallets/flask,6059,AI spam,Unknown,2026-06-16T11:27:59Z,2026-06-16T11:29:45Z,0,
+pallets/flask,6057,Dead Code Audit — 65 potentially unused functions,Unknown,2026-06-12T18:30:15Z,2026-06-12T18:31:37Z,1,
+pallets/flask,6056,Dependency Audit — check for outdated packages,Unknown,2026-06-12T18:17:44Z,2026-06-12T18:19:23Z,1,
+pallets/flask,6055,Dependency Health Check,Unknown,2026-06-12T18:17:15Z,2026-06-12T18:18:43Z,0,
+pallets/flask,6054,register_blueprint name override bypasses dot validation,Unknown,2026-06-11T12:40:53Z,2026-06-11T13:05:27Z,1,
+pallets/flask,6051,AI Junk,Unknown,2026-06-09T04:31:22Z,2026-06-09T06:23:24Z,2,
+pallets/flask,6050,AI Junk,Unknown,2026-06-09T04:31:12Z,2026-06-09T06:23:27Z,2,
+pallets/flask,6049,AI Junk,Unknown,2026-06-09T04:31:02Z,2026-06-09T06:23:30Z,2,
+pallets/flask,6048,AI Junk,Unknown,2026-06-09T04:30:51Z,2026-06-09T06:23:33Z,2,
+pallets/flask,6047,AI Junk,Unknown,2026-06-09T04:30:34Z,2026-06-09T06:23:37Z,2,
+pallets/flask,6044,multiple teardown errors are discarded on Python < 3.11,Unknown,2026-06-05T11:46:52Z,2026-06-05T11:57:37Z,2,
+pallets/flask,6042,AI spam,Unknown,2026-06-03T12:39:49Z,2026-06-03T13:02:48Z,0,
+pallets/flask,6031,API doc references are not sorted,Unknown,2026-05-22T09:39:57Z,2026-05-22T12:34:38Z,2,
+pallets/flask,6025,FLASK_DEBUG env variable no longer works as of click 8.4.0,Unknown,2026-05-18T22:05:58Z,2026-05-21T03:48:38Z,2,
+pallets/flask,6023,Config.from_file() silently ignores fewer OSError codes than from_pyfile(),Unknown,2026-05-16T14:34:46Z,2026-05-16T14:59:57Z,1,
+pallets/flask,6002,Missing tests: 9 source files have no test coverage,Unknown,2026-04-17T06:05:26Z,2026-04-17T06:13:09Z,1,
+pallets/flask,6001,Missing tests: 9 source files have no test coverage,Unknown,2026-04-17T05:55:53Z,2026-04-17T06:13:01Z,1,
+pallets/flask,6000,Missing tests: 9 source files have no test coverage,Unknown,2026-04-17T05:54:32Z,2026-04-17T06:12:49Z,1,
+pallets/flask,5999,Missing tests: 9 source files have no test coverage,Unknown,2026-04-17T05:53:24Z,2026-04-17T06:12:17Z,1,
+pallets/flask,5993,<spam>,Unknown,2026-04-13T18:31:05Z,2026-04-13T18:45:57Z,0,
+pallets/flask,5991,<spam>,Unknown,2026-04-10T16:10:05Z,2026-04-10T16:12:27Z,2,
+pallets/flask,5988,"Docs: doubled word ""the the"" in TESTING config description",Unknown,2026-04-09T03:59:14Z,2026-04-09T04:00:30Z,2,
+pallets/flask,5986,<spam>,Unknown,2026-04-08T22:28:05Z,2026-04-08T22:28:50Z,0,
+pallets/flask,5972,<spam>,Unknown,2026-04-04T01:07:05Z,2026-04-04T01:08:06Z,1,
+pallets/flask,5965,fix: celery task result endpoint crashes on task failure,Unknown,2026-03-27T21:19:28Z,2026-03-27T21:21:38Z,1,
+pallets/flask,5961,Flask 3.1.3 test (`test_environ_for_valid_idna_completes`) breaks after Werkzeug update from 3.1.6 to 3.1.7,Unknown,2026-03-24T08:38:52Z,2026-03-24T13:55:59Z,4,
+pallets/flask,5948,docs: Missing Redis setup instructions in Celery example README,Unknown,2026-03-14T18:30:45Z,2026-03-16T18:59:21Z,0,
+pallets/flask,5942,flask run should support pep723,Unknown,2026-03-06T17:11:48Z,2026-03-06T19:50:53Z,4,
+pallets/flask,5936,Clarify recommended debug workflow in Quickstart documentation,Unknown,2026-02-24T00:54:46Z,2026-02-24T00:57:37Z,1,
+pallets/flask,5934,"[Security] Default session HMAC digest should be SHA-256, not SHA-1",Unknown,2026-02-21T21:16:02Z,2026-02-21T21:27:24Z,0,
+pallets/flask,5933,Add a built-in is_safe_redirect() helper to handle browser URL normalization (backslash → forward slash),Unknown,2026-02-21T15:52:17Z,2026-02-21T17:55:11Z,1,
+pallets/flask,5932,Add configurable JSON parsing limits and preprocessing hook,Unknown,2026-02-21T11:08:31Z,2026-02-21T15:04:40Z,2,
+pallets/flask,5929,.,Unknown,2026-02-21T09:35:57Z,2026-02-21T09:36:23Z,0,
+pallets/flask,5919,llm junk,Unknown,2026-02-13T07:54:34Z,2026-02-13T08:00:30Z,1,
+pallets/flask,5916,`provide_automatic_options` is weird,Unknown,2026-02-12T20:32:21Z,2026-02-12T21:07:52Z,1,
+pallets/flask,5915,Support for all methods in @app.route,Unknown,2026-02-11T22:24:21Z,2026-02-11T22:47:07Z,2,
+pallets/flask,5912,Config.from_file() missing ENOTDIR in silent error handling,Unknown,2026-02-08T23:01:53Z,2026-02-09T03:59:02Z,0,
+pallets/flask,5907,Internal refactor: simplify response tuple unpacking in make_response in app.py,Unknown,2026-01-31T20:50:02Z,2026-01-31T21:17:45Z,0,
+pallets/flask,5902,Improve alt text for Debug Mode interactive debugger image (accessibility),Unknown,2026-01-26T14:27:03Z,2026-01-26T15:20:29Z,1,
+pallets/flask,5901,Flask's blueprint's render templates rendering another blueprint's folder's html file !!!,Unknown,2026-01-26T04:48:05Z,2026-01-26T04:51:33Z,2,
+pallets/flask,5897,package detection fails with namespace package in editable mode,Unknown,2026-01-24T19:34:47Z,2026-01-26T05:03:12Z,5,
+pallets/flask,5895,change default redirect code to 303,Unknown,2026-01-23T00:11:40Z,2026-01-25T01:18:37Z,0,
+pallets/flask,5887,Add explicit support for async teardown_request handlers,Unknown,2026-01-13T07:40:27Z,2026-01-13T15:05:06Z,1,
+pallets/flask,5881,asgiref fails with gevent patching,Documentation,2026-01-05T18:52:04Z,2026-01-25T18:36:51Z,16,docs
+pallets/flask,5870,Teardown handler chain exception handling,Unknown,2025-12-24T15:27:55Z,2025-12-24T16:01:34Z,1,
+pallets/flask,5863,Modern CSRF Protection Using `Sec-Fetch-Site` Header,Unknown,2025-12-15T16:29:24Z,2025-12-17T15:35:42Z,6,
+pallets/flask,5861,Proposal: CLI command to validate API endpoints by making test requests,Unknown,2025-12-13T10:43:23Z,2025-12-13T11:09:29Z,3,
+pallets/flask,5851,Add Copy-to-Clipboard button for code examples in documentation,Unknown,2025-11-21T08:56:06Z,2025-11-21T15:59:10Z,0,
+pallets/flask,5848,Add copy-to-clipboard button for code blocks in Flask documentation.,Unknown,2025-11-19T07:09:10Z,2025-11-19T14:30:56Z,0,
+pallets/flask,5839,"Really, I can't close connection???",Unknown,2025-10-30T21:35:46Z,2025-10-30T22:31:35Z,4,
+pallets/flask,5836,Test failures with click 8.3.1,Unknown,2025-10-25T20:08:38Z,2025-11-10T19:18:28Z,8,
+pallets/flask,5825,Document 415 on the receiving json section,Documentation,2025-10-07T15:41:58Z,2026-01-25T03:02:15Z,4,docs
+pallets/flask,5819,Enrich Flask’s public API type hints using typing.Annotated with Doc metadata,Unknown,2025-09-21T05:31:27Z,2025-09-21T05:59:42Z,0,
+pallets/flask,5817,asyncio is not compatible with gevent,Documentation,2025-09-16T12:28:32Z,2026-01-05T18:57:14Z,8,docs
+pallets/flask,5816,deprecate `should_ignore_error`,Unknown,2025-09-14T16:38:15Z,2026-01-25T03:53:13Z,4,
+pallets/flask,5815,pass context internally instead of using contextvars,Unknown,2025-09-13T18:19:56Z,2025-11-17T16:49:54Z,6,
+pallets/flask,5804,3.1.2 regression: `stream_with_context` triggers `teardown_request()` calls before response generation,Unknown,2025-09-01T14:24:02Z,2026-01-25T03:54:29Z,8,
+pallets/flask,5803,`flask.testing` misleadingly appears to import `TestResponse`,Unknown,2025-08-30T01:20:49Z,2025-08-30T02:04:17Z,2,
+pallets/flask,5792,Test,Unknown,2025-08-03T03:15:59Z,2025-08-03T03:16:18Z,0,
+pallets/flask,5786,Session is not updated on redirect target endpoint in tests,Unknown,2025-07-30T09:18:04Z,2025-08-18T16:56:49Z,1,
+pallets/flask,5784,"Add a ""Scroll to Top"" Button for Long Documentation Pages",Unknown,2025-07-28T22:48:31Z,2025-07-31T18:47:19Z,0,
+pallets/flask,5776,Looser type annotations for send_file() path_or_file argument,Unknown,2025-07-16T09:06:28Z,2025-08-18T17:26:25Z,0,
+pallets/flask,5774,`stream_with_context` does not work with async routes,Unknown,2025-07-15T21:08:57Z,2025-08-19T15:24:06Z,3,async
+pallets/flask,5768,Flask documentation website does not support dark mode,Unknown,2025-07-09T10:11:48Z,2025-07-09T14:22:24Z,2,
+pallets/flask,5766,Tt,Unknown,2025-07-06T15:33:57Z,2025-07-06T15:34:55Z,0,
+pallets/flask,5763,document that `request.full_path` leaves query string percent encoded,Documentation,2025-06-23T02:47:18Z,2025-06-23T17:09:27Z,1,docs
+pallets/flask,5756,404 Flask cannot find /security/login API,Unknown,2025-06-09T18:18:08Z,2025-06-09T18:33:22Z,1,
+pallets/flask,5755,Flask cannot find /security/logic API,Unknown,2025-06-09T18:11:05Z,2025-06-09T18:13:39Z,1,
+pallets/flask,5751,"Typing mismatch between Flask and Werkzeug ""Response"" objects",Unknown,2025-06-03T06:07:09Z,2025-06-03T11:18:10Z,1,
+pallets/flask,5746,MAX_FORM_MEMORY_SIZE not being picked up correctly,Unknown,2025-05-27T13:03:43Z,2025-05-27T13:35:07Z,1,
+pallets/flask,5745,Model Context Protocol (MCP) Support for Flask,Unknown,2025-05-25T03:21:12Z,2025-05-25T03:57:26Z,3,
+pallets/flask,5738,Allow multiple template folders for large projects,Unknown,2025-05-20T10:48:36Z,2025-05-20T12:18:26Z,3,
+pallets/flask,5729,The `template_filter` decorator doesn't work if you don't pass an argument,Unknown,2025-05-12T08:33:00Z,2025-08-19T19:36:01Z,9,
+pallets/flask,5726,Adding Architecture Diagram Contribution,Unknown,2025-05-10T16:22:17Z,2025-05-10T16:45:20Z,1,
+pallets/flask,5721,Ihmuukin_ai,Unknown,2025-04-22T11:37:28Z,2025-04-22T11:40:56Z,0,
+pallets/flask,5718,"Recommend Warning and Safer Defaults for url_for(..., _external=True)",Documentation,2025-04-14T03:53:08Z,2025-08-18T18:47:07Z,5,docs
+pallets/flask,5711,close resources before reload (option --reload),Unknown,2025-04-09T14:00:37Z,2025-04-09T15:00:53Z,1,
+pallets/flask,5709,Reference cycle caused by exception handling,Unknown,2025-04-06T08:05:19Z,2025-04-07T18:00:31Z,0,
+pallets/flask,5707,Jija2 security vulnerability,Unknown,2025-04-01T13:49:09Z,2025-04-01T13:51:03Z,1,
+pallets/flask,5692,'pkgutil.get_loader' is removed from Python 3.14,Unknown,2025-03-19T11:08:53Z,2025-03-29T22:45:22Z,4,
+pallets/flask,5691,flask.__init__.__getattr__ can hide typing errors,Unknown,2025-03-08T16:56:50Z,2025-03-29T22:28:33Z,3,
+pallets/flask,5689,Is flask still being maintained?,Unknown,2025-03-04T11:47:03Z,2025-03-04T12:07:01Z,2,
+pallets/flask,5688,Error using sample code in favicon documentation,Documentation,2025-03-02T06:04:51Z,2025-03-29T22:32:36Z,1,docs
+pallets/flask,5686,Inaccurate documentation for adding a favicon redirect,Unknown,2025-03-02T05:29:12Z,2025-03-02T05:32:32Z,3,
+pallets/flask,5679,How to solve,Unknown,2025-02-18T09:21:49Z,2025-02-18T09:28:00Z,1,
+pallets/flask,5676,Admin endpoint seems to be reserved,Unknown,2025-02-08T04:41:55Z,2025-02-08T05:02:48Z,2,
+pallets/flask,5673,Custom commands not listed,Unknown,2025-01-28T06:57:24Z,2025-03-29T22:15:26Z,7,cli
+pallets/flask,5670,"int route converters are actually uint, but not documented as such",Unknown,2025-01-13T04:57:35Z,2025-01-13T07:22:53Z,2,
+pallets/flask,5669,ok,Unknown,2025-01-10T14:36:15Z,2025-01-10T14:48:44Z,0,
+pallets/flask,5667,Consider supporting HOT reload with `hmr`?,Unknown,2025-01-10T08:58:37Z,2025-01-10T09:02:03Z,3,
+pallets/flask,5666,intersphinx broken for flask.Flask.cli,Unknown,2025-01-03T18:51:42Z,2025-01-08T21:04:29Z,2,
+pallets/flask,5662,Containerization,Unknown,2024-12-29T12:29:29Z,2024-12-29T13:19:44Z,3,
+pallets/flask,5661,Design Enhancement,Unknown,2024-12-28T15:14:44Z,2024-12-28T15:36:53Z,1,
+pallets/flask,5655,app.run(debug=True)，会导致flask_sqlalchemy错误!,Unknown,2024-12-12T07:26:31Z,2024-12-12T15:52:07Z,0,
+pallets/flask,5654,Mypy error when accessing flask.request.json,Unknown,2024-12-11T16:15:26Z,2024-12-11T17:15:31Z,2,
+pallets/flask,5653,Flash message with Markup fails,Unknown,2024-12-10T18:08:02Z,2024-12-10T18:38:05Z,1,
+pallets/flask,5652,flask==2.2.4 incompatible with werkzeug==3.1.3,Unknown,2024-12-05T11:56:45Z,2024-12-05T14:50:24Z,1,
+pallets/flask,5646,Remove unnecessary whitespace in slice notation to align with PEP 8 and Black standards,Unknown,2024-11-20T04:56:02Z,2024-11-20T07:21:22Z,1,
+pallets/flask,5645,Type hint for FlaskCliRunner.invoke is not specific,Unknown,2024-11-19T12:14:20Z,2024-11-24T01:53:05Z,1,typing
+pallets/flask,5642,PROVIDE_AUTOMATIC_OPTIONS causes KeyError if not set,Unknown,2024-11-14T12:01:51Z,2024-11-14T15:25:04Z,3,
+pallets/flask,5639,merge app and request contexts into a single context,Unknown,2024-11-13T16:28:05Z,2025-09-19T23:45:28Z,7,
+pallets/flask,5636,configure and check `request.trusted_hosts`,Unknown,2024-11-13T01:49:21Z,2024-11-13T05:03:24Z,2,
+pallets/flask,5628,dotenv file arg should take precedence over default dotenv files,Unknown,2024-11-06T17:34:15Z,2024-11-07T19:56:28Z,0,cli
+pallets/flask,5625,extend config for Request form memory settings,Unknown,2024-10-31T20:19:45Z,2024-11-01T20:21:37Z,0,
+pallets/flask,5621,Rotating secret keys,Unknown,2024-10-25T13:50:09Z,2024-11-08T16:16:05Z,3,
+pallets/flask,5605,Error: No such command 'db'.,Unknown,2024-09-17T09:17:38Z,2024-09-17T14:01:20Z,0,
+pallets/flask,5598,Allow choice of reloader type,Unknown,2024-08-31T06:26:15Z,2024-09-01T19:11:29Z,1,
+pallets/flask,5557,`Config` `type: ignore` causing downstream error reports,Unknown,2024-08-21T23:08:00Z,2024-08-22T00:09:57Z,3,
+pallets/flask,5556,Test failures in tutorial with python3.12,Documentation,2024-08-21T16:38:58Z,2024-11-02T01:07:02Z,7,docs
+pallets/flask,5554,test_helpers.py.test_open_resource_with_encoding function attribute error,Unknown,2024-08-20T10:32:55Z,2024-08-20T14:23:33Z,2,
+pallets/flask,5553,Revisit SERVER_NAME's impact on routing and external URL generation,Unknown,2024-08-15T06:31:40Z,2024-11-12T18:13:40Z,12,
+pallets/flask,5549,Pyright Type Errors,Unknown,2024-08-07T00:56:36Z,2024-10-24T21:55:10Z,1,
+pallets/flask,5547,Pyright type errors: `src/flask/helpers.py`,Unknown,2024-08-07T00:02:58Z,2024-08-07T00:30:20Z,0,
+pallets/flask,5545,Pyright type errors: `src/flask/blueprint.py`,Unknown,2024-08-06T23:17:47Z,2024-08-07T00:30:10Z,0,
+pallets/flask,5543,Pyright type errors: `src/flask/app.py`,Unknown,2024-08-06T22:52:48Z,2024-08-07T00:29:26Z,3,
+pallets/flask,5537,`pyright` type checking seems to be unused. `mypy` still being used.,Unknown,2024-07-31T04:29:38Z,2024-10-24T21:55:35Z,1,
+pallets/flask,5530,Encountering Jinja2 SyntaxError after adding another css file,Unknown,2024-07-18T07:33:00Z,2024-07-18T07:45:48Z,1,
+pallets/flask,5527,"""catch-all"" endpoint doesn't work with `static_url_path=""/""`",Unknown,2024-07-12T16:07:14Z,2024-07-14T18:17:04Z,1,
+pallets/flask,5523,Update Werkzeug to 3.0.3,Unknown,2024-07-09T21:45:29Z,2024-07-09T22:04:33Z,1,
+pallets/flask,5521,false redirect from /name to /name/ causes 404,Unknown,2024-07-08T19:10:37Z,2024-07-08T19:29:59Z,1,
+pallets/flask,5519,Flask incorrectly parses chained query parameters ,Unknown,2024-07-07T00:27:03Z,2024-07-07T01:19:13Z,1,
+pallets/flask,5513,Handler `before_request` doesn't work as expected.,Unknown,2024-07-01T12:41:52Z,2024-07-01T15:51:19Z,0,
+pallets/flask,5512,Document behaviour of __init__ in cli.prepare_import(),Unknown,2024-06-28T15:32:58Z,2024-06-28T16:32:22Z,4,
+pallets/flask,5508,get 请求，定义参数类型的问题,Unknown,2024-06-25T01:27:43Z,2024-06-25T04:45:17Z,0,
+pallets/flask,5504,allow setting encoding in open_resource(),Unknown,2024-06-20T16:05:45Z,2024-07-11T02:16:47Z,0,
+pallets/flask,5502,IPP,Unknown,2024-06-14T23:57:38Z,2024-06-15T00:00:18Z,0,
+pytest-dev/pytest,15169,mode 0o000 directory causes following test suites with -W error to fail,Unknown,2026-10-12T22:01:51Z,2026-10-13T11:17:01Z,1,
+pytest-dev/pytest,15146,-c/--config-file: Validate missing configuration paths consistently,Unknown,2026-10-07T04:14:54Z,2026-10-07T14:04:14Z,1,
+pytest-dev/pytest,15141,Skipped raised by a conftest of a command-line path crashes pytest instead of skipping,Unknown,2026-10-06T05:23:59Z,2026-10-06T07:02:31Z,1,
+pytest-dev/pytest,15139,`error_later` is silently dropped when a test wraps `warnings.showwarning`,Bug,2026-10-05T10:30:07Z,2026-10-06T05:46:09Z,2,"type: bug, plugin: warnings"
+pytest-dev/pytest,15132,Native TOML numeric faulthandler_timeout is rejected,Unknown,2026-10-05T03:08:29Z,2026-10-09T11:52:09Z,3,
+pytest-dev/pytest,15081,Test classes without abstract implementation are skipped silently during collection ,Unknown,2026-09-22T09:31:44Z,2026-09-22T11:24:06Z,0,
+pytest-dev/pytest,15080,Test class without implemented abstract methods,Unknown,2026-09-22T09:23:43Z,2026-09-22T11:24:16Z,1,
+pytest-dev/pytest,15071,"A terminal file argument re-collects its parent package and forks subpackage collectors, losing conftest fixtures (9.1.x)",Unknown,2026-09-21T05:12:37Z,2026-09-21T07:56:07Z,1,
+pytest-dev/pytest,15052,fixtures: `--fixtures-per-test` has an off-by-one on item's lineno,Bug,2026-09-17T10:56:09Z,2026-09-17T12:33:38Z,0,"type: bug, topic: reporting, topic: fixtures"
+pytest-dev/pytest,15043,cache.set() raises on write and close errors instead of warning,Unknown,2026-09-16T23:00:22Z,2026-09-18T06:25:35Z,0,
+pytest-dev/pytest,15029,CSOAI — Pytest AI governance Python testing,Unknown,2026-09-15T04:29:44Z,2026-09-15T04:39:30Z,2,
+pytest-dev/pytest,15005,pytest.approx returns False for in-tolerance finite Decimal values above the float range,Bug,2026-09-13T04:39:55Z,2026-09-13T13:07:30Z,0,type: bug
+pytest-dev/pytest,14997,9.1: interleaving a file arg with a sibling package's file args orphans that package's conftest fixtures (fixture '…' not found),Unknown,2026-09-10T11:20:55Z,2026-09-21T07:56:09Z,2,
+pytest-dev/pytest,14995,"`--log-cli` discards a `sys.stdout` swap made after capture started (`redirect_stdout`, `CliRunner.isolation`)",Unknown,2026-09-09T18:06:47Z,2026-09-21T04:54:09Z,0,
+pytest-dev/pytest,14992,9.1: a `usefixtures` fixture is no longer set up before an earlier autouse fixture's dependencies,Unknown,2026-09-08T13:14:23Z,2026-09-10T03:56:14Z,4,
+pytest-dev/pytest,14971,9.1.1: nested conftest fixtures are not found when file arguments interleave a nested directory with its parent,Unknown,2026-09-05T01:48:05Z,2026-09-11T16:49:34Z,4,
+pytest-dev/pytest,14964,"conftest.py fixtures silently missing for files collected after a file argument from an ancestor directory (pytest 9.1.0+, regression from #14004)",Unknown,2026-09-03T04:36:35Z,2026-09-11T16:48:49Z,2,
+pytest-dev/pytest,14953,`max_warnings` rejects the integer shown in the native TOML documentation,Unknown,2026-08-30T21:36:43Z,2026-09-06T11:45:41Z,0,
+pytest-dev/pytest,14942,Test collection is 10x slower on 9.1.1 compared to 9.0.3,Unknown,2026-08-26T15:14:53Z,2026-09-14T08:24:54Z,13,
+pytest-dev/pytest,14935,"Retention and cleanup are user-scoped, not project-scoped: cross-project eviction and lossy provenance under /tmp/pytest-of-<user>/",Unknown,2026-08-25T22:59:36Z,2026-09-09T20:15:55Z,2,
+pytest-dev/pytest,14926,Arbitrary code execution via exec() in LocalPath.pyimport() (_py/path.py:1153),Unknown,2026-08-23T06:20:48Z,2026-08-23T07:53:24Z,1,invalid
+pytest-dev/pytest,14925,Unsafe pickle deserialization in LocalPath.load() (_py/path.py:398),Unknown,2026-08-23T06:20:35Z,2026-08-23T07:54:28Z,1,invalid
+pytest-dev/pytest,14912,Shared `PytestWarning` instances in `deprecated.py` accumulate tracebacks under `-W error`,Unknown,2026-08-19T17:19:37Z,2026-10-05T11:38:24Z,0,
+pytest-dev/pytest,14909,MonkeyPatch records stale undo entries when delattr/setitem/delitem fails,Unknown,2026-08-19T13:41:04Z,2026-09-07T19:38:56Z,4,
+pytest-dev/pytest,14882,Inherited test cases cannot be run separately,Unknown,2026-08-14T11:16:04Z,2026-08-17T07:30:14Z,2,
+pytest-dev/pytest,14864,"(Windows) passing a file path collects the whole suite, on a network drive where st_ino is 0",Unknown,2026-08-12T11:06:30Z,2026-08-18T11:27:48Z,2,
+pytest-dev/pytest,14852,Report session fixture durations separately from tests,Unknown,2026-08-11T02:44:22Z,2026-08-11T08:25:09Z,1,
+pytest-dev/pytest,14840,Add async test fixture example with pytest-asyncio,Unknown,2026-08-08T14:42:57Z,2026-08-08T15:35:23Z,1,
+pytest-dev/pytest,14834,endorse https://pypi.org/project/pytest-skip-slow/ for the slow marker,Unknown,2026-08-04T18:56:14Z,2026-08-12T20:38:36Z,3,"type: docs, good first issue"
+pytest-dev/pytest,14828,Exception groups raised from another exception print their cause chain twice,Unknown,2026-08-02T15:27:10Z,2026-08-16T22:10:34Z,1,
+pytest-dev/pytest,14818,"changelog: `:ref:`package_env`` cannot resolve (tox target, no local label)",Unknown,2026-07-31T20:06:18Z,2026-08-05T13:58:24Z,3,
+pytest-dev/pytest,14808,"_getini_ini: ""string"" type returns list silently instead of raising TypeError",Unknown,2026-07-31T08:15:28Z,2026-08-25T06:56:32Z,2,
+pytest-dev/pytest,14765,Extend `self` deprecation to module/package/session scoped fixtures inside classes,Unknown,2026-07-22T16:07:39Z,2026-08-20T10:34:45Z,3,
+pytest-dev/pytest,14762,SEGFAULT in 3.15b4 during tests,Unknown,2026-07-22T13:41:08Z,2026-07-22T13:44:30Z,3,
+pytest-dev/pytest,14743,Introduce a legend for - and + in diff outputs,Unknown,2026-07-21T12:19:41Z,2026-07-22T10:18:36Z,1,topic: reporting
+pytest-dev/pytest,14724,"`--no-summary` disables the `pytest_terminal_summary` hook, silencing third-party plugins as well as pytest's own summary",Unknown,2026-07-19T07:55:46Z,2026-07-23T09:36:38Z,0,
+pytest-dev/pytest,14716,"`-c`/`--config-file` has two failure modes for invalid paths: silent no-op for unrecognized extensions, and raw `FileNotFoundError` for recognized ones",Unknown,2026-07-17T08:23:52Z,2026-08-06T12:47:35Z,2,
+pytest-dev/pytest,14710,"Introduce --receptor flag to optimize test output for LLMs and AI Agents (e.g., --receptor=llm)",Unknown,2026-07-16T10:51:18Z,2026-07-19T09:01:19Z,2,
+pytest-dev/pytest,14705,`--config-file` incorrectly expects `[tool.pytest]` instead of `[pytest]` in TOML config on pytest 9,Unknown,2026-07-14T11:08:53Z,2026-08-06T12:47:34Z,4,
+pytest-dev/pytest,14700,"`line is not None` assertion in reports.py failing in `jaraco.test`, since pytest 8.4, on Python 3.12",Unknown,2026-07-13T04:10:03Z,2026-07-21T12:46:12Z,1,
+pytest-dev/pytest,14691,Class scoped classmethod fixture fails for Python 3.13 and pytest>=3.4.0,Unknown,2026-07-07T16:19:47Z,2026-07-07T16:43:57Z,2,
+pytest-dev/pytest,14683,Variables injected in doctest_namespace no longer loaded in Pytest 9.1.x,Unknown,2026-07-06T15:53:16Z,2026-07-24T13:32:50Z,6,
+pytest-dev/pytest,14675,`truncation_limit_lines` and `truncation_limit_chars` should accept integer values in .toml configs,Enhancement,2026-07-04T11:31:40Z,2026-07-31T07:56:05Z,2,type: enhancement
+pytest-dev/pytest,14660,Backport workflow-hardening fix (unpinned-uses) to 5 release branches,Unknown,2026-06-29T08:48:40Z,2026-06-29T09:22:50Z,1,
+pytest-dev/pytest,14651,9.1.1: Argument(s) {'path'} are declared in the hookimpl but can not be found in the hookspec,Unknown,2026-06-25T09:44:08Z,2026-06-25T12:07:07Z,2,
+pytest-dev/pytest,14650,strict_parametrize,Unknown,2026-06-24T20:53:46Z,2026-06-25T13:20:07Z,4,
+pytest-dev/pytest,14640,"Fixture ""not found"" on discontinuous CLI ordering of test module paths",Unknown,2026-06-22T16:30:11Z,2026-06-23T13:03:00Z,3,
+pytest-dev/pytest,14638,pytest.toml without section header leads to silently ignored options,Unknown,2026-06-22T14:09:04Z,2026-06-26T14:19:30Z,7,
+pytest-dev/pytest,14637,assertion diff: trailing character skip fails when first characters differ (off-by-one in `left[-i]` when `i=0`),Unknown,2026-06-22T11:29:08Z,2026-06-27T14:29:08Z,1,
+pytest-dev/pytest,14635,Error collecting tests on 9.1.1 - fixtures not found when a parent directory appears multiple times in a argument list ,Bug,2026-06-21T18:38:28Z,2026-07-22T14:59:44Z,6,"topic: parametrize, type: regression"
+pytest-dev/pytest,14634,`pytest --help` fails on Python 3.15+,Unknown,2026-06-21T14:58:12Z,2026-06-21T15:15:08Z,2,
+pytest-dev/pytest,14623,Getting `duplicate parametrization` error with `pytest==9.1.0`,Unknown,2026-06-18T19:25:57Z,2026-06-18T19:45:22Z,1,
+pytest-dev/pytest,14619,Spurious comma in `parametrize` causes obfuscated crash,Unknown,2026-06-17T12:49:02Z,2026-09-13T15:03:41Z,1,
+pytest-dev/pytest,14613,environment `PYTEST_CACHE_DIR_BASE` for better share location,Unknown,2026-06-16T17:18:25Z,2026-07-21T09:52:50Z,5,"type: proposal, plugin: cache, status: needs information, stale"
+pytest-dev/pytest,14608,pytest 9.1.0: conftest.py `addoption` regressed in nested directories,Unknown,2026-06-15T17:17:30Z,2026-06-19T09:15:51Z,2,
+pytest-dev/pytest,14606,pytest 9.1.0: new `parametrize` `argvalues` typing produces a spurious mypy error for a list of class objects with differing constructor signatures,Bug,2026-06-15T15:43:50Z,2026-06-16T14:53:37Z,5,"type: regression, topic: typing"
+pytest-dev/pytest,14603,pytest 9.1.0 add handlers to non-propagated loggers,Unknown,2026-06-15T09:38:33Z,2026-06-16T15:07:54Z,10,status: needs information
+pytest-dev/pytest,14602,[phantomstars] Fake engagement detected on this repository,Unknown,2026-06-15T08:10:56Z,2026-06-15T08:34:00Z,1,
+pytest-dev/pytest,14592,Bunches of new errors on NumPy CI,Unknown,2026-06-13T22:06:16Z,2026-07-07T02:20:39Z,3,"status: needs information, stale"
+pytest-dev/pytest,14591,"pytest 9.1.0 does not allow overriding fixture's parameters via `@pytest.mark.parametrize(..., indirect=True)` anymore",Unknown,2026-06-13T20:44:08Z,2026-06-15T16:59:16Z,2,
+pytest-dev/pytest,14583,Pytest 9.1 release planning,Unknown,2026-06-11T15:19:12Z,2026-06-14T07:51:36Z,0,
+pytest-dev/pytest,14560,Pytest can't handle custom classes in parameterized tests (major bug).,Unknown,2026-06-05T21:03:36Z,2026-06-09T20:24:22Z,11,status: needs information
+pytest-dev/pytest,14557,"`pytest_report_header` from `conftest.py` not collected, in contradiction with documented behavior",Unknown,2026-06-05T13:08:38Z,2026-06-08T15:52:30Z,5,
+pytest-dev/pytest,14554,Modul top-level stuff (variable in the example) could be overwritten during test collection,Unknown,2026-06-04T09:23:09Z,2026-06-04T09:55:14Z,4,
+pytest-dev/pytest,14534,"mark expression tokenizer: backslash check in quoted string parsing scans entire input, causing false SyntaxError",Unknown,2026-05-30T01:41:44Z,2026-05-31T11:52:30Z,2,
+pytest-dev/pytest,14533,enabling doctest-modules causes fixture to not be found,Bug,2026-05-29T20:55:48Z,2026-06-08T13:04:31Z,8,"type: bug, type: regression"
+pytest-dev/pytest,14528,"pytest 9.0.3 + Python 3.14: ""ValueError: I/O operation on closed file"" in capture teardown when collection short-circuits inside a dot-prefix path (Windows)",Unknown,2026-05-27T11:16:19Z,2026-06-29T02:24:04Z,3,"status: needs information, stale"
+pytest-dev/pytest,14524,Python 3.15 support,Unknown,2026-05-26T12:13:10Z,2026-05-27T19:53:16Z,2,
+pytest-dev/pytest,14513,Fixture override order should be determined by visibility?,Unknown,2026-05-24T17:05:51Z,2026-06-07T18:50:57Z,3,"type: proposal, topic: fixtures"
+pytest-dev/pytest,14500,Windows fatal exception: access violation (GC crash on exit) with Python 3.14.5,Unknown,2026-05-20T17:20:07Z,2026-06-05T12:52:10Z,1,
+pytest-dev/pytest,14492,"Code.getargs: CO_VARARGS/CO_VARKEYWORDS bit flags treated as counts, local vars leak into argument list",Unknown,2026-05-17T10:34:09Z,2026-05-30T11:49:44Z,1,
+pytest-dev/pytest,14483,bin_xml_escape: supplementary plane characters (U+10000+) incorrectly escaped due to wrong unicode escape in regex,Unknown,2026-05-15T02:13:13Z,2026-05-28T14:00:27Z,0,
+pytest-dev/pytest,14477,"minimal example if possible
+#test_web.py",Unknown,2026-05-13T11:52:33Z,2026-05-13T12:10:14Z,0,
+pytest-dev/pytest,14476,"test case doesn't match pytest -k""name""",Unknown,2026-05-13T11:35:31Z,2026-05-13T16:45:27Z,2,
+pytest-dev/pytest,14474,mark expression scanner: backslash check in string literal searches entire input instead of the string value,Unknown,2026-05-13T07:01:16Z,2026-05-13T15:42:41Z,0,
+pytest-dev/pluggy,757,Add project_urls metadata so tools can find the repository,Unknown,2026-10-08T06:58:22Z,2026-10-08T08:36:13Z,0,
+pytest-dev/pluggy,750,[Downstream] python-lsp-server failed,Unknown,2026-09-30T07:42:25Z,2026-09-30T13:39:16Z,1,
+pytest-dev/pluggy,749,[Downstream] devpi broken - trying to register `None`,Unknown,2026-09-30T07:40:04Z,2026-10-14T14:16:18Z,4,
+pytest-dev/pluggy,748,[Downstream] Conda broken - cannot import name 'DistFacade' from 'pluggy._manager',Unknown,2026-09-30T07:36:20Z,2026-09-30T16:01:46Z,0,
+pytest-dev/pluggy,733,PluginManager.register leaves partial state after validation failure,Unknown,2026-09-21T15:10:22Z,2026-09-25T04:58:40Z,1,
+pytest-dev/pluggy,681,Tracing crashes with UnicodeEncodeError on surrogate escapes in hook arguments/results,Unknown,2026-05-27T09:39:23Z,2026-09-24T10:40:01Z,2,
+pytest-dev/pluggy,671,Remove PYPI_TOKEN github actions secret,Unknown,2026-05-01T08:54:20Z,2026-05-01T08:54:59Z,0,
+pytest-dev/pluggy,643,Question about creating plugin instances from setuptools entrypoints,Unknown,2026-01-24T14:29:46Z,2026-02-09T01:38:46Z,2,
+pytest-dev/pluggy,629,`pluggy` requires `from __future__ import annotations` although it shouldn't in Python 3.14,Unknown,2025-11-21T11:43:40Z,2026-05-27T08:00:09Z,2,
+pytest-dev/pluggy,611,Warning on Python 3.14,Unknown,2025-10-17T11:06:48Z,2025-10-17T11:09:17Z,1,
+pytest-dev/pluggy,608,Drop Python 3.9 following pytest,Unknown,2025-09-16T12:22:40Z,2025-11-28T21:08:29Z,1,
+pytest-dev/pluggy,573,`'return' in a 'finally' block` is a SyntaxWarning in Python 3.14,Unknown,2025-04-14T18:29:04Z,2025-05-09T14:01:30Z,3,
+pytest-dev/pluggy,569,Hookwrapper and hook not executing in proper order,Unknown,2025-03-15T12:10:47Z,2025-04-14T18:45:10Z,3,
+pytest-dev/pluggy,554,Why does the hook function not receive **kwargs arguments?,Unknown,2024-11-22T07:09:00Z,2024-11-22T07:38:20Z,2,
+pytest-dev/pluggy,544,StopIteration passtrough not handled correctly,Bug,2024-10-31T12:33:55Z,2024-11-12T09:24:33Z,0,bug
+pytest-dev/pluggy,522,Why `pluggy` ignore `hookimpl` kwargsnames?,Unknown,2024-08-15T18:23:09Z,2026-05-17T05:42:18Z,6,
+pytest-dev/pluggy,514,[FR] Rename `load_setuptools_entrypoints` to `load_package_metadata_entrypoints()`,Unknown,2024-06-26T22:59:48Z,2024-08-16T16:07:08Z,2,
+pytest-dev/pluggy,492,How to get in touch regarding a security concern,Unknown,2024-04-06T23:10:51Z,2024-04-10T11:20:34Z,6,
+pytest-dev/pluggy,488,load_setuptools_entrypoints messing up with rpath,Unknown,2024-03-18T10:28:13Z,2024-03-18T13:39:24Z,2,
+pytest-dev/pluggy,485,Possible to tell which hook answered a call?,Unknown,2024-03-05T00:08:29Z,2025-06-25T12:01:18Z,4,
+pytest-dev/pluggy,480,Bug: Pluggy 1.4 searches all home dirs for __init__.py,Unknown,2024-02-15T01:19:28Z,2024-02-19T21:00:46Z,2,
+pytest-dev/pluggy,468,Troubles to understand the new updates on Pluggy,Unknown,2024-01-11T12:22:23Z,2026-05-27T08:31:17Z,12,
+pytest-dev/pluggy,465,Add python-lsp-server to downstream tests,Unknown,2023-12-22T11:15:48Z,2026-02-09T10:37:33Z,1,
+pytest-dev/pluggy,463,Warn when old-style hookwrapper raises during teardown,Unknown,2023-12-21T14:31:45Z,2024-01-21T10:46:16Z,0,
+pytest-dev/pluggy,457,pluggy loads disabled pytest plugins,Unknown,2023-11-13T17:14:18Z,2024-04-04T11:17:09Z,5,
+pytest-dev/pluggy,455,Is it possible to override an existing hook with a HookCaller class?,Unknown,2023-10-19T12:02:59Z,2023-11-02T09:23:24Z,0,
+pytest-dev/pluggy,449,discussion: pluggy speedup by using 'codegen',Unknown,2023-09-27T18:31:37Z,2023-10-02T14:21:52Z,7,
+pytest-dev/pluggy,442,Question about default values in hook implementation,Unknown,2023-09-10T15:25:36Z,2026-09-25T07:16:09Z,5,
+pytest-dev/pluggy,441,Issue with ordering of hooks,Unknown,2023-09-10T13:17:36Z,2024-01-20T11:52:52Z,2,
+pytest-dev/pluggy,440,Rename misleading function name `PluggyManager.load_setuptools_entrypoints`,Unknown,2023-09-08T15:11:00Z,2023-09-08T15:59:18Z,3,
+pytest-dev/pluggy,438,pytest won't run root conftest.py's pytest_configure in special circumstances,Unknown,2023-09-01T20:36:51Z,2024-01-21T10:43:02Z,2,
+pytest-dev/pluggy,436,Can plugins be executed concurrently?,Question,2023-08-26T18:44:39Z,2026-09-12T14:42:39Z,3,question
+pytest-dev/pluggy,431,multi hook registration does not unregister,Bug,2023-08-14T11:56:26Z,2026-02-25T09:33:38Z,6,bug
+pytest-dev/pluggy,428,Export our typing,Unknown,2023-08-04T08:02:14Z,2023-08-26T15:26:15Z,2,
+pytest-dev/pluggy,426,Drop Python 3.7,Unknown,2023-08-03T19:04:00Z,2023-08-03T20:42:48Z,0,
+pytest-dev/pluggy,424,Avoid erroring from tracing,Unknown,2023-07-20T17:03:49Z,2026-09-24T10:40:01Z,4,
+pytest-dev/pluggy,422,Patterns to enable and disable plugins?,Unknown,2023-07-12T16:15:22Z,2023-07-13T05:00:34Z,9,
+pytest-dev/pluggy,419,Feature Suggestion: Collect multiple exceptions from hook implementations,Unknown,2023-07-11T10:27:35Z,2023-07-20T13:41:25Z,10,
+pytest-dev/pluggy,417,1.2.0: strange output on generate documentation.,Unknown,2023-07-10T23:20:07Z,2026-09-23T15:14:25Z,2,
+pytest-dev/pluggy,416,Missing py.typed file,Unknown,2023-07-04T08:26:46Z,2023-07-04T08:43:52Z,2,
+pytest-dev/pluggy,406,RELEASING: add pre-release suggestion to test downstream projects,Unknown,2023-06-19T17:49:56Z,2023-06-20T16:41:47Z,0,
+pytest-dev/pluggy,405,Require new-style hooks to also be marked as hook-wrappers,Unknown,2023-06-19T16:56:09Z,2023-06-21T05:58:38Z,0,
+pytest-dev/pluggy,403,Upgrading pluggy to 1.1.0 causes KeyError,Unknown,2023-06-19T15:16:18Z,2023-06-19T16:54:34Z,19,
+pytest-dev/pluggy,402,"Version 1.1.0 breaks devpi with ""AttributeError: 'PluginManager' object has no attribute '_implprefix'""",Unknown,2023-06-19T12:30:03Z,2023-06-19T12:52:47Z,3,
+pytest-dev/pluggy,372,Please consider switching the build-system to flit_core to ease setuptools bootstrap,Unknown,2023-01-16T05:37:44Z,2023-01-16T08:05:41Z,4,
+pytest-dev/pluggy,358,incorrect hookimpl signature inspection for decorated functions,Bug,2022-07-31T16:00:38Z,2023-07-20T13:35:12Z,10,"bug, help wanted, easy"
+pytest-dev/pluggy,356,"Does pluggy work with all package managers (setuptools, poetry, ...)?",Question,2022-06-09T16:28:53Z,2022-08-03T09:17:01Z,1,question
+pytest-dev/pluggy,353,A small change about the add_hookspec method！,Unknown,2022-03-05T14:41:33Z,2022-03-05T18:02:11Z,1,
+pytest-dev/pluggy,351,pluggy vs namespace packages,Question,2022-02-06T05:57:19Z,2022-03-07T01:42:21Z,4,question
+pytest-dev/pluggy,350,Remove manual kwargs-only check?,Unknown,2022-01-16T13:08:13Z,2022-02-21T14:32:06Z,6,
+pytest-dev/pluggy,347,historic calls made through a subset_hook_caller get lost,Unknown,2022-01-14T15:34:37Z,2022-01-15T18:26:30Z,2,
+pytest-dev/pluggy,346,`PluginManager.subset_hook_caller` can cause high memory usage,Unknown,2022-01-14T15:15:47Z,2022-01-15T18:26:29Z,3,
+pytest-dev/pluggy,335,Add Kedro to the list of real world examples,Unknown,2021-10-22T15:53:46Z,2021-10-29T12:25:24Z,1,
+pytest-dev/pluggy,333,"Закрепите скопированные фрагменты, чтобы ",Unknown,2021-10-02T19:31:12Z,2021-10-02T20:07:16Z,1,
+pytest-dev/pluggy,331,Please review again my PR,Unknown,2021-09-07T14:05:11Z,2022-02-21T14:14:38Z,0,
+pytest-dev/pluggy,327,Plugins must be hashable,Documentation,2021-08-24T03:54:04Z,2021-08-26T19:47:00Z,3,"docs, easy"
+pytest-dev/pluggy,317,use intersphinx for references to pytest docs,Enhancement,2021-08-13T09:31:52Z,2021-08-14T16:18:33Z,0,enhancement
+pytest-dev/pluggy,315,resolve setuptools_scm issue where pluggy version is 0.0.0,Unknown,2021-08-10T14:18:33Z,2026-10-05T08:56:03Z,1,
+pytest-dev/pluggy,313,Prefix all internal modules with _ to clarify they're private,Unknown,2021-08-09T17:36:13Z,2021-08-10T13:58:38Z,0,
+pytest-dev/pluggy,309,Add official support for Python 3.9,Unknown,2021-08-09T12:10:15Z,2021-08-09T15:49:16Z,0,
+pytest-dev/pluggy,308,Drop support for Python 3.5,Unknown,2021-08-09T12:09:46Z,2021-08-09T15:49:16Z,0,
+pytest-dev/pluggy,306,How to define a hookspec with no hookimpl?,Unknown,2021-05-22T13:23:45Z,2021-05-22T14:29:07Z,1,
+pytest-dev/pluggy,305,Pluggy should install importlib_metadata for Python 3.7 or lower,Unknown,2021-04-27T12:46:32Z,2021-04-27T13:30:21Z,3,
+pytest-dev/pluggy,291,[Feature request] Remote plugins,Unknown,2021-04-03T14:12:46Z,2021-04-15T10:30:08Z,2,
+pytest-dev/pluggy,286,"Documentation mentions ""new in version 0.13.2"", but that version was still not released",Unknown,2021-02-11T08:40:50Z,2021-08-14T15:53:54Z,2,
+pytest-dev/pluggy,285,Is it possible to implement a method hook via entry_points?,Question,2020-11-12T22:14:31Z,2021-08-09T11:06:56Z,3,question
+pytest-dev/pluggy,284,"Question about ""Plugin method inheritance""",Unknown,2020-10-26T11:34:43Z,2022-08-03T09:20:31Z,2,
+pytest-dev/pluggy,281,Deeper inspection of hookspec for implementation,Unknown,2020-06-30T00:49:07Z,2022-01-15T22:05:12Z,3,
+pytest-dev/pluggy,278,old installed importlib_metadata triggers issues on python 3.8,Unknown,2020-06-15T09:19:29Z,2020-06-15T14:28:28Z,2,
+pytest-dev/pluggy,272,Drop support for Python 2,Unknown,2020-06-05T07:42:44Z,2020-06-10T15:20:00Z,2,
+pytest-dev/pluggy,267,Drop official support for Python 3.4,Unknown,2020-06-04T18:02:16Z,2020-06-06T20:23:33Z,0,deprecation
+pytest-dev/pluggy,260,_Result is unnecessary?,Unknown,2020-06-02T18:23:06Z,2023-06-17T14:44:56Z,9,
+pytest-dev/pluggy,259,default multicall swallows exceptions thrown by hook implementations that do not inherit from BaseException,Unknown,2020-05-23T03:05:59Z,2020-05-31T21:53:23Z,2,
+pytest-dev/pluggy,256,No module named importlib_metadata when using Python 2.7.17,Unknown,2020-04-10T15:39:26Z,2020-04-14T20:43:35Z,1,
+pytest-dev/pluggy,249,mark something as not a hook,Enhancement,2020-01-17T09:13:34Z,2026-05-27T09:42:32Z,11,"enhancement, help wanted"
+pytest-dev/pluggy,244,hookwrappers can't modify the in-flight exception without skipping later hookwrapper teardowns,Unknown,2020-01-03T02:21:57Z,2023-06-17T20:21:49Z,5,
+pytest-dev/pluggy,243,documentation old,Unknown,2019-11-24T15:22:20Z,2020-01-27T03:47:08Z,4,"bug, docs"
+pytest-dev/pluggy,241,testing structure is testing pytest's pluggy dependency,Unknown,2019-11-18T19:57:08Z,2019-11-19T13:57:02Z,4,
+pytest-dev/pluggy,237,[Bug] WinError 3 FileNotFoundError,Unknown,2019-10-10T01:43:51Z,2020-01-27T03:50:53Z,1,
+psf/requests,7633,"2.34.0+: merge_cookies raises ""You can only merge into CookieJar"" when http.cookiejar is loaded twice",Unknown,2026-10-08T09:54:09Z,2026-10-08T10:00:27Z,1,
+psf/requests,7624,CSOAI — Requests AI governance HTTP,Unknown,2026-09-15T03:47:20Z,2026-09-15T04:21:54Z,0,
+psf/requests,7623,tok perm test - close,Unknown,2026-09-12T14:58:18Z,2026-09-12T14:58:24Z,0,
+psf/requests,7622,Encoding of escaped values in parameter?,Question,2026-09-11T13:39:25Z,2026-09-11T13:39:33Z,1,"Question/Not a bug, actions/autoclose-qa"
+psf/requests,7621,API-provided proxies are silently overridden by environment variables; no per-request opt-out,Feature,2026-09-10T16:20:30Z,2026-09-10T16:20:40Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7618,Embed Agent-Friendly Score badge in README,Unknown,2026-09-05T15:05:51Z,2026-09-05T15:51:58Z,0,spam
+psf/requests,7615,Proposed fix for #5888: preserve manually-set Proxy-Authorization on initial request,Feature,2026-08-31T01:58:31Z,2026-08-31T01:58:41Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7611,"Discrepancy in status_codes.py: 102 mapped to ""early-hints"" instead of 103",Unknown,2026-08-26T14:32:51Z,2026-08-26T15:52:41Z,3,
+psf/requests,7607,SSRF: Unrestricted redirect following allows internal network access,Unknown,2026-08-24T01:12:55Z,2026-08-24T02:14:21Z,1,
+psf/requests,7605,Cookies are not sent when the URL contains credentials,Unknown,2026-08-17T01:52:01Z,2026-08-19T23:10:00Z,4,
+psf/requests,7602,Test issue,Unknown,2026-08-10T11:22:20Z,2026-08-10T11:23:09Z,0,
+psf/requests,7601,Support specifying adapter per-request,Feature,2026-08-09T14:55:02Z,2026-08-09T14:55:10Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7600,"`HTTPError.response` is annotated `Response | None`, but is never `None`",Unknown,2026-08-04T16:46:42Z,2026-08-04T18:42:49Z,3,
+psf/requests,7594,MockResponse.getheaders does not return headers,Unknown,2026-07-24T15:39:12Z,2026-07-24T16:10:53Z,1,
+psf/requests,7593,LookupDict does not implement full contract of the dict class,Unknown,2026-07-24T05:27:34Z,2026-07-24T11:31:47Z,0,
+psf/requests,7592,rfc7617 inconsistency,Unknown,2026-07-21T11:09:20Z,2026-07-21T15:04:17Z,3,
+psf/requests,7563,.,Unknown,2026-07-07T05:22:28Z,2026-07-07T05:22:29Z,0,
+psf/requests,7558,Feature Suggestion: Add Native requests.query() Support for HTTP QUERY Method,Feature,2026-07-04T07:24:14Z,2026-07-04T07:24:22Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7512,<spam>,Unknown,2026-06-13T01:11:43Z,2026-06-13T02:19:13Z,1,
+psf/requests,7511,<spam>,Unknown,2026-06-12T18:42:26Z,2026-06-12T18:43:16Z,0,
+psf/requests,7510,<spam>,Unknown,2026-06-12T18:17:45Z,2026-06-12T18:33:03Z,0,
+psf/requests,7509,<spam>,Unknown,2026-06-12T18:17:17Z,2026-06-12T18:34:08Z,0,
+psf/requests,7504,<spam>,Unknown,2026-06-08T20:18:32Z,2026-06-08T20:30:59Z,2,
+psf/requests,7465,"requests work when debugging (DAP, Neovim, debugpy) but not from commandline",Unknown,2026-05-20T09:10:51Z,2026-05-20T10:57:11Z,1,
+psf/requests,7462,Clarify contributor guidance location for first-time contributors,Unknown,2026-05-18T18:57:39Z,2026-05-19T10:49:57Z,1,
+psf/requests,7459,"`Session.get` docstring (added in #7429) is missing indentation, breaks Sphinx builds since v2.34.0",Unknown,2026-05-18T08:35:22Z,2026-05-18T15:03:14Z,1,
+psf/requests,7456,"typing.get_type_hints() fails on Response, PreparedRequest, and Request after 2.34.0",Unknown,2026-05-17T08:29:00Z,2026-05-18T14:20:17Z,7,
+psf/requests,7442,mypy warns about invalid types for headers,Unknown,2026-05-14T01:31:37Z,2026-05-14T16:19:11Z,2,
+psf/requests,7435,wafid.com Medical Centre select appointment system?,Unknown,2026-05-12T16:43:53Z,2026-05-12T22:28:13Z,2,
+psf/requests,7434,Inline annotations in 2.34.0 cause mypy error for Request json payloads,Unknown,2026-05-12T15:25:34Z,2026-05-13T14:43:19Z,8,
+psf/requests,7432,`prepare_body` stream detection regression,Unknown,2026-05-12T13:42:12Z,2026-05-12T17:51:03Z,1,
+psf/requests,7375,Tweak urllib3 version checker,Unknown,2026-04-20T13:22:54Z,2026-04-20T16:24:33Z,0,
+psf/requests,7359,[Docs] Sidebar is hidden in mobile layout,Unknown,2026-04-14T04:06:12Z,2026-04-14T18:03:50Z,3,
+psf/requests,7358,<spam>,Unknown,2026-04-13T18:45:20Z,2026-04-13T18:46:10Z,0,
+psf/requests,7353,[Docs] No clickable button in other pages can return back to the Home page,Unknown,2026-04-10T18:12:24Z,2026-04-11T19:39:26Z,1,
+psf/requests,7352,[Docs] Content in left sidebar cannot be extracted by gettext builder,Unknown,2026-04-10T16:39:34Z,2026-04-11T19:39:26Z,1,
+psf/requests,7335,`check_header_validity` does not reject null bytes and ASCII control characters in header names and values,Unknown,2026-04-05T22:06:02Z,2026-04-07T21:17:33Z,2,
+psf/requests,7324,<spam>,Unknown,2026-04-04T02:11:46Z,2026-04-04T02:12:41Z,0,
+psf/requests,7299,Code Review Submission - Comprehensive Analysis,Unknown,2026-03-27T17:18:04Z,2026-03-27T17:18:50Z,0,
+psf/requests,7284,Clarify problematic chardet dependency warning,Unknown,2026-03-22T14:28:52Z,2026-03-25T02:53:40Z,2,
+psf/requests,7276,CVE-2026-21441 pypi:urllib3/2.5.0 to urllib3 2.6.3,Unknown,2026-03-19T06:16:43Z,2026-03-19T06:37:35Z,1,
+psf/requests,7274,check_compatibility() naively expects only released versions of chardet and charset_normalizer,Unknown,2026-03-19T02:19:49Z,2026-03-19T03:54:50Z,2,
+psf/requests,7271,RFC: Adding inline type annotations to Requests,Unknown,2026-03-18T01:00:41Z,2026-06-05T03:11:58Z,20,
+psf/requests,7265,use milestones for better release management,Unknown,2026-03-13T12:01:15Z,2026-03-13T18:29:49Z,1,
+psf/requests,7248,Follow redirects - timeout waiting for connection to close,Unknown,2026-03-06T12:25:14Z,2026-03-06T14:27:58Z,3,
+psf/requests,7247,New chardet version,Unknown,2026-03-06T04:06:30Z,2026-03-06T04:22:23Z,5,
+psf/requests,7234,Quoted charset values are not detected by `get_encoding_from_headers`,Unknown,2026-03-01T19:31:14Z,2026-03-17T04:32:48Z,2,
+psf/requests,7231,MockResponse.getheaders() has two bugs: missing return and nonexistent method call,Unknown,2026-03-01T00:59:14Z,2026-03-03T19:28:53Z,0,
+psf/requests,7228,RequestsCookieJar shouldn't inherit from MutableMapping,Unknown,2026-02-28T00:02:54Z,2026-03-29T17:19:20Z,3,
+psf/requests,7222,Dependency warning,Unknown,2026-02-23T17:08:46Z,2026-02-23T18:31:20Z,4,
+psf/requests,7219,chardet 6 triggers RequestsDependencyWarning on stderr,Unknown,2026-02-22T13:29:04Z,2026-02-22T22:02:38Z,6,
+psf/requests,7209,TooManyRedirects exception loop when requesting FQDN URLs with a trailing dot,Unknown,2026-02-18T12:11:49Z,2026-04-17T16:47:19Z,2,Propose Close
+psf/requests,7198,`chardet` is preferred over explicit dependency `charset_normalizer`,Unknown,2026-02-09T16:05:21Z,2026-02-09T19:30:02Z,2,
+psf/requests,7182,<spam>,Unknown,2026-01-28T06:15:12Z,2026-01-28T06:16:34Z,0,
+psf/requests,7177,"AttributeError when passing None to utility functions (get_encoding_from_headers, parse_header_links)",Unknown,2026-01-20T16:13:55Z,2026-01-20T17:26:12Z,2,
+psf/requests,7172,<spam>,Unknown,2026-01-15T18:08:49Z,2026-01-15T18:12:27Z,0,
+psf/requests,7171,<spam>,Unknown,2026-01-15T18:08:49Z,2026-01-15T18:12:27Z,0,
+psf/requests,7170,<spam>,Unknown,2026-01-15T18:08:37Z,2026-01-15T18:12:27Z,2,
+psf/requests,7169,`timeout` is not a true end-to-end timeout (causes confusion + bugs),Unknown,2026-01-15T14:18:01Z,2026-01-15T15:26:49Z,1,
+psf/requests,7167,<spam>,Unknown,2026-01-12T09:35:42Z,2026-01-12T12:35:40Z,0,
+psf/requests,7166,<spam>,Unknown,2026-01-12T09:35:13Z,2026-01-12T12:35:07Z,0,
+psf/requests,7165,<spam>,Unknown,2026-01-12T09:34:52Z,2026-01-12T12:34:46Z,0,
+psf/requests,7164,<spam>,Unknown,2026-01-12T09:34:24Z,2026-01-12T12:34:34Z,0,
+psf/requests,7163,<spam>,Unknown,2026-01-12T09:34:02Z,2026-01-12T12:34:21Z,0,
+psf/requests,7162,<spam>,Unknown,2026-01-12T09:33:38Z,2026-01-12T12:34:06Z,0,
+psf/requests,7161,<spam>,Unknown,2026-01-12T09:33:17Z,2026-01-12T12:33:47Z,0,
+psf/requests,7160,<spam>,Unknown,2026-01-12T09:31:32Z,2026-01-12T12:33:12Z,0,
+psf/requests,7159,<spam>,Unknown,2026-01-12T09:31:11Z,2026-01-12T12:32:57Z,0,
+psf/requests,7158,<spam>,Unknown,2026-01-12T09:30:17Z,2026-01-12T12:32:35Z,0,
+psf/requests,7157,<spam>,Unknown,2026-01-12T09:28:14Z,2026-01-12T12:32:05Z,0,
+psf/requests,7156,Decode bytes for HTTP method names instead of builtin_str in requests/models.py,Unknown,2026-01-11T17:09:25Z,2026-01-11T20:13:50Z,0,
+psf/requests,7155,Decode bytes for HTTP method names in requests/models.py instead of using builtin_str,Unknown,2026-01-11T17:08:25Z,2026-01-11T20:13:33Z,0,
+psf/requests,7154,Decode bytes to string for HTTP method names in requests/models.py,Unknown,2026-01-11T17:07:41Z,2026-01-11T20:13:17Z,0,
+psf/requests,7153,builtin_str(method) incorrectly converts binary method names,Unknown,2026-01-11T17:02:49Z,2026-01-11T20:12:58Z,0,
+psf/requests,7152,builtin_str(method) incorrectly converts binary method names,Unknown,2026-01-11T16:57:22Z,2026-01-30T20:16:32Z,2,
+psf/requests,7150,"Query parameter keys set to None are silently converted to ""None""",Unknown,2026-01-08T23:35:23Z,2026-01-09T00:44:36Z,1,
+psf/requests,7140,Request for clarification: URL parsing behavior in Requests (RFC 3986 vs WHATWG),Question,2026-01-04T03:18:23Z,2026-01-04T03:18:34Z,1,"Question/Not a bug, actions/autoclose-qa"
+psf/requests,7134,Add clear best practices for using timeouts in the documentation,Feature,2025-12-29T00:11:56Z,2025-12-29T00:12:05Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7132,Improve documentation with best practices for request timeouts,Feature,2025-12-28T23:48:37Z,2025-12-28T23:48:46Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7126,requests that timeout are re-tried 3 times in some situations,Unknown,2025-12-19T00:13:00Z,2025-12-19T03:02:12Z,1,
+psf/requests,7118,<spam>,Unknown,2025-12-11T10:14:57Z,2025-12-11T10:58:34Z,0,
+psf/requests,7117,<spam>,Unknown,2025-12-11T10:14:04Z,2025-12-11T10:58:15Z,0,
+psf/requests,7116,<spam>,Unknown,2025-12-11T10:13:15Z,2025-12-11T10:57:55Z,0,
+psf/requests,7115,<spam>,Unknown,2025-12-11T10:09:20Z,2025-12-11T10:57:31Z,0,
+psf/requests,7114,<spam>,Unknown,2025-12-11T10:02:17Z,2025-12-11T10:56:51Z,0,
+psf/requests,7113,<spam>,Unknown,2025-12-11T10:01:03Z,2025-12-11T10:57:13Z,0,
+psf/requests,7112,<spam>,Unknown,2025-12-11T10:00:01Z,2025-12-11T10:59:01Z,0,
+psf/requests,7085,"self sign certificate validation error (requests-2.23.5, urllib3-2.5.0)",Unknown,2025-11-11T14:11:09Z,2025-12-19T12:04:46Z,4,
+psf/requests,7079,Feature Request: Add built-in logger hooks for all HTTP requests and responses,Feature,2025-11-01T15:23:46Z,2025-11-01T15:23:54Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7055,"Could not find a suitable TLS CA certificate bundle, invalid path: /agents/python/common/certifi/cacert.pem",Unknown,2025-10-21T10:29:31Z,2025-10-21T13:54:53Z,1,
+psf/requests,7048,"Cloudflare blocks my api bot, but not when I use http.client?",Question,2025-10-18T23:11:05Z,2025-10-18T23:11:12Z,1,"Question/Not a bug, actions/autoclose-qa"
+psf/requests,7047,Add Response Status Code to HTTPError Exception,Feature,2025-10-18T09:17:55Z,2025-10-18T09:18:03Z,1,"Feature Request, actions/autoclose-feat"
+psf/requests,7045,About connection release when maintaining sessions,Question,2025-10-16T06:43:43Z,2025-10-16T06:43:53Z,1,"Question/Not a bug, actions/autoclose-qa"
+pydantic/pydantic,14001,Negative fractional Unix timestamps produce the wrong datetime,Bug,2026-10-15T02:11:07Z,2026-10-15T10:23:59Z,0,bug V2
+pydantic/pydantic,13993,model_json_schema() does not honor by_alias=True for validation,Bug,2026-10-14T08:19:49Z,2026-10-14T14:18:50Z,0,"topic-json schema, bug V2"
+pydantic/pydantic,13991,Parametrized generic models no longer resolvable by `__module__`/`__qualname__` (pickle fails) since 2.14.0,Bug,2026-10-13T17:38:16Z,2026-10-14T09:27:23Z,0,bug V2
+pydantic/pydantic,13985,`JsonValue` serialization in Python mode is 3-4x slower than `Any`,Unknown,2026-10-13T06:17:58Z,2026-10-14T10:37:05Z,0,topic-performance
+pydantic/pydantic,13984,2.14 regression: Field(min_length/max_length) on Url-typed fields raises TypeError: object of type 'Url' has no len(),Bug,2026-10-13T05:30:18Z,2026-10-14T09:17:02Z,1,"bug V2, pending"
+pydantic/pydantic,13976,Sequence validation reconstructs named tuples incorrectly,Bug,2026-10-11T14:32:23Z,2026-10-11T16:33:31Z,0,bug V2
+pydantic/pydantic,13974,Templates aren't working on the conversion table documentation page,Unknown,2026-10-11T13:31:21Z,2026-10-11T18:42:12Z,1,
+pydantic/pydantic,13971,models_json_schema reuses a serialization body for a nested validation model,Bug,2026-10-10T03:07:54Z,2026-10-11T18:21:16Z,1,"topic-json schema, bug V2"
+pydantic/pydantic,13969,Huge int input to a timedelta field wraps to a small wrong timedelta,Bug,2026-10-10T03:07:50Z,2026-10-11T00:53:59Z,0,bug V2
+pydantic/pydantic,13965,`max_digits` whole-digit limit not enforced when a validator precedes `Field` on `Decimal`,Bug,2026-10-09T14:17:17Z,2026-10-10T23:29:54Z,2,bug V2
+pydantic/pydantic,13957,TypeError: ForwardRef.__init__() got an unexpected keyword argument 'is_class` on Python 3.10,Bug,2026-10-08T16:55:03Z,2026-10-09T13:47:09Z,3,bug V2
+pydantic/pydantic,13950,`TypeAdapter.json_schemas()` ignores an overridden `generate_definitions()` (regression in 2.14.0),Unknown,2026-10-07T22:28:39Z,2026-10-08T02:32:04Z,1,
+pydantic/pydantic,13946,"Agent skill: the discriminated union example uses TypeAlias, which Ruff flags",Unknown,2026-10-07T18:53:42Z,2026-10-07T20:07:50Z,1,
+pydantic/pydantic,13927,Perf: Avoid the Python tuple round trip between `ModelFieldsValidator` and `ModelValidator`,Unknown,2026-10-03T15:53:46Z,2026-10-08T16:53:44Z,4,topic-performance
+pydantic/pydantic,13925,JSON model validation allocates an unused extras dict per model when `extra` isn't `'allow'`,Unknown,2026-10-03T05:12:59Z,2026-10-08T18:15:56Z,2,topic-performance
+pydantic/pydantic,13919,TypedDict `closed`/`extra_items` (PEP 728) not inherited by subclasses; `extra_items=Never` and `ReadOnly[...]` fail,Bug,2026-10-02T11:51:27Z,2026-10-09T18:34:19Z,2,bug V2
+pydantic/pydantic,13908,`ZoneInfo` validation raises `IsADirectoryError`/`OSError` instead of `ValidationError` for some invalid keys,Unknown,2026-10-01T11:54:02Z,2026-10-01T21:11:34Z,2,
+pydantic/pydantic,13900,Publish the SkipJsonSchema example in the JSON Schema docs,Unknown,2026-09-30T01:56:15Z,2026-09-30T13:54:37Z,2,
+pydantic/pydantic,13888,IPv4Address accepts integer in JSON in non-strict mode,Documentation,2026-09-29T08:09:14Z,2026-09-29T19:39:26Z,0,documentation
+pydantic/pydantic,13870,Attribute-docstring inspection raises TypeError while cloudpickle reconstructs a local model in a fresh worker,Bug,2026-09-25T11:00:24Z,2026-09-25T19:41:23Z,0,bug V2
+pydantic/pydantic,13868,multiple_of=0 still raises ZeroDivisionError for non-native numeric types,Bug,2026-09-25T08:13:20Z,2026-09-25T19:12:38Z,1,bug V2
+pydantic/pydantic,13867,`FieldInfo.get_default` is 5-6x slower on 2.13 because of a relative import in the function body,Unknown,2026-09-25T08:01:37Z,2026-09-25T19:40:53Z,0,
+pydantic/pydantic,13860,Field(multiple_of=0) panics with an uncatchable PanicException instead of raising a user error,Bug,2026-09-24T17:09:41Z,2026-09-25T01:39:47Z,1,bug V2
+pydantic/pydantic,13857,"_FieldNameStack/_ModelTypeStack lose their pop() on exception, corrupting later unrelated schema builds",Unknown,2026-09-24T03:32:35Z,2026-09-25T01:49:07Z,0,
+pydantic/pydantic,13854,Track plugin-discovery crash with Python 3.15 global lazy imports,Unknown,2026-09-23T13:31:09Z,2026-09-23T14:56:55Z,1,
+pydantic/pydantic,13849,Publish wheels for 3.13 free-threading,Unknown,2026-09-23T01:15:35Z,2026-09-23T01:22:52Z,1,
+pydantic/pydantic,13845,JSON schema ignores propagated config for stdlib dataclasses (`extra='forbid'` validates but no `additionalProperties: false`),Bug,2026-09-22T09:52:14Z,2026-09-29T21:44:15Z,2,"topic-json schema, bug V2"
+pydantic/pydantic,13842,cvinvnte,Feature,2026-09-21T17:17:02Z,2026-09-21T17:58:46Z,0,feature request
+pydantic/pydantic,13840,Validation JSON schema keeps a numeric temporal `default` under `type: string`,Bug,2026-09-21T06:39:27Z,2026-09-29T20:17:28Z,3,"topic-json schema, bug V2"
+pydantic/pydantic,13838,Half the test suite is silently skipped on a Windows checkout without symlink privilege (tests/pydantic_core),Unknown,2026-09-20T15:11:32Z,2026-09-25T02:18:48Z,0,
+pydantic/pydantic,13835,pydantic.v1._hypothesis_plugin cannot be imported under pydantic 2,Unknown,2026-09-18T17:53:23Z,2026-09-25T02:28:13Z,5,
+pydantic/pydantic,13834,`create_model`'s `__validators__` annotation excludes the descriptor proxy returned by `model_validator`,Bug,2026-09-18T16:57:30Z,2026-09-29T19:33:21Z,4,"bug V2, pending"
+pydantic/pydantic,13833,Field(init=False) is not reflected in dataclass metadata,Bug,2026-09-18T16:38:22Z,2026-09-29T21:26:06Z,3,bug V2
+pydantic/pydantic,13817,Refcount corruption during GC when a `mode='wrap'` validator's `handler` outlives validation (shared validator tree traversed twice),Bug,2026-09-16T15:14:16Z,2026-10-14T16:08:06Z,3,bug V2
+pydantic/pydantic,13810,CSOAI — Pydantic AI governance validation,Unknown,2026-09-15T03:44:47Z,2026-09-15T06:54:45Z,0,
+pydantic/pydantic,13809,[GLD Serializer Benchmark] Python pydantic 2.13.5 — spec compliance misses,Unknown,2026-09-14T22:19:41Z,2026-09-16T20:04:32Z,0,
+pydantic/pydantic,13802,"Three error-reference examples no longer raise the error they document, and the docs test suite cannot detect it",Bug,2026-09-13T15:08:44Z,2026-09-16T21:16:03Z,2,bug V2
+pydantic/pydantic,13786,Derived alias config is stored in model_config and inherited as if declared,Unknown,2026-09-09T13:36:27Z,2026-09-25T00:29:37Z,0,
+pydantic/pydantic,13780,Concurrent TypeAdapter construction raises RuntimeError on free-threaded Python,Bug,2026-09-09T06:58:20Z,2026-09-09T13:58:21Z,0,bug V2
+pydantic/pydantic,13771,`validate_call` cannot call a function with a keyword parameter named `self`,Bug,2026-09-07T12:50:08Z,2026-09-07T13:15:03Z,1,bug V2
+pydantic/pydantic,13764,Pipeline API `multiple_of()` rejects every `timedelta` and raises `TypeError` for `date`/`time`/`datetime`,Unknown,2026-09-06T07:04:33Z,2026-09-07T07:52:31Z,1,
+pydantic/pydantic,13760,"InstanceOf is callable at runtime but typed as non-callable, preventing runtime annotation introspection",Bug,2026-09-04T08:01:18Z,2026-09-04T08:32:02Z,2,"bug V2, pending"
+pydantic/pydantic,13739,`gt`/`ge`/`lt`/`le` on `Decimal` are missing from the JSON Schema for string values,Bug,2026-08-29T20:19:23Z,2026-08-30T08:33:15Z,2,"bug V2, pending"
+pydantic/pydantic,13729,Smart union selects the wrong model in JSON mode with a before validator,Bug,2026-08-28T00:39:04Z,2026-08-28T08:11:13Z,4,"bug V2, backport-2.13"
+pydantic/pydantic,13727,Optional field should be  immutable once set and if not set (default value of None) should be allowed to be set,Unknown,2026-08-27T19:40:55Z,2026-08-27T20:53:37Z,4,awaiting author response
+pydantic/pydantic,13716,validate_by_alias=False still produces a validation JSON schema keyed by the alias,Bug,2026-08-26T14:39:32Z,2026-08-27T10:19:34Z,2,"topic-json schema, bug V2"
+pydantic/pydantic,13713,str_min_length and str_max_length are enforced by the validator but absent from the JSON schema,Bug,2026-08-26T08:56:15Z,2026-08-26T11:53:18Z,0,"topic-json schema, bug V2"
+pydantic/pydantic,13707,ParamSpec type alias crashes model creation,Bug,2026-08-25T15:45:28Z,2026-08-25T16:01:48Z,1,"bug V2, pending"
+pydantic/pydantic,13704,"Length constraints on deque, Counter and OrderedDict emit the string JSON Schema keywords (minLength) instead of minItems/minProperties",Bug,2026-08-25T06:00:25Z,2026-09-17T11:52:29Z,10,"topic-json schema, bug V2, topic-annotations"
+pydantic/pydantic,13701,"Type mismatch of `model_dump` when using `mode=""plain""` serializer",Bug,2026-08-24T12:40:34Z,2026-08-25T08:20:20Z,5,"bug V2, pending"
+pydantic/pydantic,13692,model_dump_json crashes on a SecretStr field with an unvalidated None default (internal AttributeError instead of null/warning),Bug,2026-08-23T02:59:18Z,2026-08-24T10:35:17Z,2,bug V2
+pydantic/pydantic,13687,`populate_by_name` (and implicit `validate_by_name` when `validate_by_alias=False`) is ignored by `@validate_call`,Bug,2026-08-20T03:26:47Z,2026-08-24T09:26:30Z,1,bug V2
+pydantic/pydantic,13675,`TypeAdapter` config not used for JSON Schema generation,Bug,2026-08-17T11:57:04Z,2026-08-17T20:24:26Z,0,"topic-json schema, bug V2"
+pydantic/pydantic,13671,Docs: Support URL with explicit version for the latest version,Unknown,2026-08-17T07:36:41Z,2026-08-17T20:32:53Z,1,
+pydantic/pydantic,13664,"JSON Schema ignores `ser_json_temporal`, so serialization schemas contradict `model_dump_json()` output",Unknown,2026-08-16T16:43:24Z,2026-08-17T02:21:32Z,1,
+pydantic/pydantic,13661,"Runtime by_name/by_alias arguments dropped by model_validator(mode=""wrap"")",Bug,2026-08-14T15:14:35Z,2026-08-17T06:21:37Z,3,"bug V2, topic-validators-serializers"
+pydantic/pydantic,13660,`None` is not treated as `Literal[None]` when annotating the discriminator in discriminated unions.,Bug,2026-08-14T08:13:10Z,2026-08-16T21:01:08Z,3,bug V2
+pydantic/pydantic,13653,[Bug] Experimental pipeline .len() adds redundant Python-level validation for native length types,Unknown,2026-08-12T22:38:13Z,2026-08-16T20:22:19Z,4,
+pydantic/pydantic,13647,`SerializeAsAny` fails on a deferred model: `TypeError: 'MockValSer' object is not an instance of 'SchemaSerializer'`,Bug,2026-08-12T11:58:08Z,2026-10-06T15:14:20Z,5,bug V2
+pydantic/pydantic,13645,TypeError: unhashable type: 'list' in match_type for PEP 695 aliases with a ParamSpec (regression in 2.14.0b1),Unknown,2026-08-12T10:48:36Z,2026-08-12T13:03:54Z,1,
+pydantic/pydantic,13631,JSON schema discriminator mapping uses Python-style `True`/`False` keys for `bool` discriminators,Unknown,2026-08-11T12:31:28Z,2026-08-11T13:56:16Z,0,
+pydantic/pydantic,13630,`Decimal` json schema pattern relies on look-around assertions,Bug,2026-08-11T12:07:44Z,2026-08-17T07:11:40Z,4,"bug V2, pending"
+pydantic/pydantic,13621,Memory leak: transient models using Enum methods or Field(exclude_if=...) survive GC,Bug,2026-08-10T14:37:52Z,2026-08-11T10:41:33Z,3,bug V2
+pydantic/pydantic,13617,Cannot create `defauldict` field with `dict` value type,Feature,2026-08-10T09:19:35Z,2026-08-27T11:30:10Z,1,feature request
+pydantic/pydantic,13609,Real usage of alias_priority,Bug,2026-08-08T20:53:06Z,2026-08-08T21:19:38Z,1,"bug V2, pending"
+pydantic/pydantic,13602,Allow access to strict-mode JSON type coercions after JSON decode,Feature,2026-08-08T01:09:52Z,2026-08-08T09:47:50Z,2,feature request
+pydantic/pydantic,13601,"model_dump(exclude=...) is silently ignored in python mode when a wrap model_serializer is gated with when_used=""json""",Bug,2026-08-07T21:29:02Z,2026-08-24T15:50:45Z,2,"bug V2, topic-validators-serializers"
+pydantic/pydantic,13599,PEP 695 type aliases don't work with callable discriminators,Bug,2026-08-07T15:56:55Z,2026-08-08T09:19:44Z,0,"bug V2, topic-discriminated unions"
+pydantic/pydantic,13592,Strict not in ValidationInfo when using with_info_after_validator_function,Bug,2026-08-05T10:25:51Z,2026-08-05T10:45:21Z,1,"bug V2, pending"
+pydantic/pydantic,13579,Allow arbitrary core schemas for serialization,Feature,2026-08-04T06:55:20Z,2026-08-18T16:21:59Z,1,feature request
+pydantic/pydantic,13564,Pipeline API raises `SchemaError` for numeric constraints not coercible to the schema type,Unknown,2026-08-01T15:52:29Z,2026-08-01T16:01:36Z,1,
+pydantic/pydantic,13520,Generic model parametrization drops field defaults and typevar substitution after `__annotations__` is read on a metaclass (Python <= 3.13),Bug,2026-07-27T16:25:58Z,2026-07-27T20:43:52Z,0,bug V2
+pydantic/pydantic,13507,Experimental pipeline: every constraint chained after `ge`/`lt`/`le` is dropped from the JSON schema,Bug,2026-07-27T02:12:52Z,2026-07-29T09:31:00Z,0,bug V2
+pydantic/pydantic,13467,Support Ellipsis,Feature,2026-07-18T20:46:16Z,2026-08-03T19:07:40Z,1,feature request
+pydantic/pydantic,13465,Generic __pydantic_extra__ typevar substitution lost in non-generic subclasses of parametrized models,Unknown,2026-07-18T14:52:53Z,2026-07-20T08:43:09Z,0,
+pydantic/pydantic,13461,[benchmark] Request for call-path / fairness review (GLD.SerializerBenchmark),Unknown,2026-07-17T23:02:39Z,2026-07-20T06:20:34Z,1,
+pydantic/pydantic,13460,Unexpected serialization schema with `ValidateAs`,Bug,2026-07-17T16:18:56Z,2026-08-03T12:32:08Z,0,bug V2
+pydantic/pydantic,13453,RootModel.model_dump() typing signature rejects supported serialization arguments,Bug,2026-07-16T16:48:25Z,2026-07-16T20:47:53Z,1,bug V2
+pydantic/pydantic,13450,Experimental pipeline: `Interval` bounds of zero are silently dropped,Unknown,2026-07-16T08:47:51Z,2026-07-16T20:33:25Z,0,
+pydantic/pydantic,13448,Model serialization issue with def_build + named tuple,Bug,2026-07-15T20:30:05Z,2026-08-05T10:48:16Z,5,"bug V2, topic-namedtuple"
+pydantic/pydantic,13431,missing_sentinel_error raised for fields with other types allowed,Bug,2026-07-10T20:22:40Z,2026-07-13T09:15:46Z,3,"bug V2, pending"
+pydantic/pydantic,13423,"`to_json` `temporal_mode=""seconds""`/`""milliseconds""` ignores the timezone offset, producing a wrong unix timestamp for aware datetimes",Bug,2026-07-09T03:58:33Z,2026-07-16T20:12:29Z,1,bug V2
+encode/httpx,3663,Documentation about SSL_CERT_FILE environment variable is not correct,Unknown,2025-09-11T10:00:08Z,2025-09-11T12:12:17Z,1,
+encode/httpx,3627,httpx.AsyncHTTPTransport and httpx.HTTPTransport reload from disk space default ca bundle on every creation,Unknown,2025-08-13T01:43:56Z,2025-08-13T12:55:10Z,1,
+encode/httpx,3615,Deadlock: Stream Synchronization Issue Between httpcore and h2,Unknown,2025-07-28T10:01:20Z,2025-08-04T22:04:43Z,1,
+encode/httpx,3604,Docs are incorrect about SSL_CERT_FILE behavior,Unknown,2025-07-09T14:55:40Z,2025-07-09T20:27:01Z,2,
+encode/httpx,3602,httpx.BaseTransport dropped from 0.28.1 to 1.0.dev1,Unknown,2025-07-07T07:27:14Z,2025-07-14T15:49:14Z,2,
+encode/httpx,3578,naming problem with your tool,Unknown,2025-05-22T12:34:40Z,2025-05-22T12:37:08Z,0,
+encode/httpx,3563,Making removal of space from JSON encoding configurable and documenting the behaviour,Unknown,2025-05-06T06:29:42Z,2025-05-06T10:10:19Z,4,
+encode/httpx,3562,httpx.ConnectError: getaddrinfo failed on Windows using Python 3.13.3 with Supabase REST API,Unknown,2025-05-05T02:47:25Z,2025-05-05T06:04:26Z,1,
+encode/httpx,3553,iter_bytes w/ chunk_size ignores last non-full chunk,Unknown,2025-04-22T23:53:16Z,2025-05-09T10:08:32Z,1,
+encode/httpx,3550,Again httpx==0.28.1: params overrides query string in url,Unknown,2025-04-17T13:18:23Z,2025-04-17T16:24:35Z,2,
+encode/httpx,3548,Python 3.14 a6/a7 Compatibility Issue with httpx 0.28.1 and typing.Union,Unknown,2025-04-10T22:09:06Z,2025-04-11T02:47:47Z,2,
+encode/httpx,3544,Unable to perform operation on <TCPTransport closed=True reading=False 0x558a7fd773a0>; the handler is closed,Unknown,2025-04-03T18:54:11Z,2025-04-17T16:26:24Z,3,
+encode/httpx,3539,tame71267@gmail.com‬‏,Unknown,2025-03-28T18:18:31Z,2025-03-28T20:04:34Z,0,
+encode/httpx,3533,Load client certificate from string instead of file,Unknown,2025-03-21T03:40:02Z,2025-03-21T07:16:58Z,1,
+encode/httpx,3522,bug: multipart/formdata boundary is not set in header,Unknown,2025-03-03T14:01:35Z,2025-03-06T17:21:49Z,2,
+encode/httpx,3503,ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007),Unknown,2025-02-13T00:24:49Z,2025-02-14T10:04:38Z,1,
+encode/httpx,3496,[Potential issue] Using AsyncClient leads to OOM,Unknown,2025-02-10T18:28:41Z,2025-02-12T11:19:46Z,1,
+encode/httpx,3483,Breaking Change in `httpx` 0.28.1: Handling of Empty `params` in `URL`,Unknown,2025-01-25T13:44:27Z,2025-01-26T10:55:35Z,2,
+encode/httpx,3482,http/2 not working correctly,Unknown,2025-01-25T13:29:36Z,2025-02-14T10:06:12Z,1,
+encode/httpx,3477,AsyncClient doesn't read proxy settings from environment variables while HTTPClient does  ,Unknown,2025-01-16T04:09:52Z,2025-04-17T16:27:29Z,5,
+encode/httpx,3474,"我想要知道 httpx 的 proxies 底层设计原理,为什么可以达到 90% 的成功率,而 requests 只有 20% 成功率",Unknown,2025-01-15T05:48:24Z,2025-01-20T13:14:44Z,3,
+encode/httpx,3463,Certain websites with HTTP/2 only protocol implementations return StreamReset stream_id:1 [Detailed Repro],Unknown,2024-12-23T01:28:08Z,2024-12-23T01:35:09Z,1,
+encode/httpx,3458,"Conflict Between Python httpx Module and Project Discovery ""httpx"" Tool",Unknown,2024-12-19T05:05:38Z,2024-12-19T05:45:46Z,1,
+encode/httpx,3453,Connections in the pool never get to the idle state when a proxy is being used,Unknown,2024-12-13T12:23:58Z,2024-12-13T12:31:33Z,0,
+encode/httpx,3446,"httpx.AsyncClient stream on different os, data different",Unknown,2024-12-07T13:41:14Z,2024-12-08T14:42:23Z,1,
+encode/httpx,3443," from httpx._types import AuthTypes, CertTypes, CookieTypes, HeaderTypes, VerifyTypes ImportError: cannot import name 'VerifyTypes' from 'httpx._types' (/usr/local/lib/python3.11/site-packages/httpx/_types.py)",Unknown,2024-12-03T18:19:40Z,2024-12-03T18:34:46Z,3,
+encode/httpx,3441,httpx.ReadError: [SSL: TLSV13_ALERT_CERTIFICATE_REQUIRED] tlsv13 alert certificate required for version 0.28.0,Unknown,2024-12-03T13:53:13Z,2024-12-09T15:29:03Z,4,
+encode/httpx,3433,Missing query params in url when params option is set,Unknown,2024-12-01T05:56:19Z,2025-02-07T10:50:36Z,28,
+encode/httpx,3431,AsyncHttpxClientWrapper has no attribute '_state' in v0.28.0,Unknown,2024-11-30T15:27:45Z,2024-12-03T07:42:22Z,1,
+encode/httpx,3424,Drop-in replacement for `proxies` argument in (httpx.post),Unknown,2024-11-29T03:05:57Z,2024-11-29T09:19:41Z,8,
+encode/httpx,3414,GET request to Brightcove returns `200 OK` using requests but `404 NOT FOUND` in httpx,Unknown,2024-11-25T18:17:16Z,2024-11-27T10:58:50Z,2,
+encode/httpx,3413,Prevent encoding '+' sign,Unknown,2024-11-24T20:27:26Z,2024-11-27T10:59:07Z,1,
+encode/httpx,3411,Zstandard data is incomplete on HEAD requests,Unknown,2024-11-22T09:32:39Z,2024-11-22T11:42:52Z,0,
+encode/httpx,3386,#proxy Please add support for socks5h proxy support for DNS through socks5,Unknown,2024-11-01T05:21:35Z,2024-11-01T16:21:40Z,1,
+encode/httpx,3381,Cleanup `_utils.py` functions. ✨🧹✨,Unknown,2024-10-29T20:29:01Z,2024-11-27T11:01:15Z,4,refactor
+encode/httpx,3363,Ensure JSON representation is compact.,Unknown,2024-10-24T19:08:04Z,2024-10-28T15:06:52Z,6,perf
+encode/httpx,3354,Intersphinx catalog to link to the documentation,Documentation,2024-10-21T22:59:09Z,2025-02-14T10:28:11Z,3,docs
+encode/httpx,3349,`mounts` kwarg to `AsyncClient` is not documented in the docstring,Unknown,2024-10-17T18:03:33Z,2026-09-18T09:48:37Z,4,
+encode/httpx,3332, URL.host returns Punycode instead of Unicode for some URLs,Unknown,2024-10-04T13:51:47Z,2024-10-04T16:46:25Z,0,
+encode/httpx,3313,Misleading error when header value is None,Unknown,2024-09-23T18:31:16Z,2024-09-26T19:02:52Z,2,
+encode/httpx,3308,Add the possibility to update client proxy,Unknown,2024-09-20T23:16:04Z,2024-09-23T10:24:23Z,0,
+encode/httpx,3306,"Support DigestAuth with ""x-www-authenticate"" in first response header",Unknown,2024-09-19T14:20:56Z,2024-09-19T14:26:10Z,0,
+encode/httpx,3302,not support headers :authority,Unknown,2024-09-13T08:39:52Z,2024-09-13T10:28:03Z,0,
+encode/httpx,3301,_load_client_certs() should raise an error if `cert` could not be handled.,Unknown,2024-09-12T18:53:52Z,2024-10-08T12:05:08Z,4,
+encode/httpx,3298,"When making HTTPS requests, the following error was encountered: ` httpx ConnectError: [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED]",Unknown,2024-09-10T07:18:13Z,2024-09-10T10:02:31Z,0,
+encode/httpx,3297,V2.7 connect localhost fail,Unknown,2024-09-05T01:08:16Z,2024-09-05T03:33:38Z,0,
+encode/httpx,3283,407 Proxy Authentication Required,Unknown,2024-08-27T06:10:10Z,2024-08-27T11:45:57Z,0,
+encode/httpx,3282,Added web socket,Unknown,2024-08-26T14:37:22Z,2024-08-26T15:27:04Z,1,
+encode/httpx,3277," error: ""HTTPError"" has no attribute ""response""  [attr-defined]",Unknown,2024-08-22T13:42:04Z,2024-08-22T14:53:57Z,8,
+encode/httpx,3268,Module 'httpx' has no attribute 'BasicAuthentication' - Documentation is not up-to-date,Unknown,2024-08-14T09:40:32Z,2024-08-27T12:10:14Z,1,
+encode/httpx,3261,How to force enable HTTP/2.0,Unknown,2024-08-08T17:50:03Z,2024-08-09T07:32:36Z,5,
+encode/httpx,3257,Random httpx.ConnectError,Unknown,2024-08-02T12:01:04Z,2024-08-07T12:58:21Z,0,
+encode/httpx,3243,httpx能支持get或者post请求的时候传入代理，而不是httpx.AsyncClient初始化的时候传入吗,Unknown,2024-07-19T01:34:06Z,2024-07-19T06:25:50Z,0,
+encode/httpx,3236,Httpx connection Nonetype error,Unknown,2024-07-11T10:22:15Z,2024-07-11T12:47:53Z,0,
+encode/httpx,3235,BasicAuth vs BasicAuthentication,Unknown,2024-07-08T12:23:53Z,2024-07-15T06:30:02Z,2,
+encode/httpx,3232,How to implement failed retry,Unknown,2024-06-28T00:40:18Z,2024-06-28T16:51:36Z,0,
+encode/httpx,3223,http2协议发送请求会发送两次，第一次数据，第二次空包End Stream，如何将第二次空包的End Stream放到第一次包中,Unknown,2024-06-14T10:14:33Z,2024-06-14T10:15:28Z,0,
+encode/httpx,3218,HTTPX and Celery \ GEvent Issue ,Unknown,2024-06-09T22:28:18Z,2024-10-02T18:58:38Z,6,
+encode/httpx,3203,Authentification docs reference non-existing class,Unknown,2024-05-17T07:53:03Z,2024-08-27T12:10:34Z,2,
+encode/httpx,3196,"Shipping broken. ""Could not find module httpx"" even when installed. ",Unknown,2024-05-11T07:14:07Z,2024-05-11T08:07:17Z,0,
+encode/httpx,3195,502 Error When Using Global Proxy,Unknown,2024-05-11T05:29:10Z,2024-05-11T08:09:20Z,0,
+encode/httpx,3194,Pressure test httpx Slower and slower,Unknown,2024-05-08T07:18:01Z,2024-05-10T09:58:36Z,4,
+encode/httpx,3181,"Install httpx without pulling anyio, trio and socks",Unknown,2024-04-30T07:11:42Z,2024-04-30T09:18:43Z,1,
+encode/httpx,3170,add more type checking in params/form-data,Unknown,2024-04-17T11:54:22Z,2024-09-27T10:57:54Z,17,
+encode/httpx,3157,"[docs] broken link to ""see also: request instances""",Unknown,2024-04-03T09:47:01Z,2024-04-04T07:31:55Z,1,
+encode/httpx,3146,Set proxy for a single request,Unknown,2024-03-16T03:33:38Z,2024-04-30T09:20:38Z,0,
+encode/httpx,3140,"Httpx is not encoding ""%"" symbol while sending requests",Unknown,2024-03-11T10:49:09Z,2024-05-03T00:09:09Z,1,
+encode/httpx,3127,Stricter type checking on request data.,Unknown,2024-03-01T15:42:45Z,2024-09-27T10:58:47Z,1,user-experience
+encode/httpx,3117,Httpx behaving differently than requests?,Unknown,2024-02-26T02:40:32Z,2024-02-26T14:11:01Z,3,
+encode/httpx,3113,Installation Error,Unknown,2024-02-22T17:04:50Z,2024-02-26T16:06:08Z,0,
+encode/httpx,3111,0.27.0: replacing `app=app` with `transport=ASGITransport(app)` doesn't type check,Unknown,2024-02-22T12:50:59Z,2024-02-23T13:36:46Z,0,
+encode/httpx,3101,"httpx package not encoding ""%"" as ""%25"" while sending request",Unknown,2024-02-21T05:39:54Z,2024-02-21T09:48:19Z,0,
+encode/httpx,3099,Gunicorn worker fails to boot due to NotImplementedError ,Unknown,2024-02-19T05:17:59Z,2024-02-19T11:46:43Z,1,
+encode/httpx,3092,Problem with proxy and streaming,Unknown,2024-02-13T01:54:51Z,2024-02-13T11:24:28Z,0,
+encode/httpx,3089,Send http request but try tls protocol upgrade,Unknown,2024-02-08T19:34:27Z,2024-02-09T16:44:44Z,3,
+encode/httpx,3029,Auth type makes problem in `dbt-duckdb` > `fsspec` > `webdav4` > `httpx`,Unknown,2023-12-31T16:14:09Z,2023-12-31T16:55:43Z,0,
+encode/httpx,3021,Base transport error,Unknown,2023-12-23T18:49:59Z,2023-12-23T19:19:16Z,0,
+encode/httpx,3017,Inconsistent Timeout Exception,Unknown,2023-12-21T19:35:47Z,2023-12-21T19:46:21Z,0,
+encode/httpx,3006,Httpx 5 second delay,Unknown,2023-12-15T22:05:13Z,2023-12-21T19:52:07Z,1,
+encode/httpx,3003,cannot reuse already awaited aclose()/athrow(),Unknown,2023-12-13T14:26:43Z,2023-12-14T11:17:20Z,0,
+encode/httpx,2985,Allow URLs where username or password contains unescaped '@'.,Bug,2023-12-06T13:48:21Z,2023-12-07T10:08:16Z,0,bug
+encode/httpx,2977,httpx.ConnectError: [Errno -2] Name or service not known using Docker Supabase Image,Unknown,2023-12-04T17:00:52Z,2023-12-14T11:39:40Z,0,
+encode/httpx,2975,Connection hangs/does not timeout after 350 seconds.,Unknown,2023-12-04T06:24:55Z,2023-12-05T13:00:43Z,1,
+encode/httpx,2960,Catch asyncio.CancelledError and raise GeneratorExit in aiter functions,Unknown,2023-11-24T18:32:58Z,2023-11-28T14:33:31Z,0,
+encode/httpx,2956,"httpx use async mode make a get request,but get the null content from response",Unknown,2023-11-22T16:57:10Z,2023-11-23T10:56:36Z,0,
+encode/httpx,2948,please support nonstandard http request,Unknown,2023-11-17T09:57:42Z,2023-11-17T17:04:32Z,1,
+encode/httpx,2946,Unable to override cookie policy,Unknown,2023-11-15T01:09:23Z,2023-11-20T13:07:17Z,0,
+encode/httpx,2934,Fix `httpcore>=0.17.2` for lastest httpx version,Unknown,2023-11-09T21:14:24Z,2023-11-17T12:17:27Z,6,
+encode/httpx,2924,reques和httpx对同一个请求结果不一致,Unknown,2023-11-03T07:29:51Z,2023-11-03T12:39:45Z,0,
+encode/httpx,2907,httpcore dependency issue with httpx 0.25.0 [AttributeError: 'AsyncLock' object has no attribute '_anyio_lock'],Unknown,2023-10-29T23:49:48Z,2023-10-30T11:50:17Z,0,
+encode/httpx,2906,Support brotlicffi in tests,Unknown,2023-10-29T18:34:17Z,2023-11-10T15:07:06Z,4,
+encode/httpx,2898,error in client httpx,Unknown,2023-10-22T10:09:11Z,2023-10-23T11:50:04Z,0,
+encode/httpx,2890,AttributeError: 'AsyncLock' object has no attribute '_anyio_lock',Unknown,2023-10-12T10:08:56Z,2023-10-12T10:11:52Z,1,
+encode/httpx,2888,AsyncClient does not recognize a `cert` has been passed.,Unknown,2023-10-12T01:32:35Z,2023-10-13T01:30:29Z,1,
+encode/httpx,2884,Support httpcore >= 1.0.0,Unknown,2023-10-09T19:43:48Z,2023-11-02T14:41:27Z,5,
+encode/httpx,2883,ULR parser percent encoding corrupting query params,Unknown,2023-10-07T01:27:32Z,2023-12-15T11:35:18Z,10,
+encode/httpx,2868,Can't open the URL where the domain is set to resolve in /etc/hosts.,Unknown,2023-10-01T11:25:26Z,2023-10-13T10:17:48Z,2,
+encode/httpx,2864,Don't always encode forward slashes as `%2F` in query parameters,Unknown,2023-09-27T22:17:44Z,2023-09-29T13:46:09Z,2,
+encode/httpx,2834,h11._util.LocalProtocolError: can't handle event type Request when role=CLIENT and state=DONE,Unknown,2023-08-31T19:41:15Z,2023-08-31T21:41:27Z,1,
+encode/httpx,2826,Hope to be able to add fingerprint information,Unknown,2023-08-27T05:37:25Z,2023-08-27T15:47:14Z,1,
+encode/httpx,2823,Timeout issue,Unknown,2023-08-23T07:52:29Z,2023-08-23T08:39:36Z,6,
+encode/httpx,2819,udp proxy,Unknown,2023-08-16T00:01:38Z,2023-08-16T01:33:16Z,1,
+encode/httpx,2814,RDNS parameter support for SOCKS proxies (socks4h/socks5h) ,Unknown,2023-08-03T12:30:48Z,2023-08-03T13:17:24Z,1,
+encode/httpx,2810,ASGI `raw_path` scope key should not include the query string portion.,Unknown,2023-08-02T05:39:03Z,2023-12-11T15:45:22Z,6,
+encode/httpx,2795,"HTTPX returns 403, but requests 200.",Unknown,2023-07-28T16:38:28Z,2023-07-28T20:28:12Z,1,
+encode/httpx,2794,Change the type of `Extensions` from `Mapping` to `MutableMapping`.,Unknown,2023-07-28T11:37:52Z,2023-09-11T06:29:24Z,0,
+encode/httpx,2788,DigestAuthentication not working,Unknown,2023-07-26T14:29:34Z,2023-09-15T09:53:10Z,7,
+encode/httpx,2780,"When sending packets with http 2.0, there is a problem that the host value is continuously transmitted.",Unknown,2023-07-18T04:57:13Z,2023-07-18T21:41:45Z,1,
+encode/httpx,2774,Proposal: make `raise_for_status` chainable,Unknown,2023-07-15T08:02:33Z,2023-07-15T08:06:50Z,0,
+encode/httpx,2762,error,Unknown,2023-07-09T15:37:26Z,2023-07-09T18:52:02Z,1,
+encode/httpx,2761,"HTTP/2 error during request `KeyError: (<ConnectionState.CLOSED: 3>, <ConnectionInputs.SEND_HEADERS: 0>)`",Unknown,2023-07-09T15:12:26Z,2023-07-09T15:26:33Z,1,
+encode/httpx,2760,_send_single_request logs sensitive data / leaks credentials,Unknown,2023-07-08T15:26:02Z,2023-07-10T08:44:15Z,0,
+encode/httpx,2759,Logged Exceptions contain sensitive data ,Unknown,2023-07-07T13:13:18Z,2023-07-10T08:41:08Z,0,
+encode/httpx,2748,Client Side Certificate: support for passing certificate and private key as the actual raw string & I/O stream object ,Unknown,2023-06-24T09:36:47Z,2023-06-26T08:47:01Z,1,
+encode/httpx,2738,Cookies are not being imported properly?,Unknown,2023-06-08T02:38:45Z,2023-06-08T04:24:54Z,0,
+encode/httpx,2721,"Use percent-encoding for `/` in query params, for better robustness.",Enhancement,2023-05-25T17:26:08Z,2023-06-09T09:06:58Z,4,enhancement
+encode/httpx,2718,Make elapsed time available in the `response` event hook,Unknown,2023-05-23T20:12:13Z,2023-05-26T11:45:03Z,0,
+encode/httpx,2715,Add `socket_options` to `httpx.HTTPTransport`.,Enhancement,2023-05-23T11:08:37Z,2023-05-24T08:42:40Z,0,enhancement
+encode/httpx,2713,"If `params=...` is passed then replace any existing query parameters, rather than merge them.",Unknown,2023-05-22T13:29:39Z,2023-06-14T10:09:42Z,5,
+encode/httpx,2712,Reverting #2354,Unknown,2023-05-21T14:18:09Z,2023-05-21T14:53:57Z,3,
+encode/httpx,2709,httpx ignores no_proxy and https_proxy in docker-compose,Unknown,2023-05-19T09:02:03Z,2023-05-19T10:09:48Z,0,
+encode/httpx,2707,0.24.1 is not released to pypi,Unknown,2023-05-18T19:21:45Z,2023-05-19T00:50:54Z,1,
+encode/httpx,2706,Unable to get cookies,Unknown,2023-05-17T19:34:58Z,2023-05-18T12:57:18Z,3,

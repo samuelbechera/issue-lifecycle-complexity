@@ -1,0 +1,358 @@
+{
+ "args": {
+  "all": true,
+  "allow_pending": false,
+  "api_base": null,
+  "approved_full_collection": true,
+  "dataset": null,
+  "pilot": false,
+  "refresh_frame": false,
+  "refresh_metadata": false,
+  "repos": null,
+  "resample": false
+ },
+ "config": {
+  "api_base": "https://api.github.com",
+  "api_version": "2022-11-28",
+  "backoff_base_seconds": 2.0,
+  "backoff_cap_seconds": 300.0,
+  "bot_login_patterns": [
+   "\\[bot\\]$"
+  ],
+  "cohort_end_utc": "2024-12-31T23:59:59Z",
+  "cohort_start_utc": "2024-01-01T00:00:00Z",
+  "config_version": 2,
+  "criteria_version": "selection_criteria_v2.md",
+  "known_bot_logins": [
+   "bors",
+   "rustbot",
+   "rust-highfive",
+   "rust-timer",
+   "rfcbot",
+   "rust-rfcbot",
+   "rust-log-analyzer",
+   "triagebot",
+   "gopherbot",
+   "typescript-bot",
+   "angular-robot",
+   "spring-projects-issues",
+   "elasticsearchmachine",
+   "elasticmachine",
+   "dependabot",
+   "renovate",
+   "codecov",
+   "stale",
+   "github-actions"
+  ],
+  "max_attempts": 8,
+  "max_issues_per_repository": 200,
+  "min_interval_seconds": {
+   "core": 0.75,
+   "search": 3.0
+  },
+  "per_page": 100,
+  "random_seed": 20261112,
+  "rate_limit_safety_margin": 5,
+  "request_timeout_seconds": 30,
+  "search_max_results_per_query": 1000
+ },
+ "dataset": "full",
+ "failed_repositories": [],
+ "finished_at": "2026-11-13T09:21:50.886660Z",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "pseudonym_key_fingerprint": "a3167d96968c",
+ "python": "3.13.7",
+ "repositories": {
+  "angular/angular": {
+   "already": 0,
+   "events": 3025,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "astral-sh/uv": {
+   "already": 0,
+   "events": 2854,
+   "fetched": 200,
+   "multi_page": 2,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "caddyserver/caddy": {
+   "already": 0,
+   "events": 2390,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "elastic/elasticsearch": {
+   "already": 0,
+   "events": 6386,
+   "fetched": 200,
+   "multi_page": 2,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "encode/httpx": {
+   "already": 0,
+   "events": 709,
+   "fetched": 72,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "fmtlib/fmt": {
+   "already": 0,
+   "events": 1338,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "godotengine/godot": {
+   "already": 0,
+   "events": 2473,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "gohugoio/hugo": {
+   "already": 0,
+   "events": 3829,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "golang/go": {
+   "already": 0,
+   "events": 3604,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "keycloak/keycloak": {
+   "already": 0,
+   "events": 4199,
+   "fetched": 200,
+   "multi_page": 2,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "netty/netty": {
+   "already": 0,
+   "events": 2419,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "numpy/numpy": {
+   "already": 200,
+   "events": 0,
+   "fetched": 0,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "ocornut/imgui": {
+   "already": 0,
+   "events": 1663,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "pallets/flask": {
+   "already": 0,
+   "events": 421,
+   "fetched": 76,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "pandas-dev/pandas": {
+   "already": 200,
+   "events": 0,
+   "fetched": 0,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "prettier/prettier": {
+   "already": 0,
+   "events": 1839,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "protocolbuffers/protobuf": {
+   "already": 0,
+   "events": 2841,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "psf/black": {
+   "already": 0,
+   "events": 1455,
+   "fetched": 194,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "psf/requests": {
+   "already": 0,
+   "events": 1037,
+   "fetched": 131,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "pydantic/pydantic": {
+   "already": 0,
+   "events": 2598,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "pytest-dev/pluggy": {
+   "already": 0,
+   "events": 103,
+   "fetched": 9,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "pytest-dev/pytest": {
+   "already": 0,
+   "events": 2257,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "python/mypy": {
+   "already": 92,
+   "events": 901,
+   "fetched": 108,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "react/react": {
+   "already": 0,
+   "events": 2549,
+   "fetched": 200,
+   "multi_page": 2,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "rust-lang/rust": {
+   "already": 0,
+   "events": 4226,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "spring-projects/spring-boot": {
+   "already": 0,
+   "events": 1733,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "syncthing/syncthing": {
+   "already": 0,
+   "events": 2233,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "tauri-apps/tauri": {
+   "already": 0,
+   "events": 2016,
+   "fetched": 200,
+   "multi_page": 1,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "tokio-rs/tokio": {
+   "already": 0,
+   "events": 2352,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "vitejs/vite": {
+   "already": 0,
+   "events": 1785,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  },
+  "vuejs/core": {
+   "already": 0,
+   "events": 1619,
+   "fetched": 200,
+   "multi_page": 0,
+   "skipped_no_issue": 0,
+   "status": "ok",
+   "unavailable": 0
+  }
+ },
+ "requests_version": "2.34.2",
+ "run_id": "20261113T081621Z_b3f13e",
+ "script": "collect_events_v2.py",
+ "started_at": "2026-11-13T08:16:21.692491Z",
+ "stats": {
+  "http_errors": {},
+  "network_errors": 0,
+  "rate_limit_wait_seconds": 0.0,
+  "rate_limit_waits": 0,
+  "requests": 5217,
+  "retries": 0
+ }
+}

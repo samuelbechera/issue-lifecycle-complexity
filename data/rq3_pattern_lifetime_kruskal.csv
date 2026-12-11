@@ -1,0 +1,2 @@
+total_observations,groups,degrees_of_freedom,kruskal_h,p_value,epsilon_squared,significant
+681,6,5,171.42603115000776,3.620946603776439e-35,0.24655708318519667,True

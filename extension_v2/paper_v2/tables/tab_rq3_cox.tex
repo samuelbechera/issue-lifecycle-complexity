@@ -1,0 +1,42 @@
+\begin{table}[!t]
+\caption{Cox models with time-varying activity, stratified by repository unless stated (all issues, $n=5\,682$, 4\,827 closures)}
+\label{tab:rq3cox}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{|l|r|c|}
+\hline
+\textbf{(a) All events up to $t$} & \textbf{HR} & \textbf{95\% CI} \\
+\hline
+Stratified by repository (primary) & 2.07 & 1.91-2.29 \\
+Not stratified & 1.67 & 1.43-1.96 \\
+Events counted with 1\,h lag & 1.40 & 1.28-1.52 \\
+Events counted with 24\,h lag & 1.33 & 1.21-1.44 \\
+\hline
+\end{tabular}
+
+\vspace{3pt}
+\begin{tabular}{|l|r|r|r|r|r|r|}
+\hline
+\textbf{(b) HR by age} & \textbf{0-1\,h} & \textbf{1-24\,h} & \textbf{1-7\,d} & \textbf{7-30\,d} & \textbf{30\,d-1\,yr} & \textbf{$>$1\,yr} \\
+\hline
+No lag & 4.48 & 2.23 & 1.92 & 1.77 & 1.84 & 1.44 \\
+1\,h lag & n/a & 1.16 & 1.48 & 1.55 & 1.58 & 1.29 \\
+24\,h lag & n/a & n/a & 1.18 & 1.43 & 1.47 & 1.25 \\
+\hline
+\end{tabular}
+
+\vspace{3pt}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{(c) Two covariates} & \textbf{HR last 30\,d} & \textbf{HR earlier} \\
+\hline
+No lag & 2.70 (2.43-2.98) & 0.98 (0.86-1.12) \\
+1\,h lag & 1.74 (1.56-1.92) & 1.05 (0.87-1.20) \\
+24\,h lag & 1.70 (1.52-1.93) & 1.05 (0.88-1.20) \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.95\columnwidth}{\scriptsize HR per one-unit increase of $\log(1+\text{events})$; HR\,$>1$ means faster closure. (a) one constant coefficient; (b) separate models per window of issue age (CIs in Fig.~\ref{fig:rq3surv}); (c) events of the last 30 days and earlier events as separate covariates. CIs: repository-cluster bootstrap.}
+\end{table}

@@ -1,0 +1,1074 @@
+clean,rule_type,issues,repositories,example_repository
+bug,Bug,843,13,angular/angular
+type: bug,Bug,229,4,pytest-dev/pytest
+c-bug,Bug,205,2,rust-lang/rust
+question,Question,193,6,astral-sh/uv
+enhancement,Enhancement,192,9,astral-sh/uv
+outdated,,187,1,gohugoio/hugo
+a-tokio,,173,1,tokio-rs/tokio
+frozen-due-to-age,,167,1,syncthing/syncthing
+frozenduetoage,,158,1,golang/go
+needs-triage,,143,1,syncthing/syncthing
+status: needs triage,,136,1,tauri-apps/tauri
+t: bug,Bug,128,1,psf/black
+locked-due-to-inactivity,,120,1,prettier/prettier
+t-compiler,,112,1,rust-lang/rust
+kind/bug,Bug,110,1,keycloak/keycloak
+status: unconfirmed,,109,1,react/react
+pending triage,,108,1,vitejs/vite
+bug v2,Bug,97,1,pydantic/pydantic
+>test-failure,Other,92,1,elastic/elasticsearch
+needsinvestigation,,92,2,gohugoio/hugo
+documentation,Documentation,90,9,astral-sh/uv
+inactive,,80,1,protocolbuffers/protobuf
+c-feature-request,Feature,73,2,rust-lang/rust
+help wanted,,70,8,astral-sh/uv
+resolution: stale,,65,1,react/react
+type: dependency-upgrade,Other,59,1,spring-projects/spring-boot
+pending,,58,2,pydantic/pydantic
+topic:editor,,58,1,godotengine/godot
+proposal,AMBIG,56,2,gohugoio/hugo
+archived,,53,1,godotengine/godot
+team:analytics,,52,1,elastic/elasticsearch
+regression,Bug,52,5,godotengine/godot
+feature request,Feature,52,3,psf/requests
+type: task,Other,51,1,spring-projects/spring-boot
+kind/enhancement,Enhancement,48,1,keycloak/keycloak
+i-ice,Bug,47,1,rust-lang/rust
+needstriage,,47,1,gohugoio/hugo
+feature,Feature,45,3,angular/angular
+>bug,Bug,45,1,elastic/elasticsearch
+backends,,45,1,ocornut/imgui
+duplicate,,44,7,astral-sh/uv
+>enhancement,Enhancement,44,1,elastic/elasticsearch
+:analytics/es|ql,,44,1,elastic/elasticsearch
+status: forward-port,,43,1,spring-projects/spring-boot
+discussion,Other,43,3,caddyserver/caddy
+needs triage,,41,2,angular/angular
+area: core,,41,1,angular/angular
+low-risk,,39,1,elastic/elasticsearch
+team/core-clients,,39,1,keycloak/keycloak
+type: feature request,Feature,37,2,react/react
+untriaged,,37,1,protocolbuffers/protobuf
+compiler/runtime,,36,1,golang/go
+component: react compiler,,36,1,react/react
+status/auto-expire,,35,1,keycloak/keycloak
+good first issue,,35,8,angular/angular
+needs:risk,,34,1,elastic/elasticsearch
+invalid,,34,6,caddyserver/caddy
+tools,,33,2,golang/go
+team/core-iam,,33,1,keycloak/keycloak
+crash,Bug,33,2,godotengine/godot
+needsfix,,33,1,golang/go
+p3-minor-bug,Bug,32,2,vitejs/vite
+react 19,,31,1,react/react
+closing candidate,,30,1,pandas-dev/pandas
+release/26.0.0,,30,1,keycloak/keycloak
+topic:rendering,,29,1,godotengine/godot
+stale,,29,2,gohugoio/hugo
+docs,Documentation,29,3,encode/httpx
+question/not a bug,Question,28,1,psf/requests
+team/cloud-native,,28,1,keycloak/keycloak
+m-sync,,27,1,tokio-rs/tokio
+status: invalid,,27,1,spring-projects/spring-boot
+actions/autoclose-qa,,27,1,psf/requests
+type: documentation,Documentation,27,2,spring-projects/spring-boot
+needs info,,26,3,caddyserver/caddy
+state: has pr,,26,1,angular/angular
+e-help-wanted,,25,2,rust-lang/rust
+topic:gui,,25,1,godotengine/godot
+topic:3d,,24,1,godotengine/godot
+needs reproduction,,24,2,angular/angular
+v0.123.x,,24,1,gohugoio/hugo
+m-io,,24,1,tokio-rs/tokio
+gopls,,24,1,golang/go
+status/auto-bump,,24,1,keycloak/keycloak
+team:search foundations,,23,1,elastic/elasticsearch
+t-docs,Documentation,23,1,tokio-rs/tokio
+priority/important,,23,1,keycloak/keycloak
+release/26.1.0,,23,1,keycloak/keycloak
+confirmed,,22,1,godotengine/godot
+t: enhancement,Enhancement,22,1,psf/black
+status/expired-by-bot,,22,1,keycloak/keycloak
+team/core-shared,,21,1,keycloak/keycloak
+t: style,,21,1,psf/black
+type: regression,Bug,20,2,pytest-dev/pytest
+status: needs information,,20,1,pytest-dev/pytest
+m-runtime,,20,1,tokio-rs/tokio
+m-net,,20,1,tokio-rs/tokio
+a-diagnostics,,20,1,rust-lang/rust
+needs discussion,,19,1,pandas-dev/pandas
+p3,,19,1,angular/angular
+performance,,19,5,astral-sh/uv
+team:ml,,19,1,elastic/elasticsearch
+team:core/infra,,19,1,elastic/elasticsearch
+team:distributed,,19,1,elastic/elasticsearch
+area/admin/ui,,19,1,keycloak/keycloak
+kind/task,,18,1,keycloak/keycloak
+scope: types,,18,1,vuejs/core
+close?,,17,1,numpy/numpy
+has workaround,,17,2,vitejs/vite
+m-task,,16,1,tokio-rs/tokio
+:ml,,16,1,elastic/elasticsearch
+area/dist/quarkus,,16,1,keycloak/keycloak
+c-tracking-issue,Other,16,1,rust-lang/rust
+c-discussion,Other,16,1,rust-lang/rust
+python,,16,2,protocolbuffers/protobuf
+:search foundations/search,,16,1,elastic/elasticsearch
+area/core,,16,1,keycloak/keycloak
+inputs,,15,1,ocornut/imgui
+🔩 p2-edge-case,,15,1,vuejs/core
+topic:core,,15,1,godotengine/godot
+medium-risk,,15,1,elastic/elasticsearch
+wait for user action,,15,1,protocolbuffers/protobuf
+status/triage,,15,1,keycloak/keycloak
+component: developer tools,,15,1,react/react
+area: docs,Documentation,15,1,angular/angular
+build,,15,2,pandas-dev/pandas
+c++,,15,1,protocolbuffers/protobuf
+priority/normal,,15,1,keycloak/keycloak
+drawing/drawlist,,15,1,ocornut/imgui
+topic:2d,,15,1,godotengine/godot
+type: enhancement,Enhancement,15,3,pytest-dev/pytest
+platform: linux,,15,1,tauri-apps/tauri
+priority/low,,15,1,keycloak/keycloak
+topic: collection,,15,1,pytest-dev/pytest
+team/production-readiness,,14,1,keycloak/keycloak
+team:search relevance,,14,1,elastic/elasticsearch
+lang:javascript,,14,1,prettier/prettier
+t-bootstrap,,14,1,rust-lang/rust
+release/25.0.0,,14,1,keycloak/keycloak
+needsuserfeedback,,14,1,gohugoio/hugo
+platform: macos,,14,1,tauri-apps/tauri
+enhancement: pending triage,Enhancement,14,1,vitejs/vite
+team:security,,14,1,elastic/elasticsearch
+meta,,13,3,elastic/elasticsearch
+type: proposal,AMBIG,13,1,pytest-dev/pytest
+p2-edge-case,,13,1,vitejs/vite
+multi-viewports,,13,1,ocornut/imgui
+bug: upstream,Bug,13,1,vitejs/vite
+s-has-mcve,,13,1,rust-lang/rust
+t-libs,,13,1,rust-lang/rust
+area:cli,,13,2,astral-sh/uv
+type:duplicate,,12,1,prettier/prettier
+t-libs-api,,12,1,rust-lang/rust
+a-tokio-util,,12,1,tokio-rs/tokio
+topic: fixtures,,12,1,pytest-dev/pytest
+reshaping,,12,1,pandas-dev/pandas
+lang:typescript,,12,1,prettier/prettier
+status:needs discussion,,12,1,prettier/prettier
+status: upstream,,12,1,tauri-apps/tauri
+topic:gdscript,,12,1,godotengine/godot
+packaging & distribution,,12,1,protocolbuffers/protobuf
+t: documentation,Documentation,11,1,psf/black
+needs-mre,,11,1,astral-sh/uv
+font/text,,11,1,ocornut/imgui
+type: docs,Documentation,11,1,pytest-dev/pytest
+t-rustdoc,,11,1,rust-lang/rust
+t-types,,11,1,rust-lang/rust
+needs:triage,,11,1,elastic/elasticsearch
+area: forms,,11,1,angular/angular
+groupby,,11,1,pandas-dev/pandas
+area/authentication,,11,1,keycloak/keycloak
+bazel,,11,1,protocolbuffers/protobuf
+status:awaiting response,,11,1,prettier/prettier
+topic:animation,,11,1,godotengine/godot
+team:storageengine,,11,1,elastic/elasticsearch
+preview,,10,1,astral-sh/uv
+arrow,,10,1,pandas-dev/pandas
+type: question,Question,10,3,pytest-dev/pytest
+team:data management (obsolete),,10,1,elastic/elasticsearch
+m-macros,,10,1,tokio-rs/tokio
+windows,,10,1,protocolbuffers/protobuf
+topic:platforms,,10,1,godotengine/godot
+usage question,Question,10,1,pandas-dev/pandas
+cherrypickapproved,,10,1,golang/go
+release/24.0.0,,10,1,keycloak/keycloak
+compatibility,,10,1,astral-sh/uv
+java,,10,1,protocolbuffers/protobuf
+m-time,,10,1,tokio-rs/tokio
+kind/feature,Feature,10,1,keycloak/keycloak
+f: strings,,10,1,psf/black
+needs testing,,9,1,godotengine/godot
+open for contributions,,9,1,angular/angular
+:search/search do not use,,9,1,elastic/elasticsearch
+ui,,9,1,syncthing/syncthing
+cmake,,9,1,protocolbuffers/protobuf
+c-optimization,,9,1,rust-lang/rust
+scrolling,,9,1,ocornut/imgui
+relnotes,,9,1,rust-lang/rust
+for: external-project,,9,1,spring-projects/spring-boot
+topic:physics,,9,1,godotengine/godot
+gocommand,,9,1,golang/go
+:core/infra/core,,9,1,elastic/elasticsearch
+waitingforinfo,,9,1,golang/go
+c#,,9,1,protocolbuffers/protobuf
+team:delivery (obsolete),,9,1,elastic/elasticsearch
+duplicate report,,9,1,pandas-dev/pandas
+a-llvm,,9,1,rust-lang/rust
+strings,,9,1,pandas-dev/pandas
+a-testsuite,,9,1,rust-lang/rust
+relnotes-tracking-issue,Other,9,1,rust-lang/rust
+actions/autoclose-feat,,9,1,psf/requests
+upstream,,9,2,caddyserver/caddy
+topic:input,,8,1,godotengine/godot
+v3,,8,1,pydantic/pydantic
+core: hydration,,8,1,angular/angular
+change,,8,1,pydantic/pydantic
+lang:angular,,8,1,prettier/prettier
+a-const-eval,,8,1,rust-lang/rust
+a-ci,,8,2,rust-lang/rust
+area: router,,8,1,angular/angular
+p4-important,,8,2,vitejs/vite
+missing-data,,8,1,pandas-dev/pandas
+area:idempotency,,8,1,prettier/prettier
+i-slow,,8,1,rust-lang/rust
+blocker,,8,2,elastic/elasticsearch
+platform: windows,,8,2,pytest-dev/pytest
+platform:windows,,8,1,godotengine/godot
+topic:import,,8,1,godotengine/godot
+docking,,8,1,ocornut/imgui
+style,,8,1,ocornut/imgui
+priority: 1 high,,8,1,tauri-apps/tauri
+testing,,8,2,golang/go
+area: docs-infra,,8,1,angular/angular
+team:search,,8,1,elastic/elasticsearch
+opengl,,7,1,ocornut/imgui
+a-compiletest,,7,1,rust-lang/rust
+area: server,,7,1,angular/angular
+fixpending,,7,1,golang/go
+frequency,,7,1,pandas-dev/pandas
+m-fs,,7,1,tokio-rs/tokio
+area:error-messages,,7,1,astral-sh/uv
+area/docs,Documentation,7,1,keycloak/keycloak
+area/ci,,7,1,keycloak/keycloak
+area/authorization-services,,7,1,keycloak/keycloak
+:search relevance/vectors,,7,1,elastic/elasticsearch
+inputtext,,7,1,ocornut/imgui
+kind/cve,Bug,7,1,keycloak/keycloak
+installation,,7,2,numpy/numpy
+layout,,7,1,ocornut/imgui
+topic: reporting,,7,1,pytest-dev/pytest
+status: superseded,,7,1,spring-projects/spring-boot
+building,,7,1,ocornut/imgui
+php,,7,1,protocolbuffers/protobuf
+area/admin/api,,7,1,keycloak/keycloak
+pkgsite,,7,1,golang/go
+platform:linuxbsd,,7,1,godotengine/godot
+bug v1,Bug,7,1,pydantic/pydantic
+component: numpy.f2py,,7,1,numpy/numpy
+core: control flow,,7,1,angular/angular
+priority:normal,,7,1,elastic/elasticsearch
+contribution welcome,,7,1,vitejs/vite
+proposal-accepted,,7,1,golang/go
+scope: compiler,,7,1,vuejs/core
+c: preview style,,7,1,psf/black
+lang:markdown,,7,1,prettier/prettier
+:search foundations/mapping,,6,1,elastic/elasticsearch
+tables/columns,,6,1,ocornut/imgui
+area/login/ui,,6,1,keycloak/keycloak
+m-metrics,,6,1,tokio-rs/tokio
+scope: reactivity,,6,1,vuejs/core
+scope: sfc,,6,1,vuejs/core
+s-bug-has-test,Bug,6,1,rust-lang/rust
+topic-stubgen,,6,1,python/mypy
+c-enhancement,Enhancement,6,1,rust-lang/rust
+resolution: needs more information,,6,1,react/react
+scope: ssr,,6,1,vuejs/core
+wontfix,,6,3,fmtlib/fmt
+api design,,6,1,pandas-dev/pandas
+t-lang,,6,1,rust-lang/rust
+p-low,,6,1,rust-lang/rust
+notsure,,6,1,gohugoio/hugo
+feature: docker image,,6,1,gohugoio/hugo
+f: fmtskip,,6,1,psf/black
+topic:buildsystem,,6,1,godotengine/godot
+a-incr-comp,,6,1,rust-lang/rust
+p2,,6,1,angular/angular
+topic:particles,,6,1,godotengine/godot
+dtype conversions,,6,1,pandas-dev/pandas
+e-needs-test,,6,1,rust-lang/rust
+e-medium,,6,2,rust-lang/rust
+builders,,6,1,golang/go
+topic: rewrite,,6,1,pytest-dev/pytest
+topic: parametrize,,6,1,pytest-dev/pytest
+datetime,,6,1,pandas-dev/pandas
+a-tokio-stream,,6,1,tokio-rs/tokio
+topic-mypy plugin,,6,1,pydantic/pydantic
+for: stackoverflow,,6,1,spring-projects/spring-boot
+status: declined,,6,1,spring-projects/spring-boot
+a-codegen,,6,1,rust-lang/rust
+popups,,6,1,ocornut/imgui
+need more info,,6,1,vuejs/core
+needs-decision,,6,1,astral-sh/uv
+a-lints,,6,1,rust-lang/rust
+status: duplicate,,6,1,spring-projects/spring-boot
+reduction operations,,6,1,pandas-dev/pandas
+topic-enum,,6,1,python/mypy
+a-tokio-macros,,6,1,tokio-rs/tokio
+cross-cutting: signals,,6,1,angular/angular
+:storageengine/logs,,6,1,elastic/elasticsearch
+>test,Other,6,1,elastic/elasticsearch
+usability,,6,1,godotengine/godot
+:delivery/build,,6,1,elastic/elasticsearch
+improvement,Enhancement,6,1,netty/netty
+web,,6,1,ocornut/imgui
+window sizing,,6,1,ocornut/imgui
+editions,,6,1,protocolbuffers/protobuf
+platform:android,,6,1,godotengine/godot
+index,,6,1,pandas-dev/pandas
+indexing,,6,1,pandas-dev/pandas
+upb,,6,1,protocolbuffers/protobuf
+lang:css/scss/less,,5,1,prettier/prettier
+io csv,,5,1,pandas-dev/pandas
+area: migrations,,5,1,angular/angular
+b0,,5,1,gohugoio/hugo
+area: devtools,,5,1,angular/angular
+plugin: legacy,,5,1,vitejs/vite
+dependencies,,5,3,caddyserver/caddy
+a-macros,,5,1,rust-lang/rust
+tabs,,5,1,ocornut/imgui
+c-cleanup,Other,5,1,rust-lang/rust
+area/oidc,,5,1,keycloak/keycloak
+topic-daemon,,5,1,python/mypy
+c: crash,Bug,5,1,psf/black
+component: numpy.random,,5,1,numpy/numpy
+29.x,,5,1,protocolbuffers/protobuf
+area/import-export,,5,1,keycloak/keycloak
+:distributed/snapshot/restore,,5,1,elastic/elasticsearch
+:distributed/ingest node,,5,1,elastic/elasticsearch
+topic-pep-646,,5,1,python/mypy
+topic-type-narrowing,,5,1,python/mypy
+s-needs-repro,,5,1,rust-lang/rust
+topic-type-variables,,5,1,python/mypy
+:security/authorization,,5,1,elastic/elasticsearch
+area/infinispan,,5,1,keycloak/keycloak
+area:configuration,,5,1,astral-sh/uv
+apply,,5,1,pandas-dev/pandas
+team:docs,,5,1,elastic/elasticsearch
+io excel,,5,1,pandas-dev/pandas
+internal:releases,,5,1,astral-sh/uv
+area: common/http,,5,1,angular/angular
+platform:web,,5,1,godotengine/godot
+p2-nice-to-have,,5,2,vitejs/vite
+topic:dotnet,,5,1,godotengine/godot
+area: testing,,5,1,angular/angular
+d-invalid-suggestion,,5,1,rust-lang/rust
+a-mir-opt,,5,1,rust-lang/rust
+a-docs,Documentation,5,1,rust-lang/rust
+protoc,,5,1,protocolbuffers/protobuf
+type: infrastructure,Other,5,1,pytest-dev/pytest
+nav,,5,1,ocornut/imgui
+area:windows,,5,1,astral-sh/uv
+deprecate,,5,1,pandas-dev/pandas
+free-threading,,5,1,numpy/numpy
+priority/blocker,,5,1,keycloak/keycloak
+priority-0-high,,5,1,python/mypy
+a-suggestion-diagnostics,,5,1,rust-lang/rust
+>docs,Documentation,5,1,elastic/elasticsearch
+:security/security,,5,1,elastic/elasticsearch
+core: di,,5,1,angular/angular
+resolution: expected behavior,,5,1,react/react
+maintenance,,5,1,numpy/numpy
+type: discussion,Other,5,1,react/react
+type: selftests,Other,4,1,pytest-dev/pytest
+languagechange,,4,1,golang/go
+a-resolve,,4,1,rust-lang/rust
+topic-recursive-types,,4,1,python/mypy
+status/missing-information,,4,1,keycloak/keycloak
+security,,4,2,astral-sh/uv
+cantreproduce,,4,1,gohugoio/hugo
+ruby,,4,1,protocolbuffers/protobuf
+sprintable,,4,1,numpy/numpy
+cannot reproduce,,4,1,vitejs/vite
+component: ci,,4,1,numpy/numpy
+compiler: ref validation,,4,1,react/react
+area/organizations,,4,1,keycloak/keycloak
+area/storage,,4,1,keycloak/keycloak
+scope: unstable flag,,4,1,tauri-apps/tauri
+scope: transition,,4,1,vuejs/core
+t-wasm,,4,1,tokio-rs/tokio
+area/ldap,,4,1,keycloak/keycloak
+good-first-issue,,4,1,python/mypy
+topic: marks,,4,1,pytest-dev/pytest
+mac,,4,1,protocolbuffers/protobuf
+area: animations,,4,1,angular/angular
+requires-nightly,,4,1,rust-lang/rust
+finished-final-comment-period,,4,1,rust-lang/rust
+access,,4,1,golang/go
+need discussion,,4,1,vuejs/core
+topic-paramspec,,4,1,python/mypy
+na - maskedarrays,,4,1,pandas-dev/pandas
+core: inputs / outputs,,4,1,angular/angular
+cplusplus,,4,1,ocornut/imgui
+release-blocker,,4,1,golang/go
+good-second-issue,,4,1,python/mypy
+release/26.0.7,,4,1,keycloak/keycloak
+constructors,,4,1,pandas-dev/pandas
+e-easy,,4,2,rust-lang/rust
+datetime.date,,4,1,pandas-dev/pandas
+disposition-merge,,4,1,rust-lang/rust
+topic:audio,,4,1,godotengine/godot
+flaky-job,,4,1,keycloak/keycloak
+f-generic_const_exprs,,4,1,rust-lang/rust
+plugin,,4,1,caddyserver/caddy
+platform: ios,,4,1,tauri-apps/tauri
+numpy 2.0 api changes,,4,1,numpy/numpy
+needsdecision,,4,1,golang/go
+t-infra,,4,1,rust-lang/rust
+area: compiler,,4,1,angular/angular
+f: parentheses,,4,1,psf/black
+p-medium,,4,1,rust-lang/rust
+topic:export,,4,1,godotengine/godot
+feat: css,,4,1,vitejs/vite
+panic,,4,1,gohugoio/hugo
+plugin: doctests,,4,1,pytest-dev/pytest
+typing,,4,2,pallets/flask
+area/dependencies,,4,1,keycloak/keycloak
+pdep missing values,,4,1,pandas-dev/pandas
+styler,,4,1,pandas-dev/pandas
+timezones,,4,1,pandas-dev/pandas
+type:intended,,4,1,prettier/prettier
+window,,4,1,pandas-dev/pandas
+io sql,,4,1,pandas-dev/pandas
+:analytics/geo,,4,1,elastic/elasticsearch
+io json,,4,1,pandas-dev/pandas
+lang:vue,,4,1,prettier/prettier
+keep open,,4,1,protocolbuffers/protobuf
+keep,,4,1,gohugoio/hugo
+user-experience,,4,1,encode/httpx
+lang:html,,3,1,prettier/prettier
+io html,,3,1,pandas-dev/pandas
+waiting-for-info,,3,1,syncthing/syncthing
+label/id and id stack,,3,1,ocornut/imgui
+kotlin,,3,1,protocolbuffers/protobuf
+area/identity-brokering,,3,1,keycloak/keycloak
+:distributed/distributed,,3,1,elastic/elasticsearch
+a-edition-2024,,3,1,rust-lang/rust
+a-doctests,,3,1,rust-lang/rust
+area:comments,,3,1,prettier/prettier
+area:cache,,3,1,astral-sh/uv
+t-cargo,,3,1,rust-lang/rust
+sustain-2026,,3,1,numpy/numpy
+area/adapter/saml,,3,1,keycloak/keycloak
+pkgsite/package-removal,,3,1,golang/go
+platform:macos,,3,1,godotengine/godot
+platform: android,,3,1,tauri-apps/tauri
+topic:navigation,,3,1,godotengine/godot
+topic:multiplayer,,3,1,godotengine/godot
+topic:gdextension,,3,1,godotengine/godot
+p3-downstream-blocker,,3,1,vitejs/vite
+output-formatting,,3,1,pandas-dev/pandas
+osx/ios,,3,1,ocornut/imgui
+o-x86_64,,3,1,rust-lang/rust
+numeric operations,,3,1,pandas-dev/pandas
+feature: render hook,,3,1,gohugoio/hugo
+feature: content adapter,,3,1,gohugoio/hugo
+feature proposal,AMBIG,3,1,godotengine/godot
+needs: clarification,,3,1,angular/angular
+area: service-worker,,3,1,angular/angular
+area:resolver,,3,1,astral-sh/uv
+area:network,,3,1,astral-sh/uv
+tree,,3,1,ocornut/imgui
+transformations,,3,1,pandas-dev/pandas
+plugin: warnings,,3,1,pytest-dev/pytest
+plugin: unittest,,3,1,pytest-dev/pytest
+plugin: logging,,3,1,pytest-dev/pytest
+awaiting author response,,3,1,pydantic/pydantic
+area:uv-python,,3,1,astral-sh/uv
+dx12,,3,1,ocornut/imgui
+drag drop,,3,1,ocornut/imgui
+dpi,,3,1,ocornut/imgui
+a-linkage,,3,1,rust-lang/rust
+a-lifetimes,,3,1,rust-lang/rust
+declined,,3,1,caddyserver/caddy
+topic:plugin,,3,1,godotengine/godot
+a-contributor-roadblock,,3,1,rust-lang/rust
+a-btree,,3,1,rust-lang/rust
+a-associated-items,,3,1,rust-lang/rust
+a-abi,,3,1,rust-lang/rust
+needs-design,,3,1,astral-sh/uv
+flaky-test,,3,1,keycloak/keycloak
+featurerequest,Feature,3,1,golang/go
+topic-overloads,,3,1,python/mypy
+topic-match-statement,,3,1,python/mypy
+a-type-system,,3,1,rust-lang/rust
+a-trait-system,,3,1,rust-lang/rust
+topic-generics,,3,1,pydantic/pydantic
+a-debuginfo,,3,1,rust-lang/rust
+release/26.0.8,,3,1,keycloak/keycloak
+release/25.0.4,,3,1,keycloak/keycloak
+release/24.0.6,,3,1,keycloak/keycloak
+regression-from-stable-to-stable,Bug,3,1,rust-lang/rust
+regression-from-stable-to-beta,Bug,3,1,rust-lang/rust
+customer issue,,3,1,protocolbuffers/protobuf
+gopls/telemetry-wins,,3,1,golang/go
+golang,,3,1,protocolbuffers/protobuf
+i-heavy,,3,1,rust-lang/rust
+resample,,3,1,pandas-dev/pandas
+release/26.2.0,,3,1,keycloak/keycloak
+a-run-make,,3,1,rust-lang/rust
+topic-urls,,3,1,pydantic/pydantic
+topic-typed-dict,,3,1,python/mypy
+topic-type-context,,3,1,python/mypy
+sprintable - c,,3,1,numpy/numpy
+sliders/drags,,3,1,ocornut/imgui
+component: numpy.strings,,3,1,numpy/numpy
+component: numpy.ma,,3,1,numpy/numpy
+can't reproduce,,3,1,vuejs/core
+scope: suspense,,3,1,vuejs/core
+scope: script-setup,,3,1,vuejs/core
+scope: keep-alive,,3,1,vuejs/core
+scope: custom elements,,3,1,vuejs/core
+scope: cli,,3,1,tauri-apps/tauri
+task,,3,1,numpy/numpy
+i-crash,Bug,3,1,rust-lang/rust
+great writeup,,3,1,astral-sh/uv
+m-process,,3,1,tokio-rs/tokio
+m-codec,,3,1,tokio-rs/tokio
+:search relevance/search,,3,1,elastic/elasticsearch
+:search relevance/ranking,,3,1,elastic/elasticsearch
+v8.15.0,,3,1,elastic/elasticsearch
+:ml/transform,,3,1,elastic/elasticsearch
+visualization,,3,1,pandas-dev/pandas
+vulkan,,3,1,ocornut/imgui
+linux/bsd,,3,1,ocornut/imgui
+vulncheck or vulndb,,3,1,golang/go
+:core/infra/scripting,,2,1,elastic/elasticsearch
+warnings,,2,1,pandas-dev/pandas
+wg-const-eval,,2,1,rust-lang/rust
+26.x,,2,1,protocolbuffers/protobuf
+27.x,,2,1,protocolbuffers/protobuf
+:analytics/aggregations,,2,1,elastic/elasticsearch
+:distributed/reindex,,2,1,elastic/elasticsearch
+v2,,2,1,golang/go
+:storageengine/data streams,,2,1,elastic/elasticsearch
+:storageengine/ilm,,2,1,elastic/elasticsearch
+json,,2,1,protocolbuffers/protobuf
+lang:jsx,,2,1,prettier/prettier
+languagechangereview,,2,1,golang/go
+:searchorg/relevance,,2,1,elastic/elasticsearch
+:security/authentication,,2,1,elastic/elasticsearch
+:storageengine/mapping,,2,1,elastic/elasticsearch
+>tech-debt,Other,2,1,elastic/elasticsearch
+type: performance,,2,1,pytest-dev/pytest
+type:infra,Other,2,1,prettier/prettier
+a-async-closures,,2,1,rust-lang/rust
+a-attributes,,2,1,rust-lang/rust
+a-borrow-checker,,2,1,rust-lang/rust
+a-code-coverage,,2,1,rust-lang/rust
+topic:shaders,,2,1,godotengine/godot
+topic:thirdparty,,2,1,godotengine/godot
+internal:testing,,2,1,astral-sh/uv
+m-coop,,2,1,tokio-rs/tokio
+m-taskdump,,2,1,tokio-rs/tokio
+has pr,,2,1,vuejs/core
+http/2,,2,1,encode/httpx
+a-floating-point,,2,1,rust-lang/rust
+a-hashtable,,2,1,rust-lang/rust
+a-intra-doc-links,,2,1,rust-lang/rust
+a-io,,2,1,rust-lang/rust
+topic:network,,2,1,godotengine/godot
+a-test-infra,,2,1,rust-lang/rust
+topic: approx,,2,1,pytest-dev/pytest
+topic: config,,2,1,pytest-dev/pytest
+a-miri,,2,1,rust-lang/rust
+a-monomorphization,,2,1,rust-lang/rust
+a-patterns,,2,1,rust-lang/rust
+a-proc-macros,,2,1,rust-lang/rust
+topic-runtime-semantics,,2,1,python/mypy
+topic-stubtest,,2,1,python/mypy
+menus,,2,1,ocornut/imgui
+metadata,,2,1,pandas-dev/pandas
+i-unsound,,2,1,rust-lang/rust
+topic-typeguard-typeis,,2,1,python/mypy
+topic-types support,,2,1,pydantic/pydantic
+topic-usability,,2,1,python/mypy
+topic-validators-serializers,,2,1,pydantic/pydantic
+a-rustdoc-ui,,2,1,rust-lang/rust
+affects-mypyc,,2,1,python/mypy
+topic-literal-types,,2,1,python/mypy
+topic-mypyc,,2,1,python/mypy
+topic-named-tuple,,2,1,python/mypy
+topic-pep-585,,2,1,python/mypy
+topic-pep-695,,2,1,python/mypy
+topic-reachability,,2,1,python/mypy
+arch-wasm,,2,1,golang/go
+area/admin/fine-grained-permissions,,2,1,keycloak/keycloak
+tooltips,,2,1,ocornut/imgui
+needs tests,,2,1,pandas-dev/pandas
+feat: sourcemap,,2,1,vitejs/vite
+i-hang,,2,1,rust-lang/rust
+topic-dataclasses,,2,1,python/mypy
+topic-iterable,,2,1,pydantic/pydantic
+topic-join-v-union,,2,1,python/mypy
+a-visibility,,2,1,rust-lang/rust
+telemetry,,2,1,golang/go
+test wanted,,2,1,ocornut/imgui
+feature: multilingual,,2,1,gohugoio/hugo
+feature: server,,2,1,gohugoio/hugo
+nested data,,2,1,pandas-dev/pandas
+nullable by default,,2,1,pandas-dev/pandas
+o-aarch64,,2,1,rust-lang/rust
+gopls/performance,,2,1,golang/go
+timedelta,,2,1,pandas-dev/pandas
+api - consistency,,2,1,pandas-dev/pandas
+area/operator,,2,1,keycloak/keycloak
+area/saml,,2,1,keycloak/keycloak
+area/test-framework,,2,1,keycloak/keycloak
+area/testsuite,,2,1,keycloak/keycloak
+area/token-exchange,,2,1,keycloak/keycloak
+area/user-profile,,2,1,keycloak/keycloak
+area: common,,2,1,angular/angular
+area/authentication/webauthn,,2,1,keycloak/keycloak
+team:distributed indexing (obsolete),,2,1,elastic/elasticsearch
+area:member chains,,2,1,prettier/prettier
+o-illumos,,2,1,rust-lang/rust
+o-linux,,2,1,rust-lang/rust
+o-powerpc,,2,1,rust-lang/rust
+o-windows,,2,1,rust-lang/rust
+feat: ssr,,2,1,vitejs/vite
+feat: web workers,,2,1,vitejs/vite
+feature: asciidoc,,2,1,gohugoio/hugo
+feature: embedded template,,2,1,gohugoio/hugo
+area: elements,,2,1,angular/angular
+area: i18n,,2,1,angular/angular
+area: language-service,,2,1,angular/angular
+area: vscode-extension,,2,1,angular/angular
+browser specific,,2,1,vuejs/core
+bytesdtype,,2,1,pandas-dev/pandas
+area:tracing,,2,1,astral-sh/uv
+os-darwin,,2,1,golang/go
+os-windows,,2,1,golang/go
+overlap,,2,1,ocornut/imgui
+p-critical,,2,1,rust-lang/rust
+f: comments,,2,1,psf/black
+f: fmtoff,,2,1,psf/black
+o-arm,,2,1,rust-lang/rust
+area:uv-tool,,2,1,astral-sh/uv
+status:needs investigation,,2,1,prettier/prettier
+area:benchmarks,,2,1,astral-sh/uv
+area:environments,,2,1,astral-sh/uv
+c: configuration,,2,1,psf/black
+cgo,,2,1,golang/go
+ci,,2,1,pandas-dev/pandas
+clean,,2,1,pandas-dev/pandas
+p-high,,2,1,rust-lang/rust
+p4,,2,1,angular/angular
+p5-urgent,,2,1,vuejs/core
+f-effects,,2,1,rust-lang/rust
+optimization,,2,1,caddyserver/caddy
+selection,,2,1,ocornut/imgui
+spam,,2,2,gohugoio/hugo
+compat,,2,1,pandas-dev/pandas
+compiler: todo,,2,1,react/react
+component: build,,2,1,numpy/numpy
+scope: v-model,,2,1,vuejs/core
+scope: v2 compat,,2,1,vuejs/core
+scope:plugin,,2,1,prettier/prettier
+component: numpy.linalg,,2,1,numpy/numpy
+component: numpy.testing,,2,1,numpy/numpy
+core: host directives,,2,1,angular/angular
+f-specialization,,2,1,rust-lang/rust
+f-type_alias_impl_trait,,2,1,rust-lang/rust
+pdep6-related,,2,1,pandas-dev/pandas
+perf,,2,1,encode/httpx
+platform related,,2,1,protocolbuffers/protobuf
+feat: deps optimizer,,2,1,vitejs/vite
+feat: html,,2,1,vitejs/vite
+release/26.6.0,,2,1,keycloak/keycloak
+resolution: duplicate,,2,1,react/react
+component: eslint rules,,2,1,react/react
+component: numpy._core,,2,1,numpy/numpy
+release/25.0.3,,2,1,keycloak/keycloak
+component: simd,,2,1,numpy/numpy
+core: basic template syntax,,2,1,angular/angular
+core: change detection,,2,1,angular/angular
+d-confusing,,2,1,rust-lang/rust
+refactor,Other,2,1,encode/httpx
+error reporting,,2,1,pandas-dev/pandas
+error-handling,,2,1,golang/go
+es|ql-ui,,2,1,elastic/elasticsearch
+expressions,,2,1,pandas-dev/pandas
+extensionarray,,2,1,pandas-dev/pandas
+external,,2,1,astral-sh/uv
+f-inline_const,,2,1,rust-lang/rust
+regression-untriaged,Bug,2,1,rust-lang/rust
+release,,2,2,numpy/numpy
+release/22.0.9,,2,1,keycloak/keycloak
+release/24.0.2,,2,1,keycloak/keycloak
+release/24.0.4,,2,1,keycloak/keycloak
+release/24.0.7,,2,1,keycloak/keycloak
+doc,Documentation,2,1,ocornut/imgui
+proposal-crypto,,2,1,golang/go
+e-needs-investigation,,2,1,rust-lang/rust
+e-needs-mcve,,2,1,rust-lang/rust
+plugin: junitxml,,2,1,pytest-dev/pytest
+deferred,,2,2,caddyserver/caddy
+platform: nix/nixos,,2,1,tauri-apps/tauri
+platform:ios,,2,1,godotengine/godot
+plugin: cache,,2,1,pytest-dev/pytest
+propose close,,2,1,psf/requests
+core: reactivity,,2,1,angular/angular
+core: zoneless,,2,1,angular/angular
+f-const_closures,,2,1,rust-lang/rust
+e-mentor,,2,1,rust-lang/rust
+wish,,2,1,astral-sh/uv
+won't fix,,2,1,elastic/elasticsearch
+type:question,Question,2,1,prettier/prettier
+:core/infra/settings,,2,1,elastic/elasticsearch
+:core/infra/stats,,2,1,elastic/elasticsearch
+:data management/ilm+slm,,2,1,elastic/elasticsearch
+:delivery/tooling,,2,1,elastic/elasticsearch
+:core/infra/monitoring,,2,1,elastic/elasticsearch
+:analytics/eql,,2,1,elastic/elasticsearch
+:core/infra/rest api,,1,1,elastic/elasticsearch
+:analytics/sql,,1,1,elastic/elasticsearch
+:clients/java low level rest client,,1,1,elastic/elasticsearch
+:delivery/packaging,,1,1,elastic/elasticsearch
+:data management/indices apis,,1,1,elastic/elasticsearch
+useful widgets,,1,1,ocornut/imgui
+upstream issue,,1,1,pandas-dev/pandas
+type:refactor,,1,1,prettier/prettier
+type:option request,,1,1,prettier/prettier
+type:meta,,1,1,prettier/prettier
+:distributed/engine,,1,1,elastic/elasticsearch
+:distributed/discovery-plugins,,1,1,elastic/elasticsearch
+:distributed/cluster coordination,,1,1,elastic/elasticsearch
+:distributed/ccr,,1,1,elastic/elasticsearch
+io data,,1,1,pandas-dev/pandas
+io latex,,1,1,pandas-dev/pandas
+io pickle,,1,1,pandas-dev/pandas
+lang:less,,1,1,prettier/prettier
+lang:mdx,,1,1,prettier/prettier
+language-tools,,1,1,vuejs/core
+linux,,1,1,protocolbuffers/protobuf
+llvm-fixed-upstream,,1,1,rust-lang/rust
+logsdb,,1,1,elastic/elasticsearch
+:search foundations/ccs,,1,1,elastic/elasticsearch
+:search relevance/highlighting,,1,1,elastic/elasticsearch
+:storageengine/tsdb,,1,1,elastic/elasticsearch
+>feature,,1,1,elastic/elasticsearch
+>refactoring,,1,1,elastic/elasticsearch
+type: refactoring,Other,1,1,pytest-dev/pytest
+type:docs,Documentation,1,1,prettier/prettier
+release/23.0.6,,1,1,keycloak/keycloak
+priority:high,,1,1,prettier/prettier
+proposal-finalcommentperiod,,1,1,golang/go
+plugin: xdist,,1,1,pytest-dev/pytest
+priority-2-low,,1,1,python/mypy
+priority: 3 low,,1,1,tauri-apps/tauri
+d-lack-of-suggestion,,1,1,rust-lang/rust
+d-papercut,,1,1,rust-lang/rust
+d-terse,,1,1,rust-lang/rust
+defect,,1,1,netty/netty
+demo,,1,1,ocornut/imgui
+plugin: capture,,1,1,pytest-dev/pytest
+proto3,,1,1,protocolbuffers/protobuf
+pypy,,1,1,numpy/numpy
+python api,,1,1,numpy/numpy
+r: not a bug,,1,1,psf/black
+d-edition,,1,1,rust-lang/rust
+d-incorrect,,1,1,rust-lang/rust
+plugin: debugging,,1,1,pytest-dev/pytest
+e-tedious,,1,1,rust-lang/rust
+f-abi_x86_interrupt,,1,1,rust-lang/rust
+f-array_repeat,,1,1,rust-lang/rust
+f-box_patterns,,1,1,rust-lang/rust
+f-closure_lifetime_binder,,1,1,rust-lang/rust
+f-lint_reasons,,1,1,rust-lang/rust
+f-on_unimplemented,,1,1,rust-lang/rust
+f-postfix_match,,1,1,rust-lang/rust
+refactoring,,1,1,golang/go
+regression-from-stable-to-nightly,Bug,1,1,rust-lang/rust
+release/22.0.11,,1,1,keycloak/keycloak
+release/22.0.12,,1,1,keycloak/keycloak
+release/22.0.13,,1,1,keycloak/keycloak
+component: nep,,1,1,numpy/numpy
+component: npy_math,,1,1,numpy/numpy
+component: numpy.dtype,,1,1,numpy/numpy
+component: numpy.fft,,1,1,numpy/numpy
+release/24.0.8,,1,1,keycloak/keycloak
+release/25.0.2,,1,1,keycloak/keycloak
+release/25.0.5,,1,1,keycloak/keycloak
+release/25.0.6,,1,1,keycloak/keycloak
+release/25.0.7,,1,1,keycloak/keycloak
+release/26.0.1,,1,1,keycloak/keycloak
+release/26.0.11,,1,1,keycloak/keycloak
+component: reconciler,,1,1,react/react
+copy / view semantics,,1,1,pandas-dev/pandas
+core: defer,,1,1,angular/angular
+core: error handling,,1,1,angular/angular
+core: event dispatch,,1,1,angular/angular
+core: host and host bindings,,1,1,angular/angular
+core: hot module replacement (hmr),,1,1,angular/angular
+release/26.0.12,,1,1,keycloak/keycloak
+f-return_type_notation,,1,1,rust-lang/rust
+f-string_from_utf8_lossy_owned,,1,1,rust-lang/rust
+f-thread_spawn_hook,,1,1,rust-lang/rust
+f-transmutability,,1,1,rust-lang/rust
+period,,1,1,pandas-dev/pandas
+pg-exploit-mitigations,,1,1,rust-lang/rust
+platform: mingw,,1,1,pytest-dev/pytest
+feat: environment api,,1,1,vitejs/vite
+feat: hmr,,1,1,vitejs/vite
+replace,,1,1,pandas-dev/pandas
+requires-debug-assertions,,1,1,rust-lang/rust
+component: dom,,1,1,react/react
+component: fast refresh,,1,1,react/react
+cannot-reproduce,,1,1,prettier/prettier
+categorical,,1,1,pandas-dev/pandas
+component: numpy.lib,,1,1,numpy/numpy
+resolution: wontfix,,1,1,react/react
+rust,,1,1,protocolbuffers/protobuf
+s-tracking-impl-incomplete,,1,1,rust-lang/rust
+s-tracking-needs-documentation,,1,1,rust-lang/rust
+s-tracking-needs-to-bake,,1,1,rust-lang/rust
+s: accepted,,1,1,psf/black
+s: needs discussion,,1,1,psf/black
+scope: core,,1,1,tauri-apps/tauri
+code style,,1,1,pandas-dev/pandas
+coloredit,,1,1,ocornut/imgui
+combine/combine_first/update,,1,1,pandas-dev/pandas
+common: image directive,,1,1,angular/angular
+community,,1,1,pandas-dev/pandas
+settings,,1,1,ocornut/imgui
+skip-changelog,,1,1,syncthing/syncthing
+soon,,1,1,golang/go
+sorting,,1,1,pandas-dev/pandas
+sparse,,1,1,pandas-dev/pandas
+state: confirmed,,1,1,angular/angular
+c-feature-accepted,,1,1,tokio-rs/tokio
+c-future-incompatibility,,1,1,rust-lang/rust
+compiler/telemetry-wins,,1,1,golang/go
+compiler: new validation ideas,,1,1,react/react
+component: documentation,,1,1,numpy/numpy
+scope: hmr,,1,1,vuejs/core
+scope: webdriver,,1,1,tauri-apps/tauri
+scope:external,,1,1,prettier/prettier
+scope:out-of-scope,,1,1,prettier/prettier
+c: unstable formatting,,1,1,psf/black
+blocker for rc,,1,1,pandas-dev/pandas
+breaking,,1,1,astral-sh/uv
+cli,,1,1,pallets/flask
+p1,,1,1,angular/angular
+p1-chore,,1,1,vitejs/vite
+p2-to-be-discussed,,1,1,vitejs/vite
+p3-significant,,1,1,vitejs/vite
+f-default_field_values,,1,1,rust-lang/rust
+f-extern_types,,1,1,rust-lang/rust
+f-f16_and_f128,,1,1,rust-lang/rust
+f-impl_trait_in_assoc_type,,1,1,rust-lang/rust
+o-x86_32,,1,1,rust-lang/rust
+o-xtensa,,1,1,rust-lang/rust
+os-android,,1,1,golang/go
+clipper,,1,1,ocornut/imgui
+setitem-with-expansion,,1,1,pandas-dev/pandas
+backport-needed,,1,1,elastic/elasticsearch
+baderrormessage,,1,1,golang/go
+status: pending-design-work,,1,1,spring-projects/spring-boot
+c-gub,,1,1,rust-lang/rust
+c-proposal,,1,1,tokio-rs/tokio
+c: file collection,,1,1,psf/black
+c: maintenance,,1,1,psf/black
+c: parser,,1,1,psf/black
+state: needs more investigation,,1,1,angular/angular
+static typing,,1,1,numpy/numpy
+status/blocked-external,,1,1,keycloak/keycloak
+status/bumped-by-bot,,1,1,keycloak/keycloak
+status/reopened,,1,1,keycloak/keycloak
+status: back-port,,1,1,spring-projects/spring-boot
+status: backlog,,1,1,tauri-apps/tauri
+status: help wanted,,1,1,pytest-dev/pytest
+area/oid4vc,,1,1,keycloak/keycloak
+breaks compat,,1,1,godotengine/godot
+f: docstrings,,1,1,psf/black
+f: linebreak,,1,1,psf/black
+f: linetoolong,,1,1,psf/black
+false-positive,,1,1,python/mypy
+feat: build,,1,1,vitejs/vite
+feat: create-vite,,1,1,vitejs/vite
+o-avr,,1,1,rust-lang/rust
+o-bare-metal,,1,1,rust-lang/rust
+o-csky,,1,1,rust-lang/rust
+area:website,,1,1,prettier/prettier
+astype,,1,1,pandas-dev/pandas
+b-experimental,,1,1,rust-lang/rust
+b-unstable,,1,1,rust-lang/rust
+b1,,1,1,gohugoio/hugo
+area:ranges,,1,1,prettier/prettier
+o-hermit,,1,1,rust-lang/rust
+o-macos,,1,1,rust-lang/rust
+o-msp430,,1,1,rust-lang/rust
+o-neutrino,,1,1,rust-lang/rust
+o-riscv,,1,1,rust-lang/rust
+o-sparc,,1,1,rust-lang/rust
+o-unix,,1,1,rust-lang/rust
+o-wasm,,1,1,rust-lang/rust
+area:registry,,1,1,astral-sh/uv
+area:template literals,,1,1,prettier/prettier
+area: zones,,1,1,angular/angular
+t-dev-tools,,1,1,rust-lang/rust
+t-docs-rs,,1,1,rust-lang/rust
+t-opsem,,1,1,rust-lang/rust
+t-performance,,1,1,tokio-rs/tokio
+analysis,,1,1,golang/go
+android,,1,1,ocornut/imgui
+animations: async,,1,1,angular/angular
+api,,1,1,syncthing/syncthing
+api change,,1,1,encode/httpx
+arch-arm,,1,1,golang/go
+arch-s390x,,1,1,golang/go
+area/token-exchange/federated,,1,1,keycloak/keycloak
+area/translations,,1,1,keycloak/keycloak
+area/welcome/ui,,1,1,keycloak/keycloak
+area/admin/rbac,,1,1,keycloak/keycloak
+area/events,,1,1,keycloak/keycloak
+team/community,,1,1,keycloak/keycloak
+team:clients,,1,1,elastic/elasticsearch
+area:installer,,1,1,astral-sh/uv
+area:multiparser,,1,1,prettier/prettier
+a-unicode,,1,1,rust-lang/rust
+text format,,1,1,protocolbuffers/protobuf
+theme: aot,,1,1,spring-projects/spring-boot
+feature: toc,,1,1,gohugoio/hugo
+feature: under consideration,Feature,1,1,angular/angular
+needs: discussion,,1,1,angular/angular
+non-nano,,1,1,pandas-dev/pandas
+not a bug,,1,1,netty/netty
+numba,,1,1,pandas-dev/pandas
+o-android,,1,1,rust-lang/rust
+gopls/analysis,,1,1,golang/go
+gopls/completion,,1,1,golang/go
+gopls/imports,,1,1,golang/go
+thinking,,1,1,golang/go
+timestamp,,1,1,pandas-dev/pandas
+affects-typeshed,,1,1,python/mypy
+forms: disabling controls,,1,1,angular/angular
+forms: strictly typed,,1,1,angular/angular
+need guidance,,1,1,vuejs/core
+needs decision,,1,1,numpy/numpy
+needs more information,,1,1,psf/requests
+feat: library mode,,1,1,vitejs/vite
+i-compiletime,,1,1,rust-lang/rust
+i-edition-triaged,,1,1,rust-lang/rust
+i-lang-radar,,1,1,rust-lang/rust
+topic-cached property,,1,1,pydantic/pydantic
+topic-configuration,,1,1,python/mypy
+topic-descriptors,,1,1,python/mypy
+topic-developer,,1,1,python/mypy
+topic-enums,,1,1,pydantic/pydantic
+topic-json schema,,1,1,pydantic/pydantic
+a-type-based-search,,1,1,rust-lang/rust
+a-stability,,1,1,rust-lang/rust
+a-targets,,1,1,rust-lang/rust
+action/priority-important,,1,1,keycloak/keycloak
+action/priority-low,,1,1,keycloak/keycloak
+action/priority-normal,,1,1,keycloak/keycloak
+action: discuss,,1,1,angular/angular
+topic-pep-696,,1,1,python/mypy
+topic-pep728,,1,1,pydantic/pydantic
+topic-plugins,,1,1,python/mypy
+topic-possibly-undefined,,1,1,python/mypy
+topic-protocols,,1,1,python/mypy
+to-be-fixed,,1,1,protocolbuffers/protobuf
+fixed-by-next-solver,,1,1,rust-lang/rust
+fixed-by-polonius,,1,1,rust-lang/rust
+focus,,1,1,ocornut/imgui
+for: upgrade-attention,,1,1,spring-projects/spring-boot
+meson,,1,1,numpy/numpy
+mobile,,1,1,golang/go
+modules,,1,1,golang/go
+multi-contexts,,1,1,ocornut/imgui
+multiindex,,1,1,pandas-dev/pandas
+friction,,1,1,golang/go
+gallery,,1,1,ocornut/imgui
+go,,1,1,protocolbuffers/protobuf
+i-release-nominated,,1,1,rust-lang/rust
+idle/power saving,,1,1,ocornut/imgui
+important,,1,1,netty/netty
+topic-unions,,1,1,pydantic/pydantic
+a-rustdoc-search,,1,1,rust-lang/rust
+a-sanitizers,,1,1,rust-lang/rust
+a-simd,,1,1,rust-lang/rust
+a-specialization,,1,1,rust-lang/rust
+a-inline-assembly,,1,1,rust-lang/rust
+a-let-chains,,1,1,rust-lang/rust
+topic:codestyle,,1,1,godotengine/godot
+a-thread,,1,1,rust-lang/rust
+a-thread-locals,,1,1,rust-lang/rust
+a-time,,1,1,rust-lang/rust
+topic: selection,,1,1,pytest-dev/pytest
+topic: tracebacks,,1,1,pytest-dev/pytest
+topic: typing,,1,1,pytest-dev/pytest
+topic: website,,1,1,pytest-dev/pytest
+a-lto,,1,1,rust-lang/rust
+a-parser,,1,1,rust-lang/rust
+topic-self-types,,1,1,python/mypy
+topic-type checking,,1,1,pydantic/pydantic
+i-miscompile,,1,1,rust-lang/rust
+memory leak,,1,1,angular/angular
+a-repr-packed,,1,1,rust-lang/rust
+inconsistency,,1,1,vitejs/vite
+internal,,1,1,astral-sh/uv
+m-signal,,1,1,tokio-rs/tokio
+m-stream,,1,1,tokio-rs/tokio
+m-tracing,,1,1,tokio-rs/tokio
+hashing,,1,1,pandas-dev/pandas
+i-compilemem,,1,1,rust-lang/rust
+l-unused_qualifications,,1,1,rust-lang/rust
+lang:handlebars,,1,1,prettier/prettier
+internals,,1,1,pandas-dev/pandas
+interval,,1,1,pandas-dev/pandas
+a-crates,,1,1,rust-lang/rust
+a-download-rustc,,1,1,rust-lang/rust
+a-gcc,,1,1,rust-lang/rust
+a-hardware-interrupts,,1,1,rust-lang/rust
+type:editor support,,1,1,prettier/prettier
+:distributed/slm,,1,1,elastic/elasticsearch
+:distributed/store,,1,1,elastic/elasticsearch
+a-benches,,1,1,tokio-rs/tokio
+a-cli,,1,1,rust-lang/rust
+a-coherence,,1,1,rust-lang/rust
+a-control-flow-integrity,,1,1,rust-lang/rust
+topic:tests,,1,1,godotengine/godot
+triage review,,1,1,numpy/numpy
+type: backward compatibility,,1,1,pytest-dev/pytest
+type: bug/fix,,1,1,angular/angular
+type: deprecation,,1,1,pytest-dev/pytest
+type: developer experience,,1,1,tauri-apps/tauri
+a-process,,1,1,rust-lang/rust
+a-query-system,,1,1,rust-lang/rust
+a-readme,,1,1,tokio-rs/tokio
+l-unused_parens,,1,1,rust-lang/rust
+vote,,1,1,pandas-dev/pandas
+25.x,,1,1,protocolbuffers/protobuf
+website,,1,1,golang/go
+:distributed/health,,1,1,elastic/elasticsearch
+:distributed/indices apis,,1,1,elastic/elasticsearch
+v8.13.2,,1,1,elastic/elasticsearch
+v8.13.3,,1,1,elastic/elasticsearch
+v8.14.0,,1,1,elastic/elasticsearch
+v8.14.1,,1,1,elastic/elasticsearch
+v8.15.1,,1,1,elastic/elasticsearch
+v9.0.0,,1,1,elastic/elasticsearch
+v9.4.0,,1,1,elastic/elasticsearch
+:core/infra/node lifecycle,,1,1,elastic/elasticsearch
+:security/fips,,1,1,elastic/elasticsearch
+:security/tls,,1,1,elastic/elasticsearch
+rca:wall-clock,,1,1,elastic/elasticsearch
+core: incremental hydration,,1,1,angular/angular
+cross-cutting: custom elements,,1,1,angular/angular
+cross-cutting: standalone,,1,1,angular/angular
+cross-cutting: types,,1,1,angular/angular
+f-coerce_unsized,,1,1,rust-lang/rust
+e-hard,,1,1,tokio-rs/tokio
+:analytics/compute engine,,1,1,elastic/elasticsearch
+wg-debugging,,1,1,rust-lang/rust
+wg-incr-comp,,1,1,rust-lang/rust
+wg-trait-system-refactor,,1,1,rust-lang/rust
+window pos/depth,,1,1,ocornut/imgui
+-zdebuginfo-compression,,1,1,rust-lang/rust
+l-dead_code,,1,1,rust-lang/rust
+l-rust_2024_incompatible_pat,,1,1,rust-lang/rust
+l-unreachable_code,,1,1,rust-lang/rust

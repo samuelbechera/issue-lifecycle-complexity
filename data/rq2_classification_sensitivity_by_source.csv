@@ -1,0 +1,17 @@
+variant,issue_type,type_source,issues,median_events,median_distinct_event_types,share_with_label_event_percent,unconfirmed_flagged
+type_v2,Bug,label,78,5.0,2.5,97.43589743589743,18
+type_v2,Bug,title,46,1.0,1.0,71.73913043478261,32
+type_v2,Documentation,label,12,6.0,3.0,91.66666666666667,0
+type_v2,Documentation,title,7,1.0,1.0,0.0,0
+type_v2,Enhancement,label,5,3.0,2.0,100.0,0
+type_v2,Feature,label,13,3.0,2.0,100.0,0
+type_v2,Feature,title,3,2.0,1.0,0.0,0
+type_v2,Question,label,8,3.5,2.0,87.5,0
+type_v3,Bug,label,78,5.0,2.5,97.43589743589743,18
+type_v3,Bug,title,14,1.5,1.0,7.142857142857143,0
+type_v3,Documentation,label,12,6.0,3.0,91.66666666666667,0
+type_v3,Documentation,title,7,1.0,1.0,0.0,0
+type_v3,Enhancement,label,5,3.0,2.0,100.0,0
+type_v3,Feature,label,13,3.0,2.0,100.0,0
+type_v3,Feature,title,3,2.0,1.0,0.0,0
+type_v3,Question,label,8,3.5,2.0,87.5,0
